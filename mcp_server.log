@@ -1,0 +1,440 @@
+2025-06-04 15:36:48,663 - __main__ - INFO - MCP Server started
+2025-06-04 15:36:48,663 - __main__ - INFO - Starting monitoring cycle at 2025-06-04 15:36:48.663928
+2025-06-04 15:36:52,789 - __main__ - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-04 15:36:52,789 - __main__ - INFO - Collected 0 metrics
+2025-06-04 15:36:53,953 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': False, 'run_other_tools': False}
+2025-06-04 15:36:53,954 - __main__ - INFO - Gemini analysis result: {'run_anomaly_detection': False, 'run_other_tools': False}
+2025-06-04 15:36:53,955 - __main__ - INFO - Gemini decided to skip anomaly detection for this cycle.
+2025-06-04 15:36:53,957 - __main__ - INFO - Completed monitoring cycle in 5.29 seconds
+2025-06-04 15:39:45,667 - __main__ - INFO - Received interrupt signal
+2025-06-04 15:39:45,668 - __main__ - INFO - MCP Server stopped
+2025-06-04 15:44:34,060 - __main__ - INFO - MCP Server started
+2025-06-04 15:44:34,060 - __main__ - INFO - Starting monitoring cycle at 2025-06-04 15:44:34.060676
+2025-06-04 15:45:32,948 - __main__ - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-04 15:45:32,948 - __main__ - INFO - Collected 13 metrics
+2025-06-04 15:45:34,266 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True}
+2025-06-04 15:45:34,267 - __main__ - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True}
+2025-06-04 15:45:38,716 - __main__ - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-04 15:45:38,717 - __main__ - INFO - Detected 4 anomalies
+2025-06-04 15:45:42,764 - __main__ - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-04 15:45:42,765 - __main__ - INFO - Prioritized 4 anomalies
+2025-06-04 15:45:42,766 - __main__ - INFO - Processing 4 prioritized anomalies
+2025-06-04 15:45:42,766 - __main__ - INFO - Action for priority 1: Investigate why instance localhost:8001 is down. Check logs and resource usage.
+2025-06-04 15:45:42,767 - __main__ - INFO - Action for priority 2: Check database connectivity and query performance.
+2025-06-04 15:45:42,768 - __main__ - INFO - Action for priority 3: Investigate why requests are being rate limited, check rate limiting rules.
+2025-06-04 15:45:42,768 - __main__ - INFO - Action for priority 4: Monitor memory usage and GC performance, consider tuning garbage collection parameters.
+2025-06-04 15:45:42,769 - __main__ - INFO - Completed monitoring cycle in 68.71 seconds
+2025-06-04 15:49:34,061 - __main__ - INFO - Starting monitoring cycle at 2025-06-04 15:49:34.061068
+2025-06-04 15:49:59,129 - __main__ - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-04 15:49:59,129 - __main__ - INFO - Collected 16 metrics
+2025-06-04 15:50:01,795 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True}
+2025-06-04 15:50:01,796 - __main__ - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True}
+2025-06-04 15:50:06,140 - __main__ - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-04 15:50:06,141 - __main__ - INFO - Detected 4 anomalies
+2025-06-04 15:50:10,396 - __main__ - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-04 15:50:10,397 - __main__ - INFO - Prioritized 4 anomalies
+2025-06-04 15:50:10,398 - __main__ - INFO - Processing 4 prioritized anomalies
+2025-06-04 15:50:10,398 - __main__ - INFO - Action for priority 1: Investigate why the instance is down; check network connectivity and service status.
+2025-06-04 15:50:10,399 - __main__ - INFO - Action for priority 2: Investigate rate limiting configuration and usage patterns.
+2025-06-04 15:50:10,400 - __main__ - INFO - Action for priority 2: Investigate rate limiting configuration and usage patterns.
+2025-06-04 15:50:10,400 - __main__ - INFO - Action for priority 3: Check database connectivity and query performance.
+2025-06-04 15:50:10,401 - __main__ - INFO - Completed monitoring cycle in 36.34 seconds
+2025-06-04 15:54:34,061 - __main__ - INFO - Starting monitoring cycle at 2025-06-04 15:54:34.061445
+2025-06-04 15:54:57,583 - __main__ - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-04 15:54:57,583 - __main__ - INFO - Collected 15 metrics
+2025-06-04 15:54:59,811 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True}
+2025-06-04 15:54:59,811 - __main__ - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True}
+2025-06-04 15:55:04,989 - __main__ - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-04 15:55:04,990 - __main__ - INFO - Detected 5 anomalies
+2025-06-04 15:55:09,194 - __main__ - INFO - Received interrupt signal
+2025-06-04 15:55:09,195 - __main__ - INFO - MCP Server stopped
+2025-06-04 15:55:16,911 - __main__ - INFO - MCP Server started
+2025-06-04 15:55:16,911 - __main__ - INFO - Starting monitoring cycle at 2025-06-04 15:55:16.911372
+2025-06-04 15:55:43,011 - __main__ - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-04 15:55:43,011 - __main__ - INFO - Collected 17 metrics
+2025-06-04 15:55:46,071 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True}
+2025-06-04 15:55:46,072 - __main__ - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True}
+2025-06-04 15:55:53,758 - __main__ - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-04 15:55:53,758 - __main__ - INFO - Detected 7 anomalies
+2025-06-04 15:56:00,341 - __main__ - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-04 15:56:00,341 - __main__ - INFO - Prioritized 7 anomalies
+2025-06-04 15:56:00,342 - __main__ - INFO - Processing 7 prioritized anomalies
+2025-06-04 15:56:00,343 - __main__ - INFO - Action for priority 1: Investigate why the service is down. Check logs, network connectivity, and resource usage.
+2025-06-04 15:56:00,343 - __main__ - INFO - Action for priority 2: Investigate the cause of the rate limit errors and address the underlying issue.
+2025-06-04 15:56:00,344 - __main__ - INFO - Action for priority 2: Investigate the cause of 500 errors (server errors)
+2025-06-04 15:56:00,345 - __main__ - INFO - Action for priority 2: Check database connectivity, query performance, and recent deployments.  Examine logs for specific failure reasons.
+2025-06-04 15:56:00,345 - __main__ - INFO - Action for priority 3: Investigate rate limiting configuration and usage patterns
+2025-06-04 15:56:00,346 - __main__ - INFO - Action for priority 3: Check database connectivity and query performance
+2025-06-04 15:56:00,347 - __main__ - INFO - Action for priority 3: Investigate the cause of 429 errors (rate limiting) and 500 errors (server errors)
+2025-06-04 15:56:00,347 - __main__ - INFO - Completed monitoring cycle in 43.44 seconds
+2025-06-04 16:00:16,912 - __main__ - INFO - Starting monitoring cycle at 2025-06-04 16:00:16.911826
+2025-06-04 16:00:43,890 - __main__ - INFO - Received interrupt signal
+2025-06-04 16:00:43,890 - __main__ - INFO - MCP Server stopped
+2025-06-04 16:00:49,640 - __main__ - INFO - MCP Server started
+2025-06-04 16:00:49,640 - __main__ - INFO - Starting monitoring cycle at 2025-06-04 16:00:49.640593
+2025-06-04 16:01:15,867 - __main__ - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-04 16:01:15,868 - __main__ - INFO - Collected 17 metrics
+2025-06-04 16:01:19,957 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True}
+2025-06-04 16:01:19,958 - __main__ - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True}
+2025-06-04 16:01:30,344 - __main__ - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-04 16:01:30,345 - __main__ - INFO - Detected 8 anomalies
+2025-06-04 16:01:34,022 - __main__ - INFO - Received interrupt signal
+2025-06-04 16:01:34,023 - __main__ - INFO - MCP Server stopped
+2025-06-04 16:02:42,010 - __main__ - INFO - MCP Server started
+2025-06-04 16:02:42,011 - __main__ - INFO - Starting monitoring cycle at 2025-06-04 16:02:42.011123
+2025-06-04 16:03:08,203 - __main__ - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-04 16:03:08,203 - __main__ - INFO - Collected 17 metrics
+2025-06-04 16:03:12,408 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True}
+2025-06-04 16:03:12,409 - __main__ - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True}
+2025-06-04 16:03:16,574 - __main__ - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-04 16:03:16,575 - __main__ - INFO - Detected 4 anomalies
+2025-06-04 16:03:20,475 - __main__ - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-04 16:03:20,476 - __main__ - INFO - Prioritized 4 anomalies
+2025-06-04 16:03:20,477 - __main__ - INFO - Processing 4 prioritized anomalies
+2025-06-04 16:03:20,477 - __main__ - INFO - Action for priority 1: Restart the service on localhost:8001 and check logs for errors
+2025-06-04 16:03:20,478 - __main__ - INFO - Action for priority 2: Investigate internal server errors (500) in application logs
+2025-06-04 16:03:20,479 - __main__ - INFO - Action for priority 3: Investigate rate limiting configuration and service capacity
+2025-06-04 16:03:20,479 - __main__ - INFO - Action for priority 4: Check database connection and query performance
+2025-06-04 16:03:20,480 - __main__ - INFO - Completed monitoring cycle in 38.47 seconds
+2025-06-04 16:05:16,030 - __main__ - INFO - Received interrupt signal
+2025-06-04 16:05:16,030 - __main__ - INFO - MCP Server stopped
+2025-06-04 16:05:20,812 - __main__ - INFO - MCP Server started
+2025-06-04 16:05:20,812 - __main__ - INFO - Starting monitoring cycle at 2025-06-04 16:05:20.812905
+2025-06-04 16:05:45,439 - __main__ - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-04 16:05:45,439 - __main__ - INFO - Collected 16 metrics
+2025-06-04 16:05:49,874 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True}
+2025-06-04 16:05:49,875 - __main__ - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True}
+2025-06-04 16:05:56,353 - __main__ - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-04 16:05:56,353 - __main__ - INFO - Detected 7 anomalies
+2025-06-04 16:06:03,175 - __main__ - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-04 16:06:03,175 - __main__ - INFO - Prioritized 7 anomalies
+2025-06-04 16:06:03,176 - __main__ - INFO - Processing 7 prioritized anomalies
+2025-06-04 16:06:03,177 - __main__ - INFO - Action for priority 1: Check the service running on port 8001 is up and responding.
+2025-06-04 16:06:03,177 - __main__ - INFO - Action for priority 2: Investigate backend service for errors.
+2025-06-04 16:06:03,178 - __main__ - INFO - Action for priority 3: Investigate backend service for errors.
+2025-06-04 16:06:03,178 - __main__ - INFO - Action for priority 4: Check database connectivity and query performance.
+2025-06-04 16:06:03,179 - __main__ - INFO - Action for priority 4: Check database connectivity and query performance.
+2025-06-04 16:06:03,179 - __main__ - INFO - Action for priority 5: Investigate rate limiting configuration and potential abuse.
+2025-06-04 16:06:03,180 - __main__ - INFO - Action for priority 6: Monitor memory usage and GC activity.
+2025-06-04 16:06:03,180 - __main__ - INFO - Completed monitoring cycle in 42.37 seconds
+2025-06-04 16:06:19,747 - __main__ - INFO - Received interrupt signal
+2025-06-04 16:06:19,747 - __main__ - INFO - MCP Server stopped
+2025-06-04 16:06:24,186 - __main__ - INFO - MCP Server started
+2025-06-04 16:06:24,186 - __main__ - INFO - Starting monitoring cycle at 2025-06-04 16:06:24.186945
+2025-06-04 16:06:50,415 - __main__ - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-04 16:06:50,415 - __main__ - INFO - Collected 17 metrics
+2025-06-04 16:06:53,925 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True}
+2025-06-04 16:06:53,926 - __main__ - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True}/nReason: None
+2025-06-04 16:06:59,822 - __main__ - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-04 16:06:59,822 - __main__ - INFO - Detected 6 anomalies
+2025-06-04 16:07:04,995 - __main__ - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-04 16:07:04,996 - __main__ - INFO - Prioritized 6 anomalies
+2025-06-04 16:07:04,997 - __main__ - INFO - Processing 6 prioritized anomalies
+2025-06-04 16:07:04,997 - __main__ - INFO - Action for priority 1: Restart the affected instance, investigate network connectivity, and check system resources
+2025-06-04 16:07:04,998 - __main__ - INFO - Action for priority 2: Check application logs for errors and investigate backend services
+2025-06-04 16:07:04,999 - __main__ - INFO - Action for priority 3: Check application logs for errors and investigate backend services
+2025-06-04 16:07:04,999 - __main__ - INFO - Action for priority 4: Check database connectivity and query performance
+2025-06-04 16:07:05,000 - __main__ - INFO - Action for priority 4: Investigate database performance and error logs
+2025-06-04 16:07:05,000 - __main__ - INFO - Action for priority 5: Investigate rate limiting configuration and potential abuse
+2025-06-04 16:07:05,001 - __main__ - INFO - Completed monitoring cycle in 40.81 seconds
+2025-06-04 16:11:24,187 - __main__ - INFO - Starting monitoring cycle at 2025-06-04 16:11:24.187075
+2025-06-04 16:11:41,208 - __main__ - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-04 16:11:41,208 - __main__ - INFO - Collected 9 metrics
+2025-06-04 16:11:44,152 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True}
+2025-06-04 16:11:44,153 - __main__ - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True}/nReason: None
+2025-06-04 16:11:50,862 - __main__ - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-04 16:11:50,862 - __main__ - INFO - Detected 7 anomalies
+2025-06-04 16:11:57,513 - __main__ - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-04 16:11:57,514 - __main__ - INFO - Prioritized 7 anomalies
+2025-06-04 16:11:57,515 - __main__ - INFO - Processing 7 prioritized anomalies
+2025-06-04 16:11:57,515 - __main__ - INFO - Action for priority 1: Investigate application logs and error handling for 500 errors. Ensure the http_requests_total metric is properly incremented for each request/response.
+2025-06-04 16:11:57,516 - __main__ - INFO - Action for priority 2: Investigate application logs and error handling for 500 errors.
+2025-06-04 16:11:57,517 - __main__ - INFO - Action for priority 2: Investigate rate limiting configuration and usage patterns. Consider increasing rate limits or optimizing API usage.
+2025-06-04 16:11:57,517 - __main__ - INFO - Action for priority 2: Check database connection, query performance, and resource utilization.
+2025-06-04 16:11:57,518 - __main__ - INFO - Action for priority 3: Check Prometheus configuration, network connectivity to the target, and target availability.
+2025-06-04 16:11:57,519 - __main__ - INFO - Action for priority 4: Investigate rate limiting configuration and usage patterns. Consider increasing rate limits or optimizing API usage.
+2025-06-04 16:11:57,519 - __main__ - INFO - Action for priority 5: Monitor memory usage and GC behavior to identify potential memory leaks or inefficient resource management. Check memory limits for the app.
+2025-06-04 16:11:57,520 - __main__ - INFO - Completed monitoring cycle in 33.33 seconds
+2025-06-04 16:16:24,187 - __main__ - INFO - Starting monitoring cycle at 2025-06-04 16:16:24.187465
+2025-06-04 16:16:54,227 - __main__ - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-04 16:16:54,227 - __main__ - INFO - Collected 17 metrics
+2025-06-04 16:16:58,555 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True}
+2025-06-04 16:16:58,556 - __main__ - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True}/nReason: None
+2025-06-04 16:17:05,124 - __main__ - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-04 16:17:05,124 - __main__ - INFO - Detected 7 anomalies
+2025-06-04 16:17:11,628 - __main__ - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-04 16:17:11,629 - __main__ - INFO - Prioritized 7 anomalies
+2025-06-04 16:17:11,630 - __main__ - INFO - Processing 7 prioritized anomalies
+2025-06-04 16:17:11,630 - __main__ - INFO - Action for priority 1: Check service health and network connectivity for localhost:8001.
+2025-06-04 16:17:11,631 - __main__ - INFO - Action for priority 2: Check backend service health and logs for errors.
+2025-06-04 16:17:11,631 - __main__ - INFO - Action for priority 3: Check backend service health and logs for errors.
+2025-06-04 16:17:11,632 - __main__ - INFO - Action for priority 3: Investigate rate limiting configuration and potential abuse.
+2025-06-04 16:17:11,633 - __main__ - INFO - Action for priority 4: Check database connectivity and query performance.
+2025-06-04 16:17:11,633 - __main__ - INFO - Action for priority 5: Check Prometheus configuration and relabeling rules for localhost:8001.
+2025-06-04 16:17:11,634 - __main__ - INFO - Action for priority 6: Investigate python memory management or upgrade resources
+2025-06-04 16:17:11,634 - __main__ - INFO - Completed monitoring cycle in 47.45 seconds
+2025-06-04 16:19:55,334 - __main__ - INFO - Received interrupt signal
+2025-06-04 16:19:55,335 - __main__ - INFO - MCP Server stopped
+2025-06-04 16:20:45,276 - __main__ - INFO - MCP Server started
+2025-06-04 16:20:45,277 - __main__ - INFO - Starting monitoring cycle at 2025-06-04 16:20:45.277138
+2025-06-04 16:21:04,558 - __main__ - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-04 16:21:04,558 - __main__ - INFO - Collected 12 metrics
+2025-06-04 16:21:08,832 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True}
+2025-06-04 16:21:08,832 - __main__ - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True}/nReason: None
+2025-06-04 16:21:16,690 - __main__ - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-04 16:21:16,690 - __main__ - INFO - Detected 10 anomalies
+2025-06-04 16:21:24,514 - __main__ - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-04 16:21:24,515 - __main__ - INFO - Prioritized 10 anomalies
+2025-06-04 16:21:24,515 - __main__ - INFO - Processing 10 prioritized anomalies
+2025-06-04 16:21:24,516 - __main__ - INFO - Action for priority 1: Check if the service at localhost:8001 is running and accessible
+2025-06-04 16:21:24,517 - __main__ - INFO - Action for priority 1: Check if Prometheus is able to scrape the target
+2025-06-04 16:21:24,517 - __main__ - INFO - Action for priority 2: Check the application logs for errors and debug the backend.
+2025-06-04 16:21:24,518 - __main__ - INFO - Action for priority 3: Check rate limiting rules and adjust if necessary.
+2025-06-04 16:21:24,519 - __main__ - INFO - Action for priority 3: Check rate limiting rules and adjust if necessary.
+2025-06-04 16:21:24,519 - __main__ - INFO - Action for priority 4: Investigate error logs and application performance
+2025-06-04 16:21:24,520 - __main__ - INFO - Action for priority 4: Investigate rate limiting configuration and client behavior
+2025-06-04 16:21:24,521 - __main__ - INFO - Action for priority 4: Investigate rate limiting configuration and client behavior
+2025-06-04 16:21:24,521 - __main__ - INFO - Action for priority 5: Investigate database connection and query performance
+2025-06-04 16:21:24,522 - __main__ - INFO - Action for priority 6: Profile Python application for memory leaks or excessive object creation
+2025-06-04 16:21:24,523 - __main__ - INFO - Completed monitoring cycle in 39.25 seconds
+2025-06-04 16:25:45,277 - __main__ - INFO - Starting monitoring cycle at 2025-06-04 16:25:45.277686
+2025-06-04 16:26:10,700 - __main__ - INFO - Received interrupt signal
+2025-06-04 16:26:10,700 - __main__ - INFO - MCP Server stopped
+2025-06-04 16:26:18,378 - __main__ - INFO - MCP Server started
+2025-06-04 16:26:18,378 - __main__ - INFO - Starting monitoring cycle at 2025-06-04 16:26:18.378918
+2025-06-04 16:26:40,672 - __main__ - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-04 16:26:40,672 - __main__ - INFO - Collected 13 metrics
+2025-06-04 16:26:45,532 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True}
+2025-06-04 16:26:45,536 - __main__ - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True}/nReason: None
+2025-06-04 16:26:53,713 - __main__ - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-04 16:26:53,714 - __main__ - INFO - Detected 10 anomalies
+2025-06-04 16:27:02,198 - __main__ - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-04 16:27:02,199 - __main__ - INFO - Prioritized 10 anomalies
+2025-06-04 16:27:02,199 - __main__ - INFO - Processing 10 prioritized anomalies
+2025-06-04 16:27:02,200 - __main__ - INFO - Action for priority 1: Check service status and network connectivity.
+2025-06-04 16:27:02,201 - __main__ - INFO - Action for priority 2: Check backend service health and error logs.
+2025-06-04 16:27:02,201 - __main__ - INFO - Action for priority 2: Investigate rate limiting configuration and resource utilization
+2025-06-04 16:27:02,202 - __main__ - INFO - Action for priority 2: Investigate rate limiting configuration and resource utilization
+2025-06-04 16:27:02,202 - __main__ - INFO - Action for priority 2: Investigate database connection issues, slow queries, or resource constraints.
+2025-06-04 16:27:02,203 - __main__ - INFO - Action for priority 2: Investigate database connection issues, slow queries, or resource constraints.
+2025-06-04 16:27:02,204 - __main__ - INFO - Action for priority 3: Check Prometheus configuration and target service health.
+2025-06-04 16:27:02,204 - __main__ - INFO - Action for priority 4: Investigate for memory leaks or inefficient garbage collection.
+2025-06-04 16:27:02,205 - __main__ - INFO - Action for priority 4: Investigate for memory leaks or inefficient garbage collection.
+2025-06-04 16:27:02,206 - __main__ - INFO - Action for priority 4: Investigate for memory leaks or inefficient garbage collection.
+2025-06-04 16:27:02,207 - __main__ - INFO - Completed monitoring cycle in 43.83 seconds
+2025-06-04 16:31:18,379 - __main__ - INFO - Starting monitoring cycle at 2025-06-04 16:31:18.379282
+2025-06-04 16:31:43,710 - __main__ - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-04 16:31:43,710 - __main__ - INFO - Collected 16 metrics
+2025-06-04 16:31:49,089 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True}
+2025-06-04 16:31:49,090 - __main__ - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True}/nReason: None
+2025-06-04 16:31:54,040 - __main__ - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-04 16:31:54,041 - __main__ - INFO - Detected 6 anomalies
+2025-06-04 16:31:58,704 - __main__ - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-04 16:31:58,705 - __main__ - INFO - Prioritized 4 anomalies
+2025-06-04 16:31:58,705 - __main__ - INFO - Processing 4 prioritized anomalies
+2025-06-04 16:31:58,706 - __main__ - INFO - Action for priority 1: Check backend service health
+2025-06-04 16:31:58,707 - __main__ - INFO - Action for priority 2: Check database connectivity and query performance.
+2025-06-04 16:31:58,707 - __main__ - INFO - Action for priority 3: Investigate rate limiting configuration and client behavior.
+2025-06-04 16:31:58,708 - __main__ - INFO - Action for priority 4: Check memory usage
+2025-06-04 16:31:58,709 - __main__ - INFO - Completed monitoring cycle in 40.33 seconds
+2025-06-04 16:36:18,379 - __main__ - INFO - Starting monitoring cycle at 2025-06-04 16:36:18.379723
+2025-06-04 16:36:47,769 - __main__ - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-04 16:36:47,770 - __main__ - INFO - Collected 19 metrics
+2025-06-04 16:36:50,741 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True}
+2025-06-04 16:36:50,744 - __main__ - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True}/nReason: None
+2025-06-04 16:36:57,285 - __main__ - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-04 16:36:57,286 - __main__ - INFO - Detected 7 anomalies
+2025-06-04 16:37:03,077 - __main__ - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-04 16:37:03,078 - __main__ - INFO - Prioritized 7 anomalies
+2025-06-04 16:37:03,079 - __main__ - INFO - Processing 7 prioritized anomalies
+2025-06-04 16:37:03,079 - __main__ - INFO - Action for priority 1: Investigate why the service is down, check logs and restart if necessary.
+2025-06-04 16:37:03,080 - __main__ - INFO - Action for priority 2: Investigate increased 500 errors and service stability
+2025-06-04 16:37:03,081 - __main__ - INFO - Action for priority 3: Check backend service health.
+2025-06-04 16:37:03,082 - __main__ - INFO - Action for priority 3: Investigate rate limiting configuration and client behavior.
+2025-06-04 16:37:03,082 - __main__ - INFO - Action for priority 3: Investigate rate limiting configuration and client behavior.
+2025-06-04 16:37:03,083 - __main__ - INFO - Action for priority 4: Check database connection and query performance.
+2025-06-04 16:37:03,084 - __main__ - INFO - Action for priority 5: Check Python garbage collection settings and memory usage.
+2025-06-04 16:37:03,085 - __main__ - INFO - Completed monitoring cycle in 44.71 seconds
+2025-06-04 16:41:18,380 - __main__ - INFO - Starting monitoring cycle at 2025-06-04 16:41:18.380378
+2025-06-04 16:41:45,958 - __main__ - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-04 16:41:45,958 - __main__ - INFO - Collected 17 metrics
+2025-06-04 16:41:50,189 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True}
+2025-06-04 16:41:50,190 - __main__ - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True}/nReason: None
+2025-06-04 16:41:55,930 - __main__ - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-04 16:41:55,930 - __main__ - INFO - Detected 6 anomalies
+2025-06-04 16:42:01,060 - __main__ - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-04 16:42:01,061 - __main__ - INFO - Prioritized 4 anomalies
+2025-06-04 16:42:01,062 - __main__ - INFO - Processing 4 prioritized anomalies
+2025-06-04 16:42:01,062 - __main__ - INFO - Action for priority 1: Investigate why status_code 500 errors are high
+2025-06-04 16:42:01,063 - __main__ - INFO - Action for priority 2: Investigate why status_code 500 errors are high
+2025-06-04 16:42:01,064 - __main__ - INFO - Action for priority 3: Investigate rate limiting configuration and potential abuse
+2025-06-04 16:42:01,064 - __main__ - INFO - Action for priority 4: Investigate database connectivity and query performance
+2025-06-04 16:42:01,065 - __main__ - INFO - Completed monitoring cycle in 42.69 seconds
+2025-06-04 16:42:18,165 - __main__ - INFO - Received interrupt signal
+2025-06-04 16:42:18,166 - __main__ - INFO - MCP Server stopped
+2025-06-04 16:44:10,296 - __main__ - INFO - MCP Server started
+2025-06-04 16:44:10,296 - __main__ - INFO - Starting monitoring cycle at 2025-06-04 16:44:10.296379
+2025-06-04 16:44:36,371 - __main__ - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-04 16:44:36,371 - __main__ - INFO - Collected 17 metrics
+2025-06-04 16:44:42,154 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "There are rate limit errors (429) and internal server errors (500) present, indicating a potential service disruption. The number of requests with 429 and 500 status codes is non-zero, and the 'up' metric shows that 'localhost:8001' is down, indicating a possible larger issue requiring deeper investigation. Anomaly detection should be run to confirm the service disruption, and other tools should be used to discover the root cause."}
+2025-06-04 16:44:42,155 - __main__ - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "There are rate limit errors (429) and internal server errors (500) present, indicating a potential service disruption. The number of requests with 429 and 500 status codes is non-zero, and the 'up' metric shows that 'localhost:8001' is down, indicating a possible larger issue requiring deeper investigation. Anomaly detection should be run to confirm the service disruption, and other tools should be used to discover the root cause."}/nReason: There are rate limit errors (429) and internal server errors (500) present, indicating a potential service disruption. The number of requests with 429 and 500 status codes is non-zero, and the 'up' metric shows that 'localhost:8001' is down, indicating a possible larger issue requiring deeper investigation. Anomaly detection should be run to confirm the service disruption, and other tools should be used to discover the root cause.
+2025-06-04 16:44:49,155 - __main__ - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-04 16:44:49,155 - __main__ - INFO - Detected 7 anomalies
+2025-06-04 16:44:55,438 - __main__ - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-04 16:44:55,439 - __main__ - INFO - Prioritized 7 anomalies
+2025-06-04 16:44:55,439 - __main__ - INFO - Processing 7 prioritized anomalies
+2025-06-04 16:44:55,440 - __main__ - INFO - Action for priority 1: Check the status of the application instance and its connection to the monitoring system.
+2025-06-04 16:44:55,441 - __main__ - INFO - Action for priority 2: Examine logs and dependencies for issues affecting request processing.
+2025-06-04 16:44:55,442 - __main__ - INFO - Action for priority 3: Investigate backend service errors and dependencies.
+2025-06-04 16:44:55,442 - __main__ - INFO - Action for priority 3: Investigate rate limiting configuration and backend performance.
+2025-06-04 16:44:55,443 - __main__ - INFO - Action for priority 4: Check database connectivity and query performance.
+2025-06-04 16:44:55,444 - __main__ - INFO - Action for priority 4: Check database server health and resource utilization.
+2025-06-04 16:44:55,445 - __main__ - INFO - Action for priority 5: Investigate Python garbage collection behavior and memory usage.
+2025-06-04 16:44:55,445 - __main__ - INFO - Completed monitoring cycle in 45.15 seconds
+2025-06-04 16:49:10,296 - __main__ - INFO - Starting monitoring cycle at 2025-06-04 16:49:10.296734
+2025-06-04 16:49:29,925 - __main__ - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-04 16:49:29,925 - __main__ - INFO - Collected 13 metrics
+2025-06-04 16:49:32,750 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "Anomaly detection is triggered because the 'api_errors_total' and 'db_query_failures_total' metrics show an increase in errors and failures respectively between timestamps 1749035849 and 1749035969 for the 'db_failure' error type. Also, instance localhost:8001 is down according to the 'up' metric, which needs immediate attention and justifies running additional diagnostic tools."}
+2025-06-04 16:49:32,751 - __main__ - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "Anomaly detection is triggered because the 'api_errors_total' and 'db_query_failures_total' metrics show an increase in errors and failures respectively between timestamps 1749035849 and 1749035969 for the 'db_failure' error type. Also, instance localhost:8001 is down according to the 'up' metric, which needs immediate attention and justifies running additional diagnostic tools."}/nReason: Anomaly detection is triggered because the 'api_errors_total' and 'db_query_failures_total' metrics show an increase in errors and failures respectively between timestamps 1749035849 and 1749035969 for the 'db_failure' error type. Also, instance localhost:8001 is down according to the 'up' metric, which needs immediate attention and justifies running additional diagnostic tools.
+2025-06-04 16:49:39,095 - __main__ - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-04 16:49:39,095 - __main__ - INFO - Detected 6 anomalies
+2025-06-04 16:49:43,682 - __main__ - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-04 16:49:43,683 - __main__ - INFO - Prioritized 2 anomalies
+2025-06-04 16:49:43,683 - __main__ - INFO - Processing 2 prioritized anomalies
+2025-06-04 16:49:43,684 - __main__ - INFO - Action for priority 1: Check backend service health
+2025-06-04 16:49:43,685 - __main__ - INFO - Action for priority 3: Investigate rate limiting configuration and application logic.
+2025-06-04 16:49:43,685 - __main__ - INFO - Completed monitoring cycle in 33.39 seconds
+2025-06-04 16:54:10,297 - __main__ - INFO - Starting monitoring cycle at 2025-06-04 16:54:10.297138
+2025-06-04 16:54:36,877 - __main__ - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-04 16:54:36,878 - __main__ - INFO - Collected 16 metrics
+2025-06-04 16:54:41,044 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The metrics show a consistent error rate, specifically 'db_failure' and 'rate_limit' errors, as reflected in 'api_errors_created' and 'api_errors_total'. There is also a rise in HTTP 500 errors ('http_requests_total' with status code 500). The 'db_query_failures_total' metric also indicates a DB failure. These warrant anomaly detection to identify any deviation from established patterns and to help determine the root cause. Deep diagnostics and log analysis can help further determine the root cause of the database failures, rate limits, and http 500 errors."}
+2025-06-04 16:54:41,045 - __main__ - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The metrics show a consistent error rate, specifically 'db_failure' and 'rate_limit' errors, as reflected in 'api_errors_created' and 'api_errors_total'. There is also a rise in HTTP 500 errors ('http_requests_total' with status code 500). The 'db_query_failures_total' metric also indicates a DB failure. These warrant anomaly detection to identify any deviation from established patterns and to help determine the root cause. Deep diagnostics and log analysis can help further determine the root cause of the database failures, rate limits, and http 500 errors."}/nReason: The metrics show a consistent error rate, specifically 'db_failure' and 'rate_limit' errors, as reflected in 'api_errors_created' and 'api_errors_total'. There is also a rise in HTTP 500 errors ('http_requests_total' with status code 500). The 'db_query_failures_total' metric also indicates a DB failure. These warrant anomaly detection to identify any deviation from established patterns and to help determine the root cause. Deep diagnostics and log analysis can help further determine the root cause of the database failures, rate limits, and http 500 errors.
+2025-06-04 16:54:46,106 - __main__ - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-04 16:54:46,107 - __main__ - INFO - Detected 6 anomalies
+2025-06-04 16:54:50,707 - __main__ - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-04 16:54:50,708 - __main__ - INFO - Prioritized 5 anomalies
+2025-06-04 16:54:50,708 - __main__ - INFO - Processing 5 prioritized anomalies
+2025-06-04 16:54:50,709 - __main__ - INFO - Action for priority 1: Investigate errors logged in application logs.
+2025-06-04 16:54:50,709 - __main__ - INFO - Action for priority 2: Investigate errors logged in application logs.
+2025-06-04 16:54:50,710 - __main__ - INFO - Action for priority 3: Check database connectivity and query performance.
+2025-06-04 16:54:50,711 - __main__ - INFO - Action for priority 4: Investigate rate limiting configuration and potential abuse.
+2025-06-04 16:54:50,711 - __main__ - INFO - Action for priority 4: Investigate rate limiting configuration and potential abuse.
+2025-06-04 16:54:50,712 - __main__ - INFO - Completed monitoring cycle in 40.42 seconds
+2025-06-04 16:57:01,209 - __main__ - INFO - Received interrupt signal
+2025-06-04 16:57:01,211 - __main__ - INFO - MCP Server stopped
+2025-06-04 16:58:03,421 - __main__ - ERROR - Failed to start MCP Server: name 'PyMongoError' is not defined
+2025-06-04 16:58:45,736 - __main__ - INFO - Connected to MongoDB Atlas
+2025-06-04 16:58:45,736 - __main__ - ERROR - Failed to start MCP Server: name '_init_mongodb' is not defined
+2025-06-04 17:00:44,386 - __main__ - INFO - Connected to MongoDB Atlas
+2025-06-04 17:00:44,386 - __main__ - ERROR - Failed to start MCP Server: name 'self' is not defined
+2025-06-04 17:01:10,001 - __main__ - INFO - Connected to MongoDB Atlas
+2025-06-04 17:01:10,101 - __main__ - INFO - Connected to MongoDB Atlas
+2025-06-04 17:01:10,102 - __main__ - INFO - MCP Server started
+2025-06-04 17:01:10,103 - __main__ - INFO - Starting monitoring cycle at 2025-06-04 17:01:10.103285
+2025-06-04 17:02:15,304 - __main__ - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-04 17:02:15,305 - __main__ - INFO - Collected 17 metrics
+2025-06-04 17:02:19,903 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': 'Anomaly detection is triggered because http_requests_total shows an increase in 429 and 500 errors, along with db_query_failures_total. Additionally, one instance is down (up=0), necessitating the use of other tools to diagnose the root cause and correlate logs/traces to pinpoint the issue.'}
+2025-06-04 17:02:19,904 - __main__ - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': 'Anomaly detection is triggered because http_requests_total shows an increase in 429 and 500 errors, along with db_query_failures_total. Additionally, one instance is down (up=0), necessitating the use of other tools to diagnose the root cause and correlate logs/traces to pinpoint the issue.'}/nReason: Anomaly detection is triggered because http_requests_total shows an increase in 429 and 500 errors, along with db_query_failures_total. Additionally, one instance is down (up=0), necessitating the use of other tools to diagnose the root cause and correlate logs/traces to pinpoint the issue.
+2025-06-04 17:02:24,679 - __main__ - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-04 17:04:14,073 - __main__ - INFO - Received interrupt signal
+2025-06-04 17:04:14,073 - __main__ - INFO - MCP Server stopped
+2025-06-04 17:04:19,559 - __main__ - INFO - Connected to MongoDB Atlas
+2025-06-04 17:04:19,686 - __main__ - INFO - Connected to MongoDB Atlas
+2025-06-04 17:04:19,686 - __main__ - INFO - MCP Server started
+2025-06-04 17:04:19,687 - __main__ - INFO - Starting monitoring cycle at 2025-06-04 17:04:19.687352
+2025-06-04 17:04:50,071 - __main__ - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-04 17:04:50,071 - __main__ - INFO - Collected 19 metrics
+2025-06-04 17:04:54,630 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "Anomaly detection is triggered due to an increase in 'api_errors_total' (db_failure and rate_limit) and 'http_requests_total' (429 and 500 status codes) along with a spike in 'db_query_failures_total', indicating potential issues with the application and database. Additionally, 'up' for instance localhost:8000 changes to 0 and back to 1, implying intermittent issues. Further tools are triggered due to the combination of increased errors and downtime for localhost:8000. Logs and deeper diagnostics should be run to investigate the root cause."}
+2025-06-04 17:04:54,631 - __main__ - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "Anomaly detection is triggered due to an increase in 'api_errors_total' (db_failure and rate_limit) and 'http_requests_total' (429 and 500 status codes) along with a spike in 'db_query_failures_total', indicating potential issues with the application and database. Additionally, 'up' for instance localhost:8000 changes to 0 and back to 1, implying intermittent issues. Further tools are triggered due to the combination of increased errors and downtime for localhost:8000. Logs and deeper diagnostics should be run to investigate the root cause."}/nReason: Anomaly detection is triggered due to an increase in 'api_errors_total' (db_failure and rate_limit) and 'http_requests_total' (429 and 500 status codes) along with a spike in 'db_query_failures_total', indicating potential issues with the application and database. Additionally, 'up' for instance localhost:8000 changes to 0 and back to 1, implying intermittent issues. Further tools are triggered due to the combination of increased errors and downtime for localhost:8000. Logs and deeper diagnostics should be run to investigate the root cause.
+2025-06-04 17:05:00,909 - __main__ - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-04 17:09:19,687 - __main__ - INFO - Starting monitoring cycle at 2025-06-04 17:09:19.687805
+2025-06-04 17:09:48,416 - __main__ - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-04 17:09:48,416 - __main__ - INFO - Collected 16 metrics
+2025-06-04 17:09:53,463 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "Anomaly detection is triggered because 'api_errors_total' for 'db_failure' and 'rate_limit' increased and 'http_requests_total' for '500' status code also increased, suggesting potential issues. Run other tools is triggered because there is a combination of database failures and rate limit errors, indicated by an increase in 'api_errors_total' for both 'db_failure' and 'rate_limit', as well as HTTP 500 errors increasing. This warrants deeper investigation with log analysis and diagnostic tools."}
+2025-06-04 17:09:53,464 - __main__ - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "Anomaly detection is triggered because 'api_errors_total' for 'db_failure' and 'rate_limit' increased and 'http_requests_total' for '500' status code also increased, suggesting potential issues. Run other tools is triggered because there is a combination of database failures and rate limit errors, indicated by an increase in 'api_errors_total' for both 'db_failure' and 'rate_limit', as well as HTTP 500 errors increasing. This warrants deeper investigation with log analysis and diagnostic tools."}/nReason: Anomaly detection is triggered because 'api_errors_total' for 'db_failure' and 'rate_limit' increased and 'http_requests_total' for '500' status code also increased, suggesting potential issues. Run other tools is triggered because there is a combination of database failures and rate limit errors, indicated by an increase in 'api_errors_total' for both 'db_failure' and 'rate_limit', as well as HTTP 500 errors increasing. This warrants deeper investigation with log analysis and diagnostic tools.
+2025-06-04 17:09:58,468 - __main__ - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-04 17:14:19,688 - __main__ - INFO - Starting monitoring cycle at 2025-06-04 17:14:19.688145
+2025-06-04 17:14:51,298 - __main__ - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-04 17:14:51,299 - __main__ - INFO - Collected 17 metrics
+2025-06-04 17:14:56,765 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'up' metric shows that instance 'localhost:8001' is consistently down. 'api_errors_total' shows an increase in both 'db_failure' and 'rate_limit' errors. 'http_requests_total' shows a recent uptick in 429 and 500 errors, potentially correlated to the rate limit and db failures. Furthermore, the increase in 'http_request_duration_seconds_sum' suggests request latency is increasing, warranting further investigation with log analyzers and deep diagnostics to identify the root cause. Anomaly detection should run due to the increased error rate and latency."}
+2025-06-04 17:14:56,766 - __main__ - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'up' metric shows that instance 'localhost:8001' is consistently down. 'api_errors_total' shows an increase in both 'db_failure' and 'rate_limit' errors. 'http_requests_total' shows a recent uptick in 429 and 500 errors, potentially correlated to the rate limit and db failures. Furthermore, the increase in 'http_request_duration_seconds_sum' suggests request latency is increasing, warranting further investigation with log analyzers and deep diagnostics to identify the root cause. Anomaly detection should run due to the increased error rate and latency."}/nReason: The 'up' metric shows that instance 'localhost:8001' is consistently down. 'api_errors_total' shows an increase in both 'db_failure' and 'rate_limit' errors. 'http_requests_total' shows a recent uptick in 429 and 500 errors, potentially correlated to the rate limit and db failures. Furthermore, the increase in 'http_request_duration_seconds_sum' suggests request latency is increasing, warranting further investigation with log analyzers and deep diagnostics to identify the root cause. Anomaly detection should run due to the increased error rate and latency.
+2025-06-04 17:15:57,825 - __main__ - INFO - Received interrupt signal
+2025-06-04 17:15:57,826 - __main__ - INFO - MCP Server stopped
+2025-06-04 17:20:06,511 - __main__ - INFO - Connected to MongoDB Atlas
+2025-06-04 17:20:06,512 - __main__ - INFO - MCP Server started
+2025-06-04 17:20:06,512 - __main__ - INFO - Starting monitoring cycle at 2025-06-04 17:20:06.512400
+2025-06-04 17:21:23,496 - __main__ - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-04 17:21:23,496 - __main__ - INFO - Collected 17 metrics
+2025-06-04 17:21:27,934 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "Anomaly detection is triggered because 'http_requests_total' shows an increasing number of 429 (rate limit) and 500 (internal server error) errors, indicating a potential issue. Additionally, one of the instances ('localhost:8001') is down according to the 'up' metric. Given the service disruption and error increase, running other tools like log analyzers and deep diagnostics is recommended to identify the root cause of the failure and increased error rate."}
+2025-06-04 17:21:27,936 - __main__ - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "Anomaly detection is triggered because 'http_requests_total' shows an increasing number of 429 (rate limit) and 500 (internal server error) errors, indicating a potential issue. Additionally, one of the instances ('localhost:8001') is down according to the 'up' metric. Given the service disruption and error increase, running other tools like log analyzers and deep diagnostics is recommended to identify the root cause of the failure and increased error rate."}
+Reason: Anomaly detection is triggered because 'http_requests_total' shows an increasing number of 429 (rate limit) and 500 (internal server error) errors, indicating a potential issue. Additionally, one of the instances ('localhost:8001') is down according to the 'up' metric. Given the service disruption and error increase, running other tools like log analyzers and deep diagnostics is recommended to identify the root cause of the failure and increased error rate.
+2025-06-04 17:21:34,694 - __main__ - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-04 17:21:35,088 - __main__ - INFO - Detected 7 anomalies
+2025-06-04 17:21:41,445 - __main__ - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-04 17:21:41,445 - __main__ - INFO - Prioritized 6 anomalies
+2025-06-04 17:21:41,447 - __main__ - INFO - Processing 6 prioritized anomalies
+2025-06-04 17:21:41,447 - __main__ - INFO - Action for priority 1: Restart the application instance or investigate network connectivity
+2025-06-04 17:21:41,450 - __main__ - INFO - Action for priority 2: Check application logs and error handling
+2025-06-04 17:21:41,451 - __main__ - INFO - Action for priority 2: Check application logs and error handling
+2025-06-04 17:21:41,452 - __main__ - INFO - Action for priority 3: Check database connectivity and query performance
+2025-06-04 17:21:41,453 - __main__ - INFO - Action for priority 3: Check database connectivity and query performance
+2025-06-04 17:21:41,454 - __main__ - INFO - Action for priority 4: Investigate rate limiting configuration and potential abuse
+2025-06-04 17:21:41,455 - __main__ - INFO - Completed monitoring cycle in 94.94 seconds
+2025-06-04 17:25:06,512 - __main__ - INFO - Starting monitoring cycle at 2025-06-04 17:25:06.512748
+2025-06-04 17:25:26,474 - __main__ - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-04 17:25:26,474 - __main__ - INFO - Collected 11 metrics
+2025-06-04 17:25:31,699 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "Anomaly detection should be run because the 'api_errors_total' metric shows a consistent error rate of 26 for 'db_failure' and a rising error rate for 'rate_limit', which could indicate a performance issue. Other tools should be run to investigate 'db_failure' and increasing 'rate_limit' errors. Also, instance localhost:8001 is down, triggering the need to run other tools."}
+2025-06-04 17:25:31,700 - __main__ - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "Anomaly detection should be run because the 'api_errors_total' metric shows a consistent error rate of 26 for 'db_failure' and a rising error rate for 'rate_limit', which could indicate a performance issue. Other tools should be run to investigate 'db_failure' and increasing 'rate_limit' errors. Also, instance localhost:8001 is down, triggering the need to run other tools."}
+Reason: Anomaly detection should be run because the 'api_errors_total' metric shows a consistent error rate of 26 for 'db_failure' and a rising error rate for 'rate_limit', which could indicate a performance issue. Other tools should be run to investigate 'db_failure' and increasing 'rate_limit' errors. Also, instance localhost:8001 is down, triggering the need to run other tools.
+2025-06-04 17:25:37,900 - __main__ - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-04 17:25:37,945 - __main__ - INFO - Detected 6 anomalies
+2025-06-04 17:25:42,402 - __main__ - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-04 17:25:42,403 - __main__ - INFO - Prioritized 4 anomalies
+2025-06-04 17:25:42,403 - __main__ - INFO - Processing 4 prioritized anomalies
+2025-06-04 17:25:42,404 - __main__ - INFO - Action for priority 1: Check if the service is running and accessible. Investigate networking issues or service configuration.
+2025-06-04 17:25:42,405 - __main__ - INFO - Action for priority 2: Investigate backend service for errors. Check logs for exceptions or failures.
+2025-06-04 17:25:42,406 - __main__ - INFO - Action for priority 3: Investigate rate limiting configuration and potential abuse. Increase rate limits if necessary.
+2025-06-04 17:25:42,406 - __main__ - INFO - Action for priority 4: Check database connection, query performance, and resource utilization.
+2025-06-04 17:25:42,407 - __main__ - INFO - Completed monitoring cycle in 35.89 seconds
+2025-06-04 17:30:06,513 - __main__ - INFO - Starting monitoring cycle at 2025-06-04 17:30:06.513124
+2025-06-04 17:30:29,138 - __main__ - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-04 17:30:29,138 - __main__ - INFO - Collected 12 metrics
+2025-06-04 17:30:32,496 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "Anomaly detection is triggered because 'up' metric for instance 'localhost:8000' shows intermittent failures (0 values), indicating potential instability. Additional tools should be run because the API is experiencing both 'db_failure' and 'rate_limit' errors, as shown in 'api_errors_total', necessitating deeper diagnostics and log analysis."}
+2025-06-04 17:30:32,497 - __main__ - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "Anomaly detection is triggered because 'up' metric for instance 'localhost:8000' shows intermittent failures (0 values), indicating potential instability. Additional tools should be run because the API is experiencing both 'db_failure' and 'rate_limit' errors, as shown in 'api_errors_total', necessitating deeper diagnostics and log analysis."}
+Reason: Anomaly detection is triggered because 'up' metric for instance 'localhost:8000' shows intermittent failures (0 values), indicating potential instability. Additional tools should be run because the API is experiencing both 'db_failure' and 'rate_limit' errors, as shown in 'api_errors_total', necessitating deeper diagnostics and log analysis.
+2025-06-04 17:30:37,323 - __main__ - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-04 17:30:37,359 - __main__ - INFO - Detected 6 anomalies
+2025-06-04 17:30:42,848 - __main__ - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-04 17:30:42,849 - __main__ - INFO - Prioritized 6 anomalies
+2025-06-04 17:30:42,850 - __main__ - INFO - Processing 6 prioritized anomalies
+2025-06-04 17:30:42,851 - __main__ - INFO - Action for priority 1: Restart service or investigate network connectivity
+2025-06-04 17:30:42,852 - __main__ - INFO - Action for priority 2: Check Prometheus target configuration and connectivity
+2025-06-04 17:30:42,853 - __main__ - INFO - Action for priority 3: Investigate rate limiting configuration and usage patterns
+2025-06-04 17:30:42,854 - __main__ - INFO - Action for priority 3: Check database connection and query performance
+2025-06-04 17:30:42,854 - __main__ - INFO - Action for priority 3: Investigate rate limiting configuration and usage patterns
+2025-06-04 17:30:42,855 - __main__ - INFO - Action for priority 4: Review application code for potential memory leaks or inefficient garbage collection
+2025-06-04 17:30:42,856 - __main__ - INFO - Completed monitoring cycle in 36.34 seconds
+2025-06-04 17:30:57,642 - __main__ - INFO - Received interrupt signal
+2025-06-04 17:30:57,643 - __main__ - INFO - MCP Server stopped
+2025-06-04 17:31:03,727 - __main__ - INFO - Connected to MongoDB Atlas
+2025-06-04 17:31:03,727 - __main__ - INFO - MCP Server started
+2025-06-04 17:31:03,728 - __main__ - INFO - Starting monitoring cycle at 2025-06-04 17:31:03.728097
+2025-06-04 17:31:30,534 - __main__ - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-04 17:31:30,534 - __main__ - INFO - Collected 17 metrics
+2025-06-04 17:31:36,087 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "Anomaly detection is triggered because 'api_errors_total' and 'http_requests_total' with status code '429' and '500' are increasing, indicating potential rate limiting and server-side errors. Additional tools should be run to further investigate the cause of the increasing errors and rate limits. The 'up' metric also indicates that localhost:8001 is down, which requires immediate investigation."}
+2025-06-04 17:31:36,089 - __main__ - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "Anomaly detection is triggered because 'api_errors_total' and 'http_requests_total' with status code '429' and '500' are increasing, indicating potential rate limiting and server-side errors. Additional tools should be run to further investigate the cause of the increasing errors and rate limits. The 'up' metric also indicates that localhost:8001 is down, which requires immediate investigation."}
+Reason: Anomaly detection is triggered because 'api_errors_total' and 'http_requests_total' with status code '429' and '500' are increasing, indicating potential rate limiting and server-side errors. Additional tools should be run to further investigate the cause of the increasing errors and rate limits. The 'up' metric also indicates that localhost:8001 is down, which requires immediate investigation.
+2025-06-04 17:31:41,556 - __main__ - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-04 17:31:41,787 - __main__ - INFO - Detected 6 anomalies
+2025-06-04 17:31:47,458 - __main__ - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-04 17:31:47,459 - __main__ - INFO - Prioritized 6 anomalies
+2025-06-04 17:31:47,460 - __main__ - INFO - Processing 6 prioritized anomalies
+2025-06-04 17:31:47,460 - __main__ - INFO - Action for priority 1: Investigate why the service is down
+2025-06-04 17:31:47,461 - __main__ - INFO - Action for priority 2: Investigate the root cause of 500 errors and improve error handling.
+2025-06-04 17:31:47,462 - __main__ - INFO - Action for priority 3: Check application logs for errors and investigate error handling
+2025-06-04 17:31:47,462 - __main__ - INFO - Action for priority 4: Investigate rate limiting configuration or potential abuse
+2025-06-04 17:31:47,463 - __main__ - INFO - Action for priority 4: Check database connectivity and query performance
+2025-06-04 17:31:47,464 - __main__ - INFO - Action for priority 5: Monitor memory usage and check for memory leaks
+2025-06-04 17:31:47,464 - __main__ - INFO - Completed monitoring cycle in 43.74 seconds
+2025-06-04 17:35:49,611 - __main__ - INFO - Received interrupt signal
+2025-06-04 17:35:49,613 - __main__ - INFO - MCP Server stopped

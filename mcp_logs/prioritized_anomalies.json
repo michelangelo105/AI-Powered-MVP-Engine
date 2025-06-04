@@ -1,0 +1,74 @@
+[
+  {
+    "priority_rank": 1,
+    "target": "localhost:8001",
+    "metric": "up",
+    "reason": "flatline",
+    "timestamps": [
+      "2025-06-05 09:19:30"
+    ],
+    "category": "infrastructure",
+    "mitigation": "Investigate why the service is down",
+    "justification": "Service being down has the highest criticality because it directly impacts user experience and potentially revenue. It can also lead to cascading failures if other services depend on it."
+  },
+  {
+    "priority_rank": 2,
+    "target": "localhost:8000",
+    "metric": "http_requests_total",
+    "reason": "threshold",
+    "timestamps": [
+      "2025-06-05 09:19:30"
+    ],
+    "category": "application",
+    "mitigation": "Investigate the root cause of 500 errors and improve error handling.",
+    "justification": "High number of 500 errors indicates a severe problem with the application, impacting user experience and potentially leading to service degradation or failure."
+  },
+  {
+    "priority_rank": 3,
+    "target": "localhost:8000",
+    "metric": "http_requests_created",
+    "reason": "flatline",
+    "timestamps": [
+      "2025-06-05 09:19:30"
+    ],
+    "category": "application",
+    "mitigation": "Check application logs for errors and investigate error handling",
+    "justification": "Flatlining http_requests_created indicates that the service is not receiving any traffic which could mean a service outage or routing issue."
+  },
+  {
+    "priority_rank": 4,
+    "target": "localhost:8000",
+    "metric": "api_errors_created",
+    "reason": "flatline",
+    "timestamps": [
+      "2025-06-05 09:19:30"
+    ],
+    "category": "application",
+    "mitigation": "Investigate rate limiting configuration or potential abuse",
+    "justification": "A flatline in API errors could indicate a problem where errors are not being logged or tracked correctly, potentially masking underlying issues. It could also mean there are no API calls being made, indicating a larger problem."
+  },
+  {
+    "priority_rank": 4,
+    "target": "localhost:8000",
+    "metric": "db_query_failures_created",
+    "reason": "flatline",
+    "timestamps": [
+      "2025-06-05 09:19:30"
+    ],
+    "category": "application",
+    "mitigation": "Check database connectivity and query performance",
+    "justification": "A flatline in database query failures might indicate a loss of database connectivity or a problem with the application's ability to report these failures. This can lead to data inconsistencies or application malfunctions."
+  },
+  {
+    "priority_rank": 5,
+    "target": "localhost:8000",
+    "metric": "python_gc_collections_total",
+    "reason": "flatline",
+    "timestamps": [
+      "2025-06-05 09:19:30"
+    ],
+    "category": "application",
+    "mitigation": "Monitor memory usage and check for memory leaks",
+    "justification": "A flatline in garbage collection, while not immediately critical, can indicate memory management issues. If garbage collection isn't running, memory leaks could occur and eventually lead to application instability or crashes."
+  }
+]
