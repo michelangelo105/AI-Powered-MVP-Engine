@@ -14,7 +14,7 @@ How to Run the Application
 
 * Update your `prometheus.yml` file to include the target FastAPI endpoints.
 * Start Prometheus by running:
-  `prometheus.exe`
+  `prometheus.exe --config.file=prometheus.yml`
 
 4. **Set Up Grafana**
 
