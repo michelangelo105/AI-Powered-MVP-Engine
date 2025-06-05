@@ -55,6 +55,8 @@ class MCPServer:
         self.mongo_client = None
         self._init_mongodb()
 
+        self.latest_gemini_analysis = None  # Store last Gemini analysis result
+
     def _init_mongodb(self):
         try:
             self.mongo_client = MongoClient(
@@ -93,7 +95,7 @@ class MCPServer:
 
     def _save_to_json_file(self, data: Any, prefix: str) -> Optional[str]:
         timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-        filename = f"{prefix}.json"
+        filename = f"{prefix}_{timestamp}.json"
         filepath = os.path.join(self.log_dir, filename)
 
         try:
@@ -117,6 +119,8 @@ class MCPServer:
             logger.info(f"Collected {metric_count} metrics")
 
             analysis_result = self.analyze_metrics_with_gemini(metrics)
+            self.latest_gemini_analysis = analysis_result  # Store latest analysis result
+
             logger.info(f"Gemini analysis result: {analysis_result}\nReason: {analysis_result.get('explanation')}")
 
             anomaly_count = 0
@@ -152,7 +156,8 @@ class MCPServer:
                 "anomalies_path": anomalies_path,
                 "prioritized_path": prioritized_path,
                 "cycle_duration_seconds": cycle_duration.total_seconds(),
-                "timestamp": cycle_start.isoformat()
+                "timestamp": cycle_start.isoformat(),
+                "gemini_analysis": analysis_result
             }
 
         except Exception as e:
@@ -188,7 +193,8 @@ class MCPServer:
             logger.error(f"Gemini analysis failed: {e}")
             return {
                 "run_anomaly_detection": True,
-                "run_other_tools": False
+                "run_other_tools": False,
+                "explanation": "Defaulted to run anomaly detection due to error."
             }
 
     def _detect_anomalies(self, metrics: Dict[str, Any]) -> Dict[str, Any]:
@@ -259,6 +265,12 @@ class MCPServer:
     def stop(self) -> None:
         self.running = False
         logger.info("Stopping MCP Server")
+
+    def get_latest_gemini_analysis(self) -> Optional[Dict[str, Any]]:
+        """
+        Return the last Gemini analysis result or None if no analysis done yet.
+        """
+        return self.latest_gemini_analysis
 
 def load_config(config_path: str = "config.yaml") -> MCPServerConfig:
     try:

@@ -438,3 +438,1209 @@ Reason: Anomaly detection is triggered because 'api_errors_total' and 'http_requ
 2025-06-04 17:31:47,464 - __main__ - INFO - Completed monitoring cycle in 43.74 seconds
 2025-06-04 17:35:49,611 - __main__ - INFO - Received interrupt signal
 2025-06-04 17:35:49,613 - __main__ - INFO - MCP Server stopped
+2025-06-04 18:08:35,485 - mcp_api - INFO - Starting MCPServer and background runner thread...
+2025-06-04 18:08:35,704 - mcp_server - INFO - Connected to MongoDB Atlas
+2025-06-04 18:08:35,707 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-04 18:08:35,707 - mcp_api - INFO - Background monitoring thread started.
+2025-06-04 18:08:35,707 - mcp_server - INFO - Starting monitoring cycle at 2025-06-04 18:08:35.707607
+2025-06-04 18:08:53,860 - mcp_api - INFO - Starting MCPServer and background runner thread...
+2025-06-04 18:08:54,116 - mcp_server - INFO - Connected to MongoDB Atlas
+2025-06-04 18:08:54,117 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-04 18:08:54,117 - mcp_api - INFO - Background monitoring thread started.
+2025-06-04 18:08:54,118 - mcp_server - INFO - Starting monitoring cycle at 2025-06-04 18:08:54.118267
+2025-06-04 18:09:55,935 - mcp_api - INFO - Starting MCPServer and background runner thread...
+2025-06-04 18:09:56,202 - mcp_server - INFO - Connected to MongoDB Atlas
+2025-06-04 18:09:56,206 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-04 18:09:56,206 - mcp_api - INFO - Background monitoring thread started.
+2025-06-04 18:09:56,207 - mcp_server - INFO - Starting monitoring cycle at 2025-06-04 18:09:56.207480
+2025-06-04 18:10:14,583 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-04 18:10:14,583 - mcp_server - INFO - Collected 11 metrics
+2025-06-04 18:10:18,071 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "Anomaly detection is triggered because the 'http_requests_total' with status code '429' (rate limiting) is increasing, indicating a potential issue with request handling or resource exhaustion. Additionally, 'api_errors_total' for 'db_failure' is also increasing, though slowly. Since localhost:8001 is down ('up' == 0), the errors might be related and require deeper investigation; therefore, running additional tools like log analyzers is necessary to identify the root cause of the rate limiting and db failures and understand why localhost:8001 is down."}
+2025-06-04 18:10:18,071 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "Anomaly detection is triggered because the 'http_requests_total' with status code '429' (rate limiting) is increasing, indicating a potential issue with request handling or resource exhaustion. Additionally, 'api_errors_total' for 'db_failure' is also increasing, though slowly. Since localhost:8001 is down ('up' == 0), the errors might be related and require deeper investigation; therefore, running additional tools like log analyzers is necessary to identify the root cause of the rate limiting and db failures and understand why localhost:8001 is down."}
+Reason: Anomaly detection is triggered because the 'http_requests_total' with status code '429' (rate limiting) is increasing, indicating a potential issue with request handling or resource exhaustion. Additionally, 'api_errors_total' for 'db_failure' is also increasing, though slowly. Since localhost:8001 is down ('up' == 0), the errors might be related and require deeper investigation; therefore, running additional tools like log analyzers is necessary to identify the root cause of the rate limiting and db failures and understand why localhost:8001 is down.
+2025-06-04 18:10:23,856 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-04 18:10:24,095 - mcp_server - INFO - Detected 6 anomalies
+2025-06-04 18:10:30,108 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-04 18:10:30,109 - mcp_server - INFO - Prioritized 6 anomalies
+2025-06-04 18:10:30,110 - mcp_server - INFO - Processing 6 prioritized anomalies
+2025-06-04 18:10:30,111 - mcp_server - INFO - Action for priority 1: Investigate internal server errors in the application.
+2025-06-04 18:10:30,112 - mcp_server - INFO - Action for priority 2: Investigate rate limiting configuration and application logic to reduce error creation.
+2025-06-04 18:10:30,113 - mcp_server - INFO - Action for priority 2: Investigate database connection and query performance.
+2025-06-04 18:10:30,114 - mcp_server - INFO - Action for priority 3: Restart the Prometheus exporter on localhost:8001.
+2025-06-04 18:10:30,115 - mcp_server - INFO - Action for priority 3: Restart the Prometheus exporter on localhost:8001.
+2025-06-04 18:10:30,116 - mcp_server - INFO - Action for priority 4: Monitor application for memory leaks and inefficient memory usage.
+2025-06-04 18:10:30,117 - mcp_server - INFO - Completed monitoring cycle in 33.91 seconds
+2025-06-04 18:10:30,124 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 10:59:11,085 - mcp_api - INFO - Starting MCPServer and background runner thread...
+2025-06-05 10:59:11,305 - mcp_server - INFO - Connected to MongoDB Atlas
+2025-06-05 10:59:11,306 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 10:59:11,306 - mcp_api - INFO - Background monitoring thread started.
+2025-06-05 10:59:11,306 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 10:59:11.306407
+2025-06-05 11:00:31,686 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-05 11:00:31,686 - mcp_server - INFO - Collected 18 metrics
+2025-06-05 11:00:37,999 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' metric shows an increasing trend for both 'db_failure' and 'rate_limit' error types. The 'up' metric for 'localhost:8000' shows a brief downtime. The rate_limit errors, coupled with the 500 and 429 HTTP status codes, indicate potential performance or capacity issues. The db_failure errors also warrant investigation. The scrape_duration_seconds is consistently low. Other tools should be run to further investigate the root cause of these errors, including log analysis and deep diagnostics."}
+2025-06-05 11:00:37,999 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' metric shows an increasing trend for both 'db_failure' and 'rate_limit' error types. The 'up' metric for 'localhost:8000' shows a brief downtime. The rate_limit errors, coupled with the 500 and 429 HTTP status codes, indicate potential performance or capacity issues. The db_failure errors also warrant investigation. The scrape_duration_seconds is consistently low. Other tools should be run to further investigate the root cause of these errors, including log analysis and deep diagnostics."}
+Reason: The 'api_errors_total' metric shows an increasing trend for both 'db_failure' and 'rate_limit' error types. The 'up' metric for 'localhost:8000' shows a brief downtime. The rate_limit errors, coupled with the 500 and 429 HTTP status codes, indicate potential performance or capacity issues. The db_failure errors also warrant investigation. The scrape_duration_seconds is consistently low. Other tools should be run to further investigate the root cause of these errors, including log analysis and deep diagnostics.
+2025-06-05 11:00:43,929 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-05 11:00:44,159 - mcp_server - INFO - Detected 6 anomalies
+2025-06-05 11:00:49,081 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-05 11:00:49,082 - mcp_server - INFO - Prioritized 6 anomalies
+2025-06-05 11:00:49,083 - mcp_server - INFO - Processing 6 prioritized anomalies
+2025-06-05 11:00:49,083 - mcp_server - INFO - Action for priority 1: Investigate error handling and service dependencies to reduce 500 errors.
+2025-06-05 11:00:49,084 - mcp_server - INFO - Action for priority 2: Investigate database connectivity and query performance.
+2025-06-05 11:00:49,085 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration and usage patterns.
+2025-06-05 11:00:49,085 - mcp_server - INFO - Action for priority 3: Check API request handling and routing configuration.
+2025-06-05 11:00:49,086 - mcp_server - INFO - Action for priority 4: Check the error handling logic and service dependencies.
+2025-06-05 11:00:49,087 - mcp_server - INFO - Action for priority 5: Adjust rate limiting configurations to prevent request drops.
+2025-06-05 11:00:49,087 - mcp_server - INFO - Completed monitoring cycle in 97.78 seconds
+2025-06-05 11:00:49,098 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 11:05:49,099 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 11:05:49,100 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 11:05:49.100877
+2025-06-05 11:06:50,841 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-05 11:06:50,841 - mcp_server - INFO - Collected 10 metrics
+2025-06-05 11:06:53,580 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The number of 500 errors, 'db_failure' errors and rate-limited requests has increased, indicating a potential issue. Also the created metrics are constant and extremely high which is abnormal. Additional tools such as log analyzers and deep diagnostics should be run to understand the underlying cause of these errors."}
+2025-06-05 11:06:53,580 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The number of 500 errors, 'db_failure' errors and rate-limited requests has increased, indicating a potential issue. Also the created metrics are constant and extremely high which is abnormal. Additional tools such as log analyzers and deep diagnostics should be run to understand the underlying cause of these errors."}
+Reason: The number of 500 errors, 'db_failure' errors and rate-limited requests has increased, indicating a potential issue. Also the created metrics are constant and extremely high which is abnormal. Additional tools such as log analyzers and deep diagnostics should be run to understand the underlying cause of these errors.
+2025-06-05 11:06:59,600 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-05 11:06:59,639 - mcp_server - INFO - Detected 8 anomalies
+2025-06-05 11:07:06,896 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-05 11:07:06,897 - mcp_server - INFO - Prioritized 8 anomalies
+2025-06-05 11:07:06,898 - mcp_server - INFO - Processing 8 prioritized anomalies
+2025-06-05 11:07:06,899 - mcp_server - INFO - Action for priority 1: Check backend service health and dependencies.
+2025-06-05 11:07:06,899 - mcp_server - INFO - Action for priority 1: Investigate rate limiting configuration and potential denial-of-service attacks.
+2025-06-05 11:07:06,900 - mcp_server - INFO - Action for priority 1: Investigate rate limiting configuration and potential denial-of-service attacks.
+2025-06-05 11:07:06,901 - mcp_server - INFO - Action for priority 1: Check database connectivity, query performance, and resource utilization.
+2025-06-05 11:07:06,901 - mcp_server - INFO - Action for priority 1: Check database connectivity, query performance, and resource utilization.
+2025-06-05 11:07:06,902 - mcp_server - INFO - Action for priority 2: Investigate rate limiting configuration and potential denial-of-service attacks.
+2025-06-05 11:07:06,903 - mcp_server - INFO - Action for priority 2: Investigate rate limiting configuration and potential denial-of-service attacks.
+2025-06-05 11:07:06,903 - mcp_server - INFO - Action for priority 3: Investigate potential memory leaks or inefficient code causing excessive garbage collection.
+2025-06-05 11:07:06,904 - mcp_server - INFO - Completed monitoring cycle in 77.80 seconds
+2025-06-05 11:07:06,912 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 11:12:06,913 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 11:12:06,914 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 11:12:06.914120
+2025-06-05 11:13:12,657 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-05 11:13:12,657 - mcp_server - INFO - Collected 13 metrics
+2025-06-05 11:13:17,172 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "Anomaly detection should be run because the 'api_errors_total' and 'db_query_failures_total' metrics remain constant over the observed period, which is unusual and requires investigation. Also, 'up' metric for 'localhost:8000' becomes 0 at timestamp 1749102192, signaling a potential outage. This warrants running other tools like log analyzers and deep diagnostics to pinpoint the cause of the service disruption and the constant error rate."}
+2025-06-05 11:13:17,173 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "Anomaly detection should be run because the 'api_errors_total' and 'db_query_failures_total' metrics remain constant over the observed period, which is unusual and requires investigation. Also, 'up' metric for 'localhost:8000' becomes 0 at timestamp 1749102192, signaling a potential outage. This warrants running other tools like log analyzers and deep diagnostics to pinpoint the cause of the service disruption and the constant error rate."}
+Reason: Anomaly detection should be run because the 'api_errors_total' and 'db_query_failures_total' metrics remain constant over the observed period, which is unusual and requires investigation. Also, 'up' metric for 'localhost:8000' becomes 0 at timestamp 1749102192, signaling a potential outage. This warrants running other tools like log analyzers and deep diagnostics to pinpoint the cause of the service disruption and the constant error rate.
+2025-06-05 11:13:24,956 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-05 11:13:24,997 - mcp_server - INFO - Detected 9 anomalies
+2025-06-05 11:13:31,874 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-05 11:13:31,875 - mcp_server - INFO - Prioritized 9 anomalies
+2025-06-05 11:13:31,876 - mcp_server - INFO - Processing 9 prioritized anomalies
+2025-06-05 11:13:31,876 - mcp_server - INFO - Action for priority 1: Investigate backend service health and error logs.
+2025-06-05 11:13:31,877 - mcp_server - INFO - Action for priority 2: Investigate backend service health.
+2025-06-05 11:13:31,877 - mcp_server - INFO - Action for priority 2: Investigate backend service health.
+2025-06-05 11:13:31,878 - mcp_server - INFO - Action for priority 3: Check database connection and query performance.
+2025-06-05 11:13:31,879 - mcp_server - INFO - Action for priority 3: Check database connection and query performance.
+2025-06-05 11:13:31,880 - mcp_server - INFO - Action for priority 4: Investigate rate limiting configuration and potential abuse.
+2025-06-05 11:13:31,880 - mcp_server - INFO - Action for priority 4: Investigate rate limiting configuration and potential abuse.
+2025-06-05 11:13:31,881 - mcp_server - INFO - Action for priority 5: Investigate rate limiting configuration and potential abuse.
+2025-06-05 11:13:31,881 - mcp_server - INFO - Action for priority 5: Investigate rate limiting configuration and potential abuse.
+2025-06-05 11:13:31,882 - mcp_server - INFO - Completed monitoring cycle in 84.97 seconds
+2025-06-05 11:13:31,891 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 11:18:31,892 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 11:18:31,893 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 11:18:31.893220
+2025-06-05 11:19:52,224 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-05 11:19:52,224 - mcp_server - INFO - Collected 18 metrics
+2025-06-05 11:19:58,752 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' metric shows a static value for 'db_failure' errors and incrementing values for 'rate_limit' errors. The 'http_requests_total' metric shows incrementing 429 errors indicating rate limiting issues, and static values for 500 errors. This suggests a potential issue with rate limiting and a database problem, warranting anomaly detection. Additionally, 'db_query_failures_total' is also showing static values implying a problem. Due to this, deeper diagnostics, such as log analysis, should be run to identify the root cause of rate limiting and the database issues."}
+2025-06-05 11:19:58,753 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' metric shows a static value for 'db_failure' errors and incrementing values for 'rate_limit' errors. The 'http_requests_total' metric shows incrementing 429 errors indicating rate limiting issues, and static values for 500 errors. This suggests a potential issue with rate limiting and a database problem, warranting anomaly detection. Additionally, 'db_query_failures_total' is also showing static values implying a problem. Due to this, deeper diagnostics, such as log analysis, should be run to identify the root cause of rate limiting and the database issues."}
+Reason: The 'api_errors_total' metric shows a static value for 'db_failure' errors and incrementing values for 'rate_limit' errors. The 'http_requests_total' metric shows incrementing 429 errors indicating rate limiting issues, and static values for 500 errors. This suggests a potential issue with rate limiting and a database problem, warranting anomaly detection. Additionally, 'db_query_failures_total' is also showing static values implying a problem. Due to this, deeper diagnostics, such as log analysis, should be run to identify the root cause of rate limiting and the database issues.
+2025-06-05 11:20:06,886 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-05 11:20:06,918 - mcp_server - INFO - Detected 9 anomalies
+2025-06-05 11:20:14,558 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-05 11:20:14,559 - mcp_server - INFO - Prioritized 8 anomalies
+2025-06-05 11:20:14,559 - mcp_server - INFO - Processing 8 prioritized anomalies
+2025-06-05 11:20:14,559 - mcp_server - INFO - Action for priority 1: Check application logs for errors and investigate upstream service health.
+2025-06-05 11:20:14,560 - mcp_server - INFO - Action for priority 1: Check application logs for errors and investigate upstream service health.
+2025-06-05 11:20:14,560 - mcp_server - INFO - Action for priority 2: Check database connectivity and query performance.
+2025-06-05 11:20:14,560 - mcp_server - INFO - Action for priority 2: Check database connectivity and query performance.
+2025-06-05 11:20:14,561 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration and client behavior.
+2025-06-05 11:20:14,561 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration and client behavior.
+2025-06-05 11:20:14,561 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration and client behavior.
+2025-06-05 11:20:14,562 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration and client behavior.
+2025-06-05 11:20:14,562 - mcp_server - INFO - Completed monitoring cycle in 102.67 seconds
+2025-06-05 11:20:14,568 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 11:20:56,804 - mcp_api - INFO - Starting MCPServer and background runner thread...
+2025-06-05 11:20:57,022 - mcp_server - INFO - Connected to MongoDB Atlas
+2025-06-05 11:20:57,023 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 11:20:57,024 - mcp_api - INFO - Background monitoring thread started.
+2025-06-05 11:20:57,024 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 11:20:57.024326
+2025-06-05 11:21:15,889 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-05 11:21:15,889 - mcp_server - INFO - Collected 11 metrics
+2025-06-05 11:21:20,515 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': 'There is a clear upward trend in `http_request_duration_seconds_sum`, `http_requests_total` with status code 200, and `rate_limited_requests_total`. The `up` metric for localhost:8000 also shows a brief dip to 0, which could indicate an issue. The `api_errors_total` and `api_errors_created` metrics also show rate limiting and database failures are happening. All of these metrics suggest deeper analysis is warranted, so both anomaly detection and other tools should be triggered.'}
+2025-06-05 11:21:20,515 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': 'There is a clear upward trend in `http_request_duration_seconds_sum`, `http_requests_total` with status code 200, and `rate_limited_requests_total`. The `up` metric for localhost:8000 also shows a brief dip to 0, which could indicate an issue. The `api_errors_total` and `api_errors_created` metrics also show rate limiting and database failures are happening. All of these metrics suggest deeper analysis is warranted, so both anomaly detection and other tools should be triggered.'}
+Reason: There is a clear upward trend in `http_request_duration_seconds_sum`, `http_requests_total` with status code 200, and `rate_limited_requests_total`. The `up` metric for localhost:8000 also shows a brief dip to 0, which could indicate an issue. The `api_errors_total` and `api_errors_created` metrics also show rate limiting and database failures are happening. All of these metrics suggest deeper analysis is warranted, so both anomaly detection and other tools should be triggered.
+2025-06-05 11:21:26,346 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-05 11:21:26,606 - mcp_server - INFO - Detected 6 anomalies
+2025-06-05 11:21:32,196 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-05 11:21:32,196 - mcp_server - INFO - Prioritized 5 anomalies
+2025-06-05 11:21:32,197 - mcp_server - INFO - Processing 5 prioritized anomalies
+2025-06-05 11:21:32,198 - mcp_server - INFO - Action for priority 1: Check backend service health and error logs for details on 500 errors.
+2025-06-05 11:21:32,199 - mcp_server - INFO - Action for priority 2: Investigate database performance and potential issues causing query failures. Restart the services if necessary.
+2025-06-05 11:21:32,199 - mcp_server - INFO - Action for priority 3: Check database connectivity, query performance, and resource limits.
+2025-06-05 11:21:32,200 - mcp_server - INFO - Action for priority 4: Investigate rate limiting configuration and potential abuse.
+2025-06-05 11:21:32,201 - mcp_server - INFO - Action for priority 5: Review and adjust rate limiting configurations to accommodate traffic patterns or investigate potential abuse.
+2025-06-05 11:21:32,201 - mcp_server - INFO - Completed monitoring cycle in 35.18 seconds
+2025-06-05 11:21:32,210 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 11:26:32,211 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 11:26:32,212 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 11:26:32.212597
+2025-06-05 11:27:35,466 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-05 11:27:35,467 - mcp_server - INFO - Collected 11 metrics
+2025-06-05 11:27:40,047 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "There are several indicators of potential problems. 'api_errors_total' and 'api_errors_created' show consistent 'db_failure' errors which haven't increased over time, this should be investigated with log analyzers. 'api_errors_total' and 'http_requests_total' for status code 429 ('rate_limit') increment, indicating rate limiting; anomaly detection may help determine if this is unusual. Also, request duration is creeping up so we should check deep diagnostics. There are also constant 500 errors, which have not increased, but could be investigated with log analyzers."}
+2025-06-05 11:27:40,048 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "There are several indicators of potential problems. 'api_errors_total' and 'api_errors_created' show consistent 'db_failure' errors which haven't increased over time, this should be investigated with log analyzers. 'api_errors_total' and 'http_requests_total' for status code 429 ('rate_limit') increment, indicating rate limiting; anomaly detection may help determine if this is unusual. Also, request duration is creeping up so we should check deep diagnostics. There are also constant 500 errors, which have not increased, but could be investigated with log analyzers."}
+Reason: There are several indicators of potential problems. 'api_errors_total' and 'api_errors_created' show consistent 'db_failure' errors which haven't increased over time, this should be investigated with log analyzers. 'api_errors_total' and 'http_requests_total' for status code 429 ('rate_limit') increment, indicating rate limiting; anomaly detection may help determine if this is unusual. Also, request duration is creeping up so we should check deep diagnostics. There are also constant 500 errors, which have not increased, but could be investigated with log analyzers.
+2025-06-05 11:27:47,782 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-05 11:27:47,829 - mcp_server - INFO - Detected 10 anomalies
+2025-06-05 11:27:56,387 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-05 11:27:56,388 - mcp_server - INFO - Prioritized 10 anomalies
+2025-06-05 11:27:56,389 - mcp_server - INFO - Processing 10 prioritized anomalies
+2025-06-05 11:27:56,390 - mcp_server - INFO - Action for priority 1: Investigate backend service health and error handling. Check logs for potential issues.
+2025-06-05 11:27:56,390 - mcp_server - INFO - Action for priority 2: Investigate backend service health and error handling.
+2025-06-05 11:27:56,391 - mcp_server - INFO - Action for priority 2: Investigate backend service health and error handling.
+2025-06-05 11:27:56,392 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration and backend performance.
+2025-06-05 11:27:56,392 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration and backend performance.
+2025-06-05 11:27:56,393 - mcp_server - INFO - Action for priority 3: Check database connection, query performance, and resource utilization.
+2025-06-05 11:27:56,394 - mcp_server - INFO - Action for priority 3: Check database connection, query performance, and resource utilization.
+2025-06-05 11:27:56,394 - mcp_server - INFO - Action for priority 4: Investigate rate limiting configuration and backend performance.
+2025-06-05 11:27:56,395 - mcp_server - INFO - Action for priority 4: Investigate rate limiting configuration and backend performance.
+2025-06-05 11:27:56,396 - mcp_server - INFO - Action for priority 5: Monitor memory usage and garbage collection behavior.
+2025-06-05 11:27:56,396 - mcp_server - INFO - Completed monitoring cycle in 84.18 seconds
+2025-06-05 11:27:56,406 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 11:32:56,407 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 11:32:56,408 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 11:32:56.408564
+2025-06-05 11:34:01,304 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-05 11:34:01,304 - mcp_server - INFO - Collected 10 metrics
+2025-06-05 11:34:05,688 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': 'The rate_limited_requests_total and http_requests_total with status_code 429 are increasing, indicating a potential rate limiting issue. The api_errors_total also shows an increase for rate_limit errors. The db_query_failures_total and api_errors_total with db_failure are constant, suggesting no recent database issues. http_request_duration_seconds_sum for GET requests is also gradually increasing, which, combined with the rate limiting issues, warrants further investigation using log analyzers and deep diagnostics to determine the root cause. The anomalous behavior is further indicated by the fact that `api_errors_created` and `db_query_failures_created` metrics are flat despite the issues reported by other metrics.'}
+2025-06-05 11:34:05,689 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': 'The rate_limited_requests_total and http_requests_total with status_code 429 are increasing, indicating a potential rate limiting issue. The api_errors_total also shows an increase for rate_limit errors. The db_query_failures_total and api_errors_total with db_failure are constant, suggesting no recent database issues. http_request_duration_seconds_sum for GET requests is also gradually increasing, which, combined with the rate limiting issues, warrants further investigation using log analyzers and deep diagnostics to determine the root cause. The anomalous behavior is further indicated by the fact that `api_errors_created` and `db_query_failures_created` metrics are flat despite the issues reported by other metrics.'}
+Reason: The rate_limited_requests_total and http_requests_total with status_code 429 are increasing, indicating a potential rate limiting issue. The api_errors_total also shows an increase for rate_limit errors. The db_query_failures_total and api_errors_total with db_failure are constant, suggesting no recent database issues. http_request_duration_seconds_sum for GET requests is also gradually increasing, which, combined with the rate limiting issues, warrants further investigation using log analyzers and deep diagnostics to determine the root cause. The anomalous behavior is further indicated by the fact that `api_errors_created` and `db_query_failures_created` metrics are flat despite the issues reported by other metrics.
+2025-06-05 11:34:10,207 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-05 11:34:10,240 - mcp_server - INFO - Detected 5 anomalies
+2025-06-05 11:34:15,124 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-05 11:34:15,125 - mcp_server - INFO - Prioritized 5 anomalies
+2025-06-05 11:34:15,125 - mcp_server - INFO - Processing 5 prioritized anomalies
+2025-06-05 11:34:15,126 - mcp_server - INFO - Action for priority 1: Check the application logs for error details. Investigate backend service health and dependencies.
+2025-06-05 11:34:15,126 - mcp_server - INFO - Action for priority 2: Check application logs and dependent services for errors.
+2025-06-05 11:34:15,127 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration and adjust as needed. Monitor application performance and resource usage.
+2025-06-05 11:34:15,127 - mcp_server - INFO - Action for priority 3: Check database connection, query performance and resource utilization. Restart database if necessary.
+2025-06-05 11:34:15,128 - mcp_server - INFO - Action for priority 4: Monitor memory usage and adjust garbage collection settings. Investigate potential memory leaks.
+2025-06-05 11:34:15,129 - mcp_server - INFO - Completed monitoring cycle in 78.72 seconds
+2025-06-05 11:34:15,134 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 11:39:15,135 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 11:39:15,135 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 11:39:15.135927
+2025-06-05 11:40:32,811 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-05 11:40:32,811 - mcp_server - INFO - Collected 17 metrics
+2025-06-05 11:40:39,529 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "Anomaly detection is triggered due to an increase in 'api_errors_total' for 'db_failure' and 'rate_limit' error types, and also the 'http_requests_total' for status code '500' at localhost:8000. Additionally, the 'rate_limited_requests_total' has increased. The increase in 500 errors and rate limits indicates potential service degradation. Because of this, 'run_other_tools' is set to true to gather information about the root cause."}
+2025-06-05 11:40:39,529 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "Anomaly detection is triggered due to an increase in 'api_errors_total' for 'db_failure' and 'rate_limit' error types, and also the 'http_requests_total' for status code '500' at localhost:8000. Additionally, the 'rate_limited_requests_total' has increased. The increase in 500 errors and rate limits indicates potential service degradation. Because of this, 'run_other_tools' is set to true to gather information about the root cause."}
+Reason: Anomaly detection is triggered due to an increase in 'api_errors_total' for 'db_failure' and 'rate_limit' error types, and also the 'http_requests_total' for status code '500' at localhost:8000. Additionally, the 'rate_limited_requests_total' has increased. The increase in 500 errors and rate limits indicates potential service degradation. Because of this, 'run_other_tools' is set to true to gather information about the root cause.
+2025-06-05 11:40:45,922 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-05 11:40:45,952 - mcp_server - INFO - Detected 6 anomalies
+2025-06-05 11:40:51,275 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-05 11:40:51,275 - mcp_server - INFO - Prioritized 6 anomalies
+2025-06-05 11:40:51,276 - mcp_server - INFO - Processing 6 prioritized anomalies
+2025-06-05 11:40:51,276 - mcp_server - INFO - Action for priority 1: Check backend service health and investigate error logs.
+2025-06-05 11:40:51,276 - mcp_server - INFO - Action for priority 2: Investigate rate limiting configuration and backend service performance.
+2025-06-05 11:40:51,276 - mcp_server - INFO - Action for priority 2: Investigate database connection and query performance.
+2025-06-05 11:40:51,277 - mcp_server - INFO - Action for priority 2: Investigate rate limiting configuration and backend service performance.
+2025-06-05 11:40:51,277 - mcp_server - INFO - Action for priority 2: Investigate internal server errors and check the application logs.
+2025-06-05 11:40:51,277 - mcp_server - INFO - Action for priority 3: Monitor Python garbage collection behavior and optimize code.
+2025-06-05 11:40:51,277 - mcp_server - INFO - Completed monitoring cycle in 96.14 seconds
+2025-06-05 11:40:51,280 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 11:45:51,281 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 11:45:51,281 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 11:45:51.281598
+2025-06-05 11:46:56,540 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-05 11:46:56,540 - mcp_server - INFO - Collected 14 metrics
+2025-06-05 11:47:01,105 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' metric shows an increase in 'db_failure' and 'rate_limit' errors, signaling a potential problem. The metric 'http_requests_total' shows that the number of 429 and 500 errors are appearing. The 'up' metric shows intermittent downtime for the instance localhost:8000. Therefore, anomaly detection should be run to identify the scope and impact. Additionally, other tools like log analyzers and deep diagnostics should be run to pinpoint the root cause of these errors and instance unavailability."}
+2025-06-05 11:47:01,106 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' metric shows an increase in 'db_failure' and 'rate_limit' errors, signaling a potential problem. The metric 'http_requests_total' shows that the number of 429 and 500 errors are appearing. The 'up' metric shows intermittent downtime for the instance localhost:8000. Therefore, anomaly detection should be run to identify the scope and impact. Additionally, other tools like log analyzers and deep diagnostics should be run to pinpoint the root cause of these errors and instance unavailability."}
+Reason: The 'api_errors_total' metric shows an increase in 'db_failure' and 'rate_limit' errors, signaling a potential problem. The metric 'http_requests_total' shows that the number of 429 and 500 errors are appearing. The 'up' metric shows intermittent downtime for the instance localhost:8000. Therefore, anomaly detection should be run to identify the scope and impact. Additionally, other tools like log analyzers and deep diagnostics should be run to pinpoint the root cause of these errors and instance unavailability.
+2025-06-05 11:47:05,874 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-05 11:47:05,920 - mcp_server - INFO - Detected 5 anomalies
+2025-06-05 11:47:11,360 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-05 11:47:11,361 - mcp_server - INFO - Prioritized 5 anomalies
+2025-06-05 11:47:11,361 - mcp_server - INFO - Processing 5 prioritized anomalies
+2025-06-05 11:47:11,362 - mcp_server - INFO - Action for priority 1: Investigate internal server errors
+2025-06-05 11:47:11,363 - mcp_server - INFO - Action for priority 2: Check backend service health
+2025-06-05 11:47:11,363 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration and usage patterns.
+2025-06-05 11:47:11,364 - mcp_server - INFO - Action for priority 4: Investigate rate limiting configuration and usage patterns.
+2025-06-05 11:47:11,365 - mcp_server - INFO - Action for priority 5: Check database connectivity and query performance.
+2025-06-05 11:47:11,365 - mcp_server - INFO - Completed monitoring cycle in 80.08 seconds
+2025-06-05 11:47:11,374 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 11:50:18,010 - asyncio - ERROR - Exception in callback _ProactorBasePipeTransport._call_connection_lost()
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost()>
+Traceback (most recent call last):
+  File "C:\Users\Intern-Harish\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Intern-Harish\AppData\Local\Programs\Python\Python313\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-06-05 11:50:18,266 - asyncio - ERROR - Exception in callback _ProactorBasePipeTransport._call_connection_lost()
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost()>
+Traceback (most recent call last):
+  File "C:\Users\Intern-Harish\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Intern-Harish\AppData\Local\Programs\Python\Python313\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-06-05 11:52:11,375 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 11:52:11,376 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 11:52:11.376617
+2025-06-05 11:53:19,836 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-05 11:53:19,836 - mcp_server - INFO - Collected 10 metrics
+2025-06-05 11:53:23,152 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "Anomaly detection is triggered due to the intermittent failures of instance localhost:8000, as indicated by the 'up' metric fluctuating between 1 and 0. The increase in 'api_errors_total' and the presence of 'db_failure' and 'rate_limit' errors warrant the use of other tools like log analyzers and deep diagnostics to pinpoint the root cause of these errors and the intermittent server availability. Additionally, the 'http_request_duration_seconds_sum' metric shows an increasing trend, suggesting potential performance degradation that warrants investigation with other tools."}
+2025-06-05 11:53:23,152 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "Anomaly detection is triggered due to the intermittent failures of instance localhost:8000, as indicated by the 'up' metric fluctuating between 1 and 0. The increase in 'api_errors_total' and the presence of 'db_failure' and 'rate_limit' errors warrant the use of other tools like log analyzers and deep diagnostics to pinpoint the root cause of these errors and the intermittent server availability. Additionally, the 'http_request_duration_seconds_sum' metric shows an increasing trend, suggesting potential performance degradation that warrants investigation with other tools."}
+Reason: Anomaly detection is triggered due to the intermittent failures of instance localhost:8000, as indicated by the 'up' metric fluctuating between 1 and 0. The increase in 'api_errors_total' and the presence of 'db_failure' and 'rate_limit' errors warrant the use of other tools like log analyzers and deep diagnostics to pinpoint the root cause of these errors and the intermittent server availability. Additionally, the 'http_request_duration_seconds_sum' metric shows an increasing trend, suggesting potential performance degradation that warrants investigation with other tools.
+2025-06-05 11:53:27,183 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-05 11:53:27,223 - mcp_server - INFO - Detected 4 anomalies
+2025-06-05 11:53:31,216 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-05 11:53:31,216 - mcp_server - INFO - Prioritized 3 anomalies
+2025-06-05 11:53:31,217 - mcp_server - INFO - Processing 3 prioritized anomalies
+2025-06-05 11:53:31,217 - mcp_server - INFO - Action for priority 1: Investigate rate limiting configuration and adjust limits if necessary.
+2025-06-05 11:53:31,217 - mcp_server - INFO - Action for priority 1: Investigate the source of rate limited requests and potential denial-of-service attacks.
+2025-06-05 11:53:31,217 - mcp_server - INFO - Action for priority 2: Check database connection and query performance. Inspect database logs for errors.
+2025-06-05 11:53:31,217 - mcp_server - INFO - Completed monitoring cycle in 79.84 seconds
+2025-06-05 11:53:31,219 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 11:58:31,220 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 11:58:31,220 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 11:58:31.220747
+2025-06-05 11:59:50,595 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-05 11:59:50,596 - mcp_server - INFO - Collected 15 metrics
+2025-06-05 11:59:55,004 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The metric 'api_errors_total' shows increasing db_failure and rate_limit errors. Also, the http_requests_total metric contains 429 and 500 status codes, which indicates potential issues. In addition, 'http_request_duration_seconds_count' and 'http_request_duration_seconds_sum' are rising steadily, which might indicate a performance issue. Therefore, both anomaly detection and other tools should be run to further investigate these issues."}
+2025-06-05 11:59:55,004 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The metric 'api_errors_total' shows increasing db_failure and rate_limit errors. Also, the http_requests_total metric contains 429 and 500 status codes, which indicates potential issues. In addition, 'http_request_duration_seconds_count' and 'http_request_duration_seconds_sum' are rising steadily, which might indicate a performance issue. Therefore, both anomaly detection and other tools should be run to further investigate these issues."}
+Reason: The metric 'api_errors_total' shows increasing db_failure and rate_limit errors. Also, the http_requests_total metric contains 429 and 500 status codes, which indicates potential issues. In addition, 'http_request_duration_seconds_count' and 'http_request_duration_seconds_sum' are rising steadily, which might indicate a performance issue. Therefore, both anomaly detection and other tools should be run to further investigate these issues.
+2025-06-05 12:00:02,038 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-05 12:00:02,075 - mcp_server - INFO - Detected 8 anomalies
+2025-06-05 12:00:09,088 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-05 12:00:09,088 - mcp_server - INFO - Prioritized 7 anomalies
+2025-06-05 12:00:09,089 - mcp_server - INFO - Processing 7 prioritized anomalies
+2025-06-05 12:00:09,090 - mcp_server - INFO - Action for priority 1: Check application logs and dependencies for errors.
+2025-06-05 12:00:09,090 - mcp_server - INFO - Action for priority 2: Check backend service health and error logs.
+2025-06-05 12:00:09,091 - mcp_server - INFO - Action for priority 2: Investigate rate limiting configuration and client behavior.
+2025-06-05 12:00:09,091 - mcp_server - INFO - Action for priority 2: Investigate rate limiting configuration and client behavior.
+2025-06-05 12:00:09,092 - mcp_server - INFO - Action for priority 3: Check database connectivity and query performance.
+2025-06-05 12:00:09,093 - mcp_server - INFO - Action for priority 4: Investigate rate limiting configuration.
+2025-06-05 12:00:09,093 - mcp_server - INFO - Action for priority 4: Investigate rate limiting configuration.
+2025-06-05 12:00:09,094 - mcp_server - INFO - Completed monitoring cycle in 97.87 seconds
+2025-06-05 12:00:09,096 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 12:05:09,097 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 12:05:09,097 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 12:05:09.097684
+2025-06-05 12:06:36,786 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-05 12:06:36,786 - mcp_server - INFO - Collected 20 metrics
+2025-06-05 12:06:42,304 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The metrics indicate a potential anomaly. The 'api_errors_total' and 'db_query_failures_total' metrics for 'db_failure' error type on instance 'localhost:8000' show a sudden increase in the last few data points, increasing from 21 to 23. Additionally, 'http_requests_total' is showing an increase in 429 and 500 status codes. This requires log analysis and deeper diagnostics to uncover the root cause."}
+2025-06-05 12:06:42,306 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The metrics indicate a potential anomaly. The 'api_errors_total' and 'db_query_failures_total' metrics for 'db_failure' error type on instance 'localhost:8000' show a sudden increase in the last few data points, increasing from 21 to 23. Additionally, 'http_requests_total' is showing an increase in 429 and 500 status codes. This requires log analysis and deeper diagnostics to uncover the root cause."}
+Reason: The metrics indicate a potential anomaly. The 'api_errors_total' and 'db_query_failures_total' metrics for 'db_failure' error type on instance 'localhost:8000' show a sudden increase in the last few data points, increasing from 21 to 23. Additionally, 'http_requests_total' is showing an increase in 429 and 500 status codes. This requires log analysis and deeper diagnostics to uncover the root cause.
+2025-06-05 12:06:50,042 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-05 12:06:50,074 - mcp_server - INFO - Detected 8 anomalies
+2025-06-05 12:06:56,918 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-05 12:06:56,919 - mcp_server - INFO - Prioritized 6 anomalies
+2025-06-05 12:06:56,919 - mcp_server - INFO - Processing 6 prioritized anomalies
+2025-06-05 12:06:56,920 - mcp_server - INFO - Action for priority 1: Investigate the root cause of 500 errors
+2025-06-05 12:06:56,921 - mcp_server - INFO - Action for priority 1: Investigate the root cause of 500 errors
+2025-06-05 12:06:56,921 - mcp_server - INFO - Action for priority 2: Check database connection and query performance
+2025-06-05 12:06:56,922 - mcp_server - INFO - Action for priority 4: Review rate limiting configuration and client behavior.
+2025-06-05 12:06:56,923 - mcp_server - INFO - Action for priority 5: Investigate rate limiting configuration and potential abuse
+2025-06-05 12:06:56,923 - mcp_server - INFO - Action for priority 6: Investigate memory management
+2025-06-05 12:06:56,924 - mcp_server - INFO - Completed monitoring cycle in 107.83 seconds
+2025-06-05 12:06:56,931 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 12:11:56,932 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 12:11:56,932 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 12:11:56.932753
+2025-06-05 12:13:21,538 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-05 12:13:21,538 - mcp_server - INFO - Collected 18 metrics
+2025-06-05 12:13:27,297 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' metric shows a consistent value for both 'db_failure' and 'rate_limit' error types, followed by a jump in the 'db_failure' count. This indicates a potential issue that warrants anomaly detection. Additionally, there are 429 and 500 HTTP errors. These errors, combined with the scrape duration increase at timestamp 1749105741, suggest running other tools like log analyzers to investigate the root cause."}
+2025-06-05 12:13:27,297 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' metric shows a consistent value for both 'db_failure' and 'rate_limit' error types, followed by a jump in the 'db_failure' count. This indicates a potential issue that warrants anomaly detection. Additionally, there are 429 and 500 HTTP errors. These errors, combined with the scrape duration increase at timestamp 1749105741, suggest running other tools like log analyzers to investigate the root cause."}
+Reason: The 'api_errors_total' metric shows a consistent value for both 'db_failure' and 'rate_limit' error types, followed by a jump in the 'db_failure' count. This indicates a potential issue that warrants anomaly detection. Additionally, there are 429 and 500 HTTP errors. These errors, combined with the scrape duration increase at timestamp 1749105741, suggest running other tools like log analyzers to investigate the root cause.
+2025-06-05 12:13:34,875 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-05 12:13:34,918 - mcp_server - INFO - Detected 9 anomalies
+2025-06-05 12:13:43,887 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-05 12:13:43,888 - mcp_server - INFO - Prioritized 9 anomalies
+2025-06-05 12:13:43,888 - mcp_server - INFO - Processing 9 prioritized anomalies
+2025-06-05 12:13:43,888 - mcp_server - INFO - Action for priority 1: Scale up application to handle increased load
+2025-06-05 12:13:43,888 - mcp_server - INFO - Action for priority 2: Investigate database connection and query performance
+2025-06-05 12:13:43,888 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration and resource allocation
+2025-06-05 12:13:43,889 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration and resource allocation
+2025-06-05 12:13:43,889 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration and resource allocation
+2025-06-05 12:13:43,889 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration and resource allocation
+2025-06-05 12:13:43,890 - mcp_server - INFO - Action for priority 3: Check application logs for errors related to HTTP 500
+2025-06-05 12:13:43,890 - mcp_server - INFO - Action for priority 4: Investigate endpoint /metrics
+2025-06-05 12:13:43,890 - mcp_server - INFO - Action for priority 5: Check memory usage and GC settings
+2025-06-05 12:13:43,890 - mcp_server - INFO - Completed monitoring cycle in 106.96 seconds
+2025-06-05 12:13:43,894 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 12:18:43,894 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 12:18:43,894 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 12:18:43.894898
+2025-06-05 12:19:57,844 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-05 12:19:57,844 - mcp_server - INFO - Collected 14 metrics
+2025-06-05 12:20:02,610 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' metric shows a change in value for 'db_failure' errors on instance localhost:8000, indicating a potential anomaly, and increasing 'rate_limit' errors. The presence of 429 and 500 HTTP status codes in 'http_requests_total' also warrants anomaly detection to investigate the root cause. The fact that the value of 'up' flipped to 0 then back to 1 for localhost:8000 triggers the need to run other tools to understand this intermittent connectivity. Overall request durations ('http_request_duration_seconds_bucket') are also increasing."}
+2025-06-05 12:20:02,611 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' metric shows a change in value for 'db_failure' errors on instance localhost:8000, indicating a potential anomaly, and increasing 'rate_limit' errors. The presence of 429 and 500 HTTP status codes in 'http_requests_total' also warrants anomaly detection to investigate the root cause. The fact that the value of 'up' flipped to 0 then back to 1 for localhost:8000 triggers the need to run other tools to understand this intermittent connectivity. Overall request durations ('http_request_duration_seconds_bucket') are also increasing."}
+Reason: The 'api_errors_total' metric shows a change in value for 'db_failure' errors on instance localhost:8000, indicating a potential anomaly, and increasing 'rate_limit' errors. The presence of 429 and 500 HTTP status codes in 'http_requests_total' also warrants anomaly detection to investigate the root cause. The fact that the value of 'up' flipped to 0 then back to 1 for localhost:8000 triggers the need to run other tools to understand this intermittent connectivity. Overall request durations ('http_request_duration_seconds_bucket') are also increasing.
+2025-06-05 12:20:08,095 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-05 12:20:08,130 - mcp_server - INFO - Detected 5 anomalies
+2025-06-05 12:20:12,341 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-05 12:20:12,341 - mcp_server - INFO - Prioritized 4 anomalies
+2025-06-05 12:20:12,341 - mcp_server - INFO - Processing 4 prioritized anomalies
+2025-06-05 12:20:12,342 - mcp_server - INFO - Action for priority 1: Investigate application logs for errors
+2025-06-05 12:20:12,342 - mcp_server - INFO - Action for priority 2: Investigate rate limiting configuration and potential abuse
+2025-06-05 12:20:12,342 - mcp_server - INFO - Action for priority 2: Check database connection, query performance, and resource usage
+2025-06-05 12:20:12,342 - mcp_server - INFO - Action for priority 2: Investigate rate limiting configuration and potential abuse
+2025-06-05 12:20:12,342 - mcp_server - INFO - Completed monitoring cycle in 88.45 seconds
+2025-06-05 12:20:12,346 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 12:25:12,346 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 12:25:12,347 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 12:25:12.347810
+2025-06-05 12:26:27,787 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-05 12:26:27,788 - mcp_server - INFO - Collected 19 metrics
+2025-06-05 12:26:34,514 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' metric shows a static count for 'db_failure' errors, which could indicate a persistent problem. The 'api_errors_total' for 'rate_limit' errors is slowly incrementing, possibly indicating a rate limiting issue. In addition, 'http_requests_total' shows increasing 429 and 500 errors, while the number of successful 200 requests is also rising. Therefore, anomaly detection should be run to identify potential root causes. Further, running other tools like log analyzers can reveal relevant error details and context, while deep diagnostics on the database can be helpful given the 'db_failure' errors."}
+2025-06-05 12:26:34,515 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' metric shows a static count for 'db_failure' errors, which could indicate a persistent problem. The 'api_errors_total' for 'rate_limit' errors is slowly incrementing, possibly indicating a rate limiting issue. In addition, 'http_requests_total' shows increasing 429 and 500 errors, while the number of successful 200 requests is also rising. Therefore, anomaly detection should be run to identify potential root causes. Further, running other tools like log analyzers can reveal relevant error details and context, while deep diagnostics on the database can be helpful given the 'db_failure' errors."}
+Reason: The 'api_errors_total' metric shows a static count for 'db_failure' errors, which could indicate a persistent problem. The 'api_errors_total' for 'rate_limit' errors is slowly incrementing, possibly indicating a rate limiting issue. In addition, 'http_requests_total' shows increasing 429 and 500 errors, while the number of successful 200 requests is also rising. Therefore, anomaly detection should be run to identify potential root causes. Further, running other tools like log analyzers can reveal relevant error details and context, while deep diagnostics on the database can be helpful given the 'db_failure' errors.
+2025-06-05 12:26:39,606 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-05 12:26:39,649 - mcp_server - INFO - Detected 5 anomalies
+2025-06-05 12:26:44,262 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-05 12:26:44,262 - mcp_server - INFO - Prioritized 5 anomalies
+2025-06-05 12:26:44,263 - mcp_server - INFO - Processing 5 prioritized anomalies
+2025-06-05 12:26:44,263 - mcp_server - INFO - Action for priority 1: Investigate the cause of 500 errors. Check server logs and application code.
+2025-06-05 12:26:44,263 - mcp_server - INFO - Action for priority 2: Investigate rate limiting configuration and client behavior
+2025-06-05 12:26:44,264 - mcp_server - INFO - Action for priority 3: Check database connection and query performance
+2025-06-05 12:26:44,264 - mcp_server - INFO - Action for priority 4: Investigate rate limiting configuration and client behavior.
+2025-06-05 12:26:44,264 - mcp_server - INFO - Action for priority 5: Monitor memory usage and optimize garbage collection settings
+2025-06-05 12:26:44,264 - mcp_server - INFO - Completed monitoring cycle in 91.92 seconds
+2025-06-05 12:26:44,268 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 12:31:44,269 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 12:31:44,269 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 12:31:44.269539
+2025-06-05 12:33:00,512 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-05 12:33:00,512 - mcp_server - INFO - Collected 18 metrics
+2025-06-05 12:33:04,513 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' metric for 'db_failure' shows a value increase from 29 to 30 within the given time frame, indicating a possible issue. Additionally, the 'http_requests_total' metric shows an increase in 429 (Rate Limit) and 500 (Internal Server Error) status codes. These error increases warrant triggering anomaly detection and running other tools for deep diagnostics to analyze logs and identify root causes."}
+2025-06-05 12:33:04,513 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' metric for 'db_failure' shows a value increase from 29 to 30 within the given time frame, indicating a possible issue. Additionally, the 'http_requests_total' metric shows an increase in 429 (Rate Limit) and 500 (Internal Server Error) status codes. These error increases warrant triggering anomaly detection and running other tools for deep diagnostics to analyze logs and identify root causes."}
+Reason: The 'api_errors_total' metric for 'db_failure' shows a value increase from 29 to 30 within the given time frame, indicating a possible issue. Additionally, the 'http_requests_total' metric shows an increase in 429 (Rate Limit) and 500 (Internal Server Error) status codes. These error increases warrant triggering anomaly detection and running other tools for deep diagnostics to analyze logs and identify root causes.
+2025-06-05 12:33:10,631 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-05 12:33:10,673 - mcp_server - INFO - Detected 6 anomalies
+2025-06-05 12:33:15,113 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-05 12:33:15,113 - mcp_server - INFO - Prioritized 5 anomalies
+2025-06-05 12:33:15,114 - mcp_server - INFO - Processing 5 prioritized anomalies
+2025-06-05 12:33:15,114 - mcp_server - INFO - Action for priority 1: Investigate the root cause of the 500 errors. Check server logs and application code.
+2025-06-05 12:33:15,115 - mcp_server - INFO - Action for priority 1: Investigate rate limiting configuration and potential abuse. Check for DoS attacks.
+2025-06-05 12:33:15,116 - mcp_server - INFO - Action for priority 2: Check database connectivity and performance. Investigate slow queries and resource constraints.
+2025-06-05 12:33:15,117 - mcp_server - INFO - Action for priority 3: Review rate limiting policies and ensure they are not overly restrictive. Monitor resource utilization.
+2025-06-05 12:33:15,117 - mcp_server - INFO - Action for priority 4: Monitor memory usage and investigate potential memory leaks. Tune garbage collection settings if necessary.
+2025-06-05 12:33:15,118 - mcp_server - INFO - Completed monitoring cycle in 90.85 seconds
+2025-06-05 12:33:15,125 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 12:38:15,126 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 12:38:15,127 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 12:38:15.127340
+2025-06-05 12:39:22,339 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-05 12:39:22,340 - mcp_server - INFO - Collected 10 metrics
+2025-06-05 12:39:26,174 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'http_requests_total' metric shows an increasing number of 429 errors, indicating a rate limiting issue. The 'api_errors_total' also shows an increase in 'rate_limit' errors. This indicates potential service overload. The 'up' metric for instance localhost:8000 had a value of 0 at timestamp 1749107182 indicating a brief downtime, further justifying anomaly detection and the execution of other diagnostic tools to identify root cause."}
+2025-06-05 12:39:26,175 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'http_requests_total' metric shows an increasing number of 429 errors, indicating a rate limiting issue. The 'api_errors_total' also shows an increase in 'rate_limit' errors. This indicates potential service overload. The 'up' metric for instance localhost:8000 had a value of 0 at timestamp 1749107182 indicating a brief downtime, further justifying anomaly detection and the execution of other diagnostic tools to identify root cause."}
+Reason: The 'http_requests_total' metric shows an increasing number of 429 errors, indicating a rate limiting issue. The 'api_errors_total' also shows an increase in 'rate_limit' errors. This indicates potential service overload. The 'up' metric for instance localhost:8000 had a value of 0 at timestamp 1749107182 indicating a brief downtime, further justifying anomaly detection and the execution of other diagnostic tools to identify root cause.
+2025-06-05 12:39:31,172 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-05 12:39:31,208 - mcp_server - INFO - Detected 5 anomalies
+2025-06-05 12:39:36,066 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-05 12:39:36,066 - mcp_server - INFO - Prioritized 3 anomalies
+2025-06-05 12:39:36,067 - mcp_server - INFO - Processing 3 prioritized anomalies
+2025-06-05 12:39:36,067 - mcp_server - INFO - Action for priority 1: Investigate backend service health and error logs.
+2025-06-05 12:39:36,068 - mcp_server - INFO - Action for priority 2: Investigate database connectivity and query performance. Restart database if necessary.
+2025-06-05 12:39:36,068 - mcp_server - INFO - Action for priority 2: Investigate database connectivity and query performance
+2025-06-05 12:39:36,068 - mcp_server - INFO - Completed monitoring cycle in 80.94 seconds
+2025-06-05 12:39:36,072 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 12:44:36,073 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 12:44:36,073 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 12:44:36.073889
+2025-06-05 12:45:41,817 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-05 12:45:41,817 - mcp_server - INFO - Collected 17 metrics
+2025-06-05 12:45:47,582 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' metric shows a consistent increase in errors of type 'db_failure' and 'rate_limit' over the monitored period on instance localhost:8000, indicating a potential anomaly. The 'http_requests_total' metric also indicates increasing 429 and 500 errors. Additionally, running other tools is triggered to further diagnose the root cause of these errors, such as log analysis or deep diagnostics."}
+2025-06-05 12:45:47,583 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' metric shows a consistent increase in errors of type 'db_failure' and 'rate_limit' over the monitored period on instance localhost:8000, indicating a potential anomaly. The 'http_requests_total' metric also indicates increasing 429 and 500 errors. Additionally, running other tools is triggered to further diagnose the root cause of these errors, such as log analysis or deep diagnostics."}
+Reason: The 'api_errors_total' metric shows a consistent increase in errors of type 'db_failure' and 'rate_limit' over the monitored period on instance localhost:8000, indicating a potential anomaly. The 'http_requests_total' metric also indicates increasing 429 and 500 errors. Additionally, running other tools is triggered to further diagnose the root cause of these errors, such as log analysis or deep diagnostics.
+2025-06-05 12:45:53,425 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-05 12:45:53,466 - mcp_server - INFO - Detected 5 anomalies
+2025-06-05 12:45:58,963 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-05 12:45:58,963 - mcp_server - INFO - Prioritized 5 anomalies
+2025-06-05 12:45:58,964 - mcp_server - INFO - Processing 5 prioritized anomalies
+2025-06-05 12:45:58,965 - mcp_server - INFO - Action for priority 1: Investigate the cause of 500 errors on GET requests
+2025-06-05 12:45:58,965 - mcp_server - INFO - Action for priority 2: Investigate rate limiting configurations and resource availability
+2025-06-05 12:45:58,966 - mcp_server - INFO - Action for priority 2: Check application logs for errors and investigate the root cause of 500 errors
+2025-06-05 12:45:58,967 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configurations and resource availability
+2025-06-05 12:45:58,967 - mcp_server - INFO - Action for priority 4: Check database connectivity and query performance
+2025-06-05 12:45:58,968 - mcp_server - INFO - Completed monitoring cycle in 82.89 seconds
+2025-06-05 12:45:58,975 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 13:08:00,095 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 13:08:00,096 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 13:08:00.096745
+2025-06-05 13:09:11,737 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-05 13:09:11,738 - mcp_server - INFO - Collected 17 metrics
+2025-06-05 13:09:17,565 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The metric 'api_errors_total' shows an increase in both 'db_failure' and 'rate_limit' errors. Also, 'http_requests_total' for status code 500 increased. These increments across several error types indicate a potential issue, triggering anomaly detection. Due to the presence of 'db_failure' and 'rate_limit' errors, it is also wise to run additional tools like log analyzers and deep diagnostics to investigate the root cause."}
+2025-06-05 13:09:17,566 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The metric 'api_errors_total' shows an increase in both 'db_failure' and 'rate_limit' errors. Also, 'http_requests_total' for status code 500 increased. These increments across several error types indicate a potential issue, triggering anomaly detection. Due to the presence of 'db_failure' and 'rate_limit' errors, it is also wise to run additional tools like log analyzers and deep diagnostics to investigate the root cause."}
+Reason: The metric 'api_errors_total' shows an increase in both 'db_failure' and 'rate_limit' errors. Also, 'http_requests_total' for status code 500 increased. These increments across several error types indicate a potential issue, triggering anomaly detection. Due to the presence of 'db_failure' and 'rate_limit' errors, it is also wise to run additional tools like log analyzers and deep diagnostics to investigate the root cause.
+2025-06-05 13:09:24,193 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-05 13:09:24,436 - mcp_server - INFO - Detected 8 anomalies
+2025-06-05 13:09:30,854 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-05 13:09:30,855 - mcp_server - INFO - Prioritized 8 anomalies
+2025-06-05 13:09:30,855 - mcp_server - INFO - Processing 8 prioritized anomalies
+2025-06-05 13:09:30,856 - mcp_server - INFO - Action for priority 1: Check application logs for errors and investigate upstream dependencies.
+2025-06-05 13:09:30,857 - mcp_server - INFO - Action for priority 2: Investigate rate limiting configuration and adjust if necessary
+2025-06-05 13:09:30,857 - mcp_server - INFO - Action for priority 3: Investigate the cause of 500 errors
+2025-06-05 13:09:30,858 - mcp_server - INFO - Action for priority 3: Check application logs for errors.
+2025-06-05 13:09:30,859 - mcp_server - INFO - Action for priority 4: Check database connection and query performance.
+2025-06-05 13:09:30,860 - mcp_server - INFO - Action for priority 5: Investigate rate limiting configuration and adjust if necessary
+2025-06-05 13:09:30,860 - mcp_server - INFO - Action for priority 5: Investigate rate limiting configuration and adjust if necessary
+2025-06-05 13:09:30,861 - mcp_server - INFO - Action for priority 6: Monitor memory usage and GC activity.
+2025-06-05 13:09:30,862 - mcp_server - INFO - Completed monitoring cycle in 90.77 seconds
+2025-06-05 13:09:30,873 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 13:14:30,874 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 13:14:30,874 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 13:14:30.874493
+2025-06-05 13:15:30,845 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-05 13:15:30,845 - mcp_server - INFO - Collected 11 metrics
+2025-06-05 13:15:34,383 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' metric shows a consistent number of 'db_failure' errors and a gradual increase in 'rate_limit' errors. The 'http_requests_total' metric also confirms an increase in 429 (rate limit) responses. This indicates a potential issue with rate limiting that requires further investigation via anomaly detection to quantify the deviation from the norm, and log analysis to understand the root cause of the increased rate limiting."}
+2025-06-05 13:15:34,384 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' metric shows a consistent number of 'db_failure' errors and a gradual increase in 'rate_limit' errors. The 'http_requests_total' metric also confirms an increase in 429 (rate limit) responses. This indicates a potential issue with rate limiting that requires further investigation via anomaly detection to quantify the deviation from the norm, and log analysis to understand the root cause of the increased rate limiting."}
+Reason: The 'api_errors_total' metric shows a consistent number of 'db_failure' errors and a gradual increase in 'rate_limit' errors. The 'http_requests_total' metric also confirms an increase in 429 (rate limit) responses. This indicates a potential issue with rate limiting that requires further investigation via anomaly detection to quantify the deviation from the norm, and log analysis to understand the root cause of the increased rate limiting.
+2025-06-05 13:15:39,693 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-05 13:15:39,733 - mcp_server - INFO - Detected 6 anomalies
+2025-06-05 13:15:45,455 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-05 13:15:45,456 - mcp_server - INFO - Prioritized 6 anomalies
+2025-06-05 13:15:45,457 - mcp_server - INFO - Processing 6 prioritized anomalies
+2025-06-05 13:15:45,458 - mcp_server - INFO - Action for priority 1: Check application logs and backend services for errors.
+2025-06-05 13:15:45,459 - mcp_server - INFO - Action for priority 2: Investigate rate limiting configuration and client behavior
+2025-06-05 13:15:45,459 - mcp_server - INFO - Action for priority 2: Check database connectivity and query performance
+2025-06-05 13:15:45,460 - mcp_server - INFO - Action for priority 2: Investigate and adjust rate limiting configuration.
+2025-06-05 13:15:45,461 - mcp_server - INFO - Action for priority 3: Verify the health and configuration of the prometheus agent and the target application.
+2025-06-05 13:15:45,461 - mcp_server - INFO - Action for priority 3: Investigate the application and Prometheus configuration for changes in the number of series being exposed.
+2025-06-05 13:15:45,462 - mcp_server - INFO - Completed monitoring cycle in 74.59 seconds
+2025-06-05 13:15:45,472 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 13:20:45,473 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 13:20:45,473 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 13:20:45.473748
+2025-06-05 13:21:54,161 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-05 13:21:54,161 - mcp_server - INFO - Collected 18 metrics
+2025-06-05 13:21:59,086 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' metric shows an increase in both 'db_failure' and 'rate_limit' errors on localhost:8000. Also the 'http_requests_total' metric shows an increase in 429 and 500 errors. While the 'up' metric is still 1, indicating that the instances are up, the increase in errors warrants running anomaly detection and other diagnostic tools to identify the root cause of the increased error rates."}
+2025-06-05 13:21:59,087 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' metric shows an increase in both 'db_failure' and 'rate_limit' errors on localhost:8000. Also the 'http_requests_total' metric shows an increase in 429 and 500 errors. While the 'up' metric is still 1, indicating that the instances are up, the increase in errors warrants running anomaly detection and other diagnostic tools to identify the root cause of the increased error rates."}
+Reason: The 'api_errors_total' metric shows an increase in both 'db_failure' and 'rate_limit' errors on localhost:8000. Also the 'http_requests_total' metric shows an increase in 429 and 500 errors. While the 'up' metric is still 1, indicating that the instances are up, the increase in errors warrants running anomaly detection and other diagnostic tools to identify the root cause of the increased error rates.
+2025-06-05 13:22:07,281 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-05 13:22:07,585 - mcp_server - INFO - Detected 10 anomalies
+2025-06-05 13:22:15,689 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-05 13:22:15,690 - mcp_server - INFO - Prioritized 9 anomalies
+2025-06-05 13:22:15,690 - mcp_server - INFO - Processing 9 prioritized anomalies
+2025-06-05 13:22:15,691 - mcp_server - INFO - Action for priority 1: Investigate application logs for errors.
+2025-06-05 13:22:15,692 - mcp_server - INFO - Action for priority 2: Investigate application logs for errors.
+2025-06-05 13:22:15,692 - mcp_server - INFO - Action for priority 2: Check backend service health
+2025-06-05 13:22:15,693 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration or backend performance.
+2025-06-05 13:22:15,693 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration or backend performance.
+2025-06-05 13:22:15,694 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration or backend performance.
+2025-06-05 13:22:15,695 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration or backend performance.
+2025-06-05 13:22:15,695 - mcp_server - INFO - Action for priority 3: Check database connection and performance.
+2025-06-05 13:22:15,696 - mcp_server - INFO - Action for priority 4: Check Prometheus server and target application
+2025-06-05 13:22:15,696 - mcp_server - INFO - Completed monitoring cycle in 90.22 seconds
+2025-06-05 13:22:15,704 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 13:27:15,705 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 13:27:15,706 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 13:27:15.706282
+2025-06-05 13:28:23,505 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-05 13:28:23,505 - mcp_server - INFO - Collected 12 metrics
+2025-06-05 13:28:27,443 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' metric shows increments for 'db_failure' and 'rate_limit' error types, indicating a potential issue. Also, the 'http_requests_total' metric shows increments for 429 (Rate Limit Exceeded) and 500 (Internal Server Error) status codes, warranting anomaly detection. An increase in request duration, observed in 'http_request_duration_seconds_bucket', coupled with the errors, suggests performance issues or bottlenecks; thus, additional tools for deep diagnostics and log analysis should be run to investigate the root cause of the errors and performance degradation."}
+2025-06-05 13:28:27,443 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' metric shows increments for 'db_failure' and 'rate_limit' error types, indicating a potential issue. Also, the 'http_requests_total' metric shows increments for 429 (Rate Limit Exceeded) and 500 (Internal Server Error) status codes, warranting anomaly detection. An increase in request duration, observed in 'http_request_duration_seconds_bucket', coupled with the errors, suggests performance issues or bottlenecks; thus, additional tools for deep diagnostics and log analysis should be run to investigate the root cause of the errors and performance degradation."}
+Reason: The 'api_errors_total' metric shows increments for 'db_failure' and 'rate_limit' error types, indicating a potential issue. Also, the 'http_requests_total' metric shows increments for 429 (Rate Limit Exceeded) and 500 (Internal Server Error) status codes, warranting anomaly detection. An increase in request duration, observed in 'http_request_duration_seconds_bucket', coupled with the errors, suggests performance issues or bottlenecks; thus, additional tools for deep diagnostics and log analysis should be run to investigate the root cause of the errors and performance degradation.
+2025-06-05 13:28:32,826 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-05 13:28:32,858 - mcp_server - INFO - Detected 6 anomalies
+2025-06-05 13:28:38,762 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-05 13:28:38,763 - mcp_server - INFO - Prioritized 6 anomalies
+2025-06-05 13:28:38,764 - mcp_server - INFO - Processing 6 prioritized anomalies
+2025-06-05 13:28:38,765 - mcp_server - INFO - Action for priority 1: Investigate the cause of the 500 errors and potential service degradation.
+2025-06-05 13:28:38,765 - mcp_server - INFO - Action for priority 1: Check backend service health and error logs.
+2025-06-05 13:28:38,766 - mcp_server - INFO - Action for priority 2: Check the database availability and query performance.
+2025-06-05 13:28:38,767 - mcp_server - INFO - Action for priority 2: Check database connection and query performance.
+2025-06-05 13:28:38,768 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration and potential abuse.
+2025-06-05 13:28:38,769 - mcp_server - INFO - Action for priority 4: Review rate limiting policies and resource allocation.
+2025-06-05 13:28:38,769 - mcp_server - INFO - Completed monitoring cycle in 83.06 seconds
+2025-06-05 13:28:38,779 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 13:33:38,780 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 13:33:38,781 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 13:33:38.781613
+2025-06-05 13:34:36,815 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-05 13:34:36,815 - mcp_server - INFO - Collected 11 metrics
+2025-06-05 13:34:39,844 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "Rate limit errors (status code 429) are increasing, and db_failure errors are consistently present. This indicates a potential anomaly in request patterns or database connectivity. Additionally, one 'up' metric for localhost:8000 briefly dropped to 0.0. Therefore, running additional tools, such as log analyzers and deep diagnostics, is recommended to investigate the root cause and impact of these issues."}
+2025-06-05 13:34:39,845 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "Rate limit errors (status code 429) are increasing, and db_failure errors are consistently present. This indicates a potential anomaly in request patterns or database connectivity. Additionally, one 'up' metric for localhost:8000 briefly dropped to 0.0. Therefore, running additional tools, such as log analyzers and deep diagnostics, is recommended to investigate the root cause and impact of these issues."}
+Reason: Rate limit errors (status code 429) are increasing, and db_failure errors are consistently present. This indicates a potential anomaly in request patterns or database connectivity. Additionally, one 'up' metric for localhost:8000 briefly dropped to 0.0. Therefore, running additional tools, such as log analyzers and deep diagnostics, is recommended to investigate the root cause and impact of these issues.
+2025-06-05 13:34:45,148 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-05 13:34:45,192 - mcp_server - INFO - Detected 6 anomalies
+2025-06-05 13:34:50,932 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-05 13:34:50,932 - mcp_server - INFO - Prioritized 5 anomalies
+2025-06-05 13:34:50,932 - mcp_server - INFO - Processing 5 prioritized anomalies
+2025-06-05 13:34:50,933 - mcp_server - INFO - Action for priority 1: Check backend service health, investigate error logs, and monitor resource utilization.
+2025-06-05 13:34:50,933 - mcp_server - INFO - Action for priority 2: Investigate rate limiting configuration and backend service performance.
+2025-06-05 13:34:50,933 - mcp_server - INFO - Action for priority 2: Investigate rate limiting configuration.
+2025-06-05 13:34:50,933 - mcp_server - INFO - Action for priority 3: Check database connectivity and query performance.
+2025-06-05 13:34:50,933 - mcp_server - INFO - Action for priority 3: Check database connectivity and query performance.
+2025-06-05 13:34:50,934 - mcp_server - INFO - Completed monitoring cycle in 72.15 seconds
+2025-06-05 13:34:50,937 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 13:39:50,938 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 13:39:50,939 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 13:39:50.939755
+2025-06-05 13:41:06,219 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-05 13:41:06,220 - mcp_server - INFO - Collected 18 metrics
+2025-06-05 13:41:11,819 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The metric 'api_errors_total' shows an increase in both 'db_failure' and 'rate_limit' errors. Additionally, HTTP 500 errors have appeared, indicating a severe issue. Anomaly detection should be triggered to identify the root cause. Also, deeper diagnostics such as log analysis would be beneficial to quickly find the reason for the increased errors."}
+2025-06-05 13:41:11,819 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The metric 'api_errors_total' shows an increase in both 'db_failure' and 'rate_limit' errors. Additionally, HTTP 500 errors have appeared, indicating a severe issue. Anomaly detection should be triggered to identify the root cause. Also, deeper diagnostics such as log analysis would be beneficial to quickly find the reason for the increased errors."}
+Reason: The metric 'api_errors_total' shows an increase in both 'db_failure' and 'rate_limit' errors. Additionally, HTTP 500 errors have appeared, indicating a severe issue. Anomaly detection should be triggered to identify the root cause. Also, deeper diagnostics such as log analysis would be beneficial to quickly find the reason for the increased errors.
+2025-06-05 13:41:18,398 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-05 13:41:18,431 - mcp_server - INFO - Detected 6 anomalies
+2025-06-05 13:41:23,907 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-05 13:41:23,907 - mcp_server - INFO - Prioritized 5 anomalies
+2025-06-05 13:41:23,908 - mcp_server - INFO - Processing 5 prioritized anomalies
+2025-06-05 13:41:23,908 - mcp_server - INFO - Action for priority 1: Check the backend service logs for errors and restart the service if needed.
+2025-06-05 13:41:23,909 - mcp_server - INFO - Action for priority 2: Investigate server logs for errors and check for potential issues in the application code.
+2025-06-05 13:41:23,910 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration and usage patterns.
+2025-06-05 13:41:23,910 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration and usage patterns.
+2025-06-05 13:41:23,911 - mcp_server - INFO - Action for priority 4: Profile the application to identify potential memory leaks or inefficient garbage collection.
+2025-06-05 13:41:23,912 - mcp_server - INFO - Completed monitoring cycle in 92.97 seconds
+2025-06-05 13:41:23,923 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 13:46:23,924 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 13:46:23,925 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 13:46:23.925535
+2025-06-05 13:47:25,202 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-05 13:47:25,202 - mcp_server - INFO - Collected 13 metrics
+2025-06-05 13:47:29,360 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The `api_errors_total` metric shows a constant increase in rate limit errors, specifically moving from 133 to 135 within the observed period. There's also a constant number of DB failures and a 500 response code. This persistent error pattern suggests a potential anomaly that warrants further investigation via anomaly detection. Additionally, the presence of rate limiting and db failure errors indicates a need to run log analyzers and deep diagnostics to understand the root cause."}
+2025-06-05 13:47:29,361 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The `api_errors_total` metric shows a constant increase in rate limit errors, specifically moving from 133 to 135 within the observed period. There's also a constant number of DB failures and a 500 response code. This persistent error pattern suggests a potential anomaly that warrants further investigation via anomaly detection. Additionally, the presence of rate limiting and db failure errors indicates a need to run log analyzers and deep diagnostics to understand the root cause."}
+Reason: The `api_errors_total` metric shows a constant increase in rate limit errors, specifically moving from 133 to 135 within the observed period. There's also a constant number of DB failures and a 500 response code. This persistent error pattern suggests a potential anomaly that warrants further investigation via anomaly detection. Additionally, the presence of rate limiting and db failure errors indicates a need to run log analyzers and deep diagnostics to understand the root cause.
+2025-06-05 13:47:36,303 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-05 13:47:36,333 - mcp_server - INFO - Detected 8 anomalies
+2025-06-05 13:47:44,011 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-05 13:47:44,012 - mcp_server - INFO - Prioritized 7 anomalies
+2025-06-05 13:47:44,012 - mcp_server - INFO - Processing 7 prioritized anomalies
+2025-06-05 13:47:44,013 - mcp_server - INFO - Action for priority 1: Check application logs and dependencies for errors
+2025-06-05 13:47:44,014 - mcp_server - INFO - Action for priority 1: Check application logs and dependencies for errors
+2025-06-05 13:47:44,014 - mcp_server - INFO - Action for priority 2: Check database connection and query performance
+2025-06-05 13:47:44,015 - mcp_server - INFO - Action for priority 2: Check database connection and query performance
+2025-06-05 13:47:44,016 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration and potential abuse
+2025-06-05 13:47:44,016 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration and potential abuse
+2025-06-05 13:47:44,017 - mcp_server - INFO - Action for priority 4: Investigate rate limiting configuration and potential abuse
+2025-06-05 13:47:44,018 - mcp_server - INFO - Completed monitoring cycle in 80.09 seconds
+2025-06-05 13:47:44,029 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 13:52:44,030 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 13:52:44,031 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 13:52:44.031590
+2025-06-05 13:53:51,004 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-05 13:53:51,005 - mcp_server - INFO - Collected 12 metrics
+2025-06-05 13:53:54,174 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The `api_errors_total` metric shows an increase in errors for both 'db_failure' and 'rate_limit' error types. Specifically, `db_query_failures_total` increased from 44 to 45, and `rate_limited_requests_total` from 137 to 138. Also, 500 errors have occurred. These changes warrant anomaly detection to identify the root cause and running other tools like log analyzers for deeper diagnostics and correlation of events."}
+2025-06-05 13:53:54,175 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The `api_errors_total` metric shows an increase in errors for both 'db_failure' and 'rate_limit' error types. Specifically, `db_query_failures_total` increased from 44 to 45, and `rate_limited_requests_total` from 137 to 138. Also, 500 errors have occurred. These changes warrant anomaly detection to identify the root cause and running other tools like log analyzers for deeper diagnostics and correlation of events."}
+Reason: The `api_errors_total` metric shows an increase in errors for both 'db_failure' and 'rate_limit' error types. Specifically, `db_query_failures_total` increased from 44 to 45, and `rate_limited_requests_total` from 137 to 138. Also, 500 errors have occurred. These changes warrant anomaly detection to identify the root cause and running other tools like log analyzers for deeper diagnostics and correlation of events.
+2025-06-05 13:54:02,176 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-05 13:54:02,219 - mcp_server - INFO - Detected 10 anomalies
+2025-06-05 13:54:10,376 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-05 13:54:10,377 - mcp_server - INFO - Prioritized 10 anomalies
+2025-06-05 13:54:10,378 - mcp_server - INFO - Processing 10 prioritized anomalies
+2025-06-05 13:54:10,378 - mcp_server - INFO - Action for priority 1: Investigate service latency and potential bottlenecks
+2025-06-05 13:54:10,379 - mcp_server - INFO - Action for priority 2: Investigate backend service errors and dependencies
+2025-06-05 13:54:10,380 - mcp_server - INFO - Action for priority 2: Investigate backend service errors and dependencies
+2025-06-05 13:54:10,380 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration and potential abuse
+2025-06-05 13:54:10,381 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration and potential abuse
+2025-06-05 13:54:10,382 - mcp_server - INFO - Action for priority 3: Check database connectivity and query performance
+2025-06-05 13:54:10,383 - mcp_server - INFO - Action for priority 3: Check database connectivity and query performance
+2025-06-05 13:54:10,383 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration and potential abuse
+2025-06-05 13:54:10,384 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration and potential abuse
+2025-06-05 13:54:10,385 - mcp_server - INFO - Action for priority 4: Monitor memory usage and optimize garbage collection settings
+2025-06-05 13:54:10,386 - mcp_server - INFO - Completed monitoring cycle in 86.35 seconds
+2025-06-05 13:54:10,395 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 13:58:01,068 - mcp_api - INFO - Starting MCPServer and background runner thread...
+2025-06-05 13:58:01,350 - mcp_server - INFO - Connected to MongoDB Atlas
+2025-06-05 13:58:01,351 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 13:58:01,351 - mcp_api - INFO - Background monitoring thread started.
+2025-06-05 13:58:01,351 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 13:58:01.351769
+2025-06-05 13:58:22,420 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-05 13:58:22,420 - mcp_server - INFO - Collected 13 metrics
+2025-06-05 13:58:27,958 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The metrics show a consistent increase in 'api_errors_total' with 'error_type' rate_limit and 'db_failure', along with rate limited requests and HTTP 500 errors. This, combined with an increasing request duration, suggests an anomaly. Also, database errors indicate the need for deeper diagnostics."}
+2025-06-05 13:58:27,959 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The metrics show a consistent increase in 'api_errors_total' with 'error_type' rate_limit and 'db_failure', along with rate limited requests and HTTP 500 errors. This, combined with an increasing request duration, suggests an anomaly. Also, database errors indicate the need for deeper diagnostics."}
+Reason: The metrics show a consistent increase in 'api_errors_total' with 'error_type' rate_limit and 'db_failure', along with rate limited requests and HTTP 500 errors. This, combined with an increasing request duration, suggests an anomaly. Also, database errors indicate the need for deeper diagnostics.
+2025-06-05 13:58:33,405 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-05 13:58:33,649 - mcp_server - INFO - Detected 6 anomalies
+2025-06-05 13:58:40,196 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-05 13:58:40,196 - mcp_server - INFO - Prioritized 6 anomalies
+2025-06-05 13:58:40,197 - mcp_server - INFO - Processing 6 prioritized anomalies
+2025-06-05 13:58:40,198 - mcp_server - INFO - Action for priority 1: Examine application logs for error details. Check for code defects and resource constraints.
+2025-06-05 13:58:40,198 - mcp_server - INFO - Action for priority 1: Examine application logs for error details. Check for code defects and resource constraints.
+2025-06-05 13:58:40,199 - mcp_server - INFO - Action for priority 2: Investigate database connectivity and query performance to resolve the failures.
+2025-06-05 13:58:40,200 - mcp_server - INFO - Action for priority 2: Check database connection and query performance.
+2025-06-05 13:58:40,200 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration and resource usage.
+2025-06-05 13:58:40,201 - mcp_server - INFO - Action for priority 4: Review rate limiting rules and their impact on application behavior.
+2025-06-05 13:58:40,202 - mcp_server - INFO - Completed monitoring cycle in 38.85 seconds
+2025-06-05 13:58:40,209 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 14:03:40,210 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 14:03:40,211 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 14:03:40.211861
+2025-06-05 14:04:43,223 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-05 14:04:43,224 - mcp_server - INFO - Collected 9 metrics
+2025-06-05 14:04:47,914 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'rate_limited_requests_total' metric shows a clear increasing trend, suggesting a potential issue with rate limiting. The 'up' metric also flickers between 1 and 0 for localhost:8000. These combined indicate a potential anomaly. Running other tools, such as log analyzers, will help diagnose the root cause of the rate limiting and the instability of localhost:8000."}
+2025-06-05 14:04:47,915 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'rate_limited_requests_total' metric shows a clear increasing trend, suggesting a potential issue with rate limiting. The 'up' metric also flickers between 1 and 0 for localhost:8000. These combined indicate a potential anomaly. Running other tools, such as log analyzers, will help diagnose the root cause of the rate limiting and the instability of localhost:8000."}
+Reason: The 'rate_limited_requests_total' metric shows a clear increasing trend, suggesting a potential issue with rate limiting. The 'up' metric also flickers between 1 and 0 for localhost:8000. These combined indicate a potential anomaly. Running other tools, such as log analyzers, will help diagnose the root cause of the rate limiting and the instability of localhost:8000.
+2025-06-05 14:04:50,644 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-05 14:04:50,685 - mcp_server - INFO - Detected 2 anomalies
+2025-06-05 14:04:52,929 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-05 14:04:52,930 - mcp_server - INFO - Prioritized 2 anomalies
+2025-06-05 14:04:52,930 - mcp_server - INFO - Processing 2 prioritized anomalies
+2025-06-05 14:04:52,931 - mcp_server - INFO - Action for priority 1: Investigate rate limiting configuration and resource usage.
+2025-06-05 14:04:52,932 - mcp_server - INFO - Action for priority 1: Investigate rate limiting configuration and resource usage.
+2025-06-05 14:04:52,933 - mcp_server - INFO - Completed monitoring cycle in 72.72 seconds
+2025-06-05 14:04:52,943 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 14:09:52,944 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 14:09:52,944 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 14:09:52.944506
+2025-06-05 14:10:59,387 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-05 14:10:59,387 - mcp_server - INFO - Collected 12 metrics
+2025-06-05 14:11:05,255 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' metric shows a mix of 'db_failure' and 'rate_limit' errors. The 'db_query_failures_total' also indicates database issues. Additionally, there are 'http_requests_total' with status code '500', indicating server-side errors and rate limiting, which combined suggest service degradation. Therefore, anomaly detection should be run to detect unusual patterns. Furthermore, other tools like log analyzers and deep diagnostics can help pinpoint the root cause of the database failures, server errors and rate limiting, making 'run_other_tools' true as well."}
+2025-06-05 14:11:05,256 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' metric shows a mix of 'db_failure' and 'rate_limit' errors. The 'db_query_failures_total' also indicates database issues. Additionally, there are 'http_requests_total' with status code '500', indicating server-side errors and rate limiting, which combined suggest service degradation. Therefore, anomaly detection should be run to detect unusual patterns. Furthermore, other tools like log analyzers and deep diagnostics can help pinpoint the root cause of the database failures, server errors and rate limiting, making 'run_other_tools' true as well."}
+Reason: The 'api_errors_total' metric shows a mix of 'db_failure' and 'rate_limit' errors. The 'db_query_failures_total' also indicates database issues. Additionally, there are 'http_requests_total' with status code '500', indicating server-side errors and rate limiting, which combined suggest service degradation. Therefore, anomaly detection should be run to detect unusual patterns. Furthermore, other tools like log analyzers and deep diagnostics can help pinpoint the root cause of the database failures, server errors and rate limiting, making 'run_other_tools' true as well.
+2025-06-05 14:11:14,493 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-05 14:11:14,531 - mcp_server - INFO - Detected 9 anomalies
+2025-06-05 14:11:21,413 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-05 14:11:21,413 - mcp_server - INFO - Prioritized 8 anomalies
+2025-06-05 14:11:21,413 - mcp_server - INFO - Processing 8 prioritized anomalies
+2025-06-05 14:11:21,413 - mcp_server - INFO - Action for priority 1: Investigate internal server errors in the application.
+2025-06-05 14:11:21,414 - mcp_server - INFO - Action for priority 1: Investigate internal server errors in the application.
+2025-06-05 14:11:21,414 - mcp_server - INFO - Action for priority 2: Check database connection and query performance.
+2025-06-05 14:11:21,414 - mcp_server - INFO - Action for priority 2: Check database connection and query performance.
+2025-06-05 14:11:21,414 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration and resource usage.
+2025-06-05 14:11:21,415 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration and resource usage.
+2025-06-05 14:11:21,415 - mcp_server - INFO - Action for priority 4: Investigate rate limiting configuration and resource usage.
+2025-06-05 14:11:21,415 - mcp_server - INFO - Action for priority 4: Investigate rate limiting configuration and resource usage.
+2025-06-05 14:11:21,415 - mcp_server - INFO - Completed monitoring cycle in 88.47 seconds
+2025-06-05 14:11:21,419 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 14:16:21,419 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 14:16:21,420 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 14:16:21.420121
+2025-06-05 14:17:38,927 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-05 14:17:38,928 - mcp_server - INFO - Collected 15 metrics
+2025-06-05 14:17:44,322 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "Anomaly detection is triggered because the 'api_errors_total' metric shows a jump from 151 to 153 for 'rate_limit' errors and from 47 to 48 for 'db_failure' errors, indicating a potential issue. Additionally, 'api_errors_created' exhibits identical values across timestamps suggesting stuck metrics which warrants further investigation via other tools like log analysis and deep diagnostics to determine the root cause of both these issues."}
+2025-06-05 14:17:44,323 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "Anomaly detection is triggered because the 'api_errors_total' metric shows a jump from 151 to 153 for 'rate_limit' errors and from 47 to 48 for 'db_failure' errors, indicating a potential issue. Additionally, 'api_errors_created' exhibits identical values across timestamps suggesting stuck metrics which warrants further investigation via other tools like log analysis and deep diagnostics to determine the root cause of both these issues."}
+Reason: Anomaly detection is triggered because the 'api_errors_total' metric shows a jump from 151 to 153 for 'rate_limit' errors and from 47 to 48 for 'db_failure' errors, indicating a potential issue. Additionally, 'api_errors_created' exhibits identical values across timestamps suggesting stuck metrics which warrants further investigation via other tools like log analysis and deep diagnostics to determine the root cause of both these issues.
+2025-06-05 14:17:51,299 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-05 14:17:51,328 - mcp_server - INFO - Detected 8 anomalies
+2025-06-05 14:17:58,835 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-05 14:17:58,835 - mcp_server - INFO - Prioritized 8 anomalies
+2025-06-05 14:17:58,836 - mcp_server - INFO - Processing 8 prioritized anomalies
+2025-06-05 14:17:58,837 - mcp_server - INFO - Action for priority 1: Check Prometheus server and target application.
+2025-06-05 14:17:58,837 - mcp_server - INFO - Action for priority 2: Investigate DB connection issues and query performance.
+2025-06-05 14:17:58,838 - mcp_server - INFO - Action for priority 2: Investigate DB connection issues and query performance.
+2025-06-05 14:17:58,838 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration and client behavior
+2025-06-05 14:17:58,839 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration and client behavior
+2025-06-05 14:17:58,840 - mcp_server - INFO - Action for priority 4: Investigate rate limiting configuration and client behavior
+2025-06-05 14:17:58,841 - mcp_server - INFO - Action for priority 4: Investigate rate limiting configuration and client behavior
+2025-06-05 14:17:58,841 - mcp_server - INFO - Action for priority 5: Investigate memory leaks or inefficient code.
+2025-06-05 14:17:58,842 - mcp_server - INFO - Completed monitoring cycle in 97.42 seconds
+2025-06-05 14:17:58,852 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 14:22:58,853 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 14:22:58,853 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 14:22:58.853520
+2025-06-05 14:24:21,620 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-05 14:24:21,621 - mcp_server - INFO - Collected 13 metrics
+2025-06-05 14:24:27,000 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'http_requests_total' metric shows a small but non-zero increase in 429 (rate limit) errors and also 500 errors. While the rate of increase is not drastic, the presence of both rate limiting and internal server errors indicates a potential issue that requires further investigation using anomaly detection and deeper diagnostic tools like log analyzers. Additionally, the 'up' metric briefly dips to 0 for 'localhost:8000' which is also a cause for concern."}
+2025-06-05 14:24:27,000 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'http_requests_total' metric shows a small but non-zero increase in 429 (rate limit) errors and also 500 errors. While the rate of increase is not drastic, the presence of both rate limiting and internal server errors indicates a potential issue that requires further investigation using anomaly detection and deeper diagnostic tools like log analyzers. Additionally, the 'up' metric briefly dips to 0 for 'localhost:8000' which is also a cause for concern."}
+Reason: The 'http_requests_total' metric shows a small but non-zero increase in 429 (rate limit) errors and also 500 errors. While the rate of increase is not drastic, the presence of both rate limiting and internal server errors indicates a potential issue that requires further investigation using anomaly detection and deeper diagnostic tools like log analyzers. Additionally, the 'up' metric briefly dips to 0 for 'localhost:8000' which is also a cause for concern.
+2025-06-05 14:24:32,012 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-05 14:24:32,038 - mcp_server - INFO - Detected 6 anomalies
+2025-06-05 14:24:37,743 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-05 14:24:37,744 - mcp_server - INFO - Prioritized 6 anomalies
+2025-06-05 14:24:37,744 - mcp_server - INFO - Processing 6 prioritized anomalies
+2025-06-05 14:24:37,745 - mcp_server - INFO - Action for priority 1: Check backend service health and error logs
+2025-06-05 14:24:37,746 - mcp_server - INFO - Action for priority 1: Investigate internal server errors and application logs
+2025-06-05 14:24:37,746 - mcp_server - INFO - Action for priority 2: Check database connection and query performance
+2025-06-05 14:24:37,747 - mcp_server - INFO - Action for priority 2: Check database connection and query performance
+2025-06-05 14:24:37,748 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration and potential abuse
+2025-06-05 14:24:37,748 - mcp_server - INFO - Action for priority 4: Check rate limiting configurations
+2025-06-05 14:24:37,749 - mcp_server - INFO - Completed monitoring cycle in 98.90 seconds
+2025-06-05 14:24:37,755 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 14:29:37,756 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 14:29:37,757 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 14:29:37.757156
+2025-06-05 14:30:54,483 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-05 14:30:54,483 - mcp_server - INFO - Collected 15 metrics
+2025-06-05 14:31:02,025 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': 'There is an increase in `api_errors_total` and `db_query_failures_total` metrics, along with a consistent stream of `api_errors_created` for `db_failure` and `rate_limit` errors, indicating a potential issue. Additionally, the latency metrics (`api_request_latency_seconds_sum`, `api_request_latency_seconds_bucket`, `http_request_duration_seconds_sum`, `http_request_duration_seconds_bucket`) are consistently increasing, which might be related to the errors or other underlying problems. Because errors are increasing and latency metrics are increasing, running both anomaly detection and other diagnostic tools is justified.'}
+2025-06-05 14:31:02,026 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': 'There is an increase in `api_errors_total` and `db_query_failures_total` metrics, along with a consistent stream of `api_errors_created` for `db_failure` and `rate_limit` errors, indicating a potential issue. Additionally, the latency metrics (`api_request_latency_seconds_sum`, `api_request_latency_seconds_bucket`, `http_request_duration_seconds_sum`, `http_request_duration_seconds_bucket`) are consistently increasing, which might be related to the errors or other underlying problems. Because errors are increasing and latency metrics are increasing, running both anomaly detection and other diagnostic tools is justified.'}
+Reason: There is an increase in `api_errors_total` and `db_query_failures_total` metrics, along with a consistent stream of `api_errors_created` for `db_failure` and `rate_limit` errors, indicating a potential issue. Additionally, the latency metrics (`api_request_latency_seconds_sum`, `api_request_latency_seconds_bucket`, `http_request_duration_seconds_sum`, `http_request_duration_seconds_bucket`) are consistently increasing, which might be related to the errors or other underlying problems. Because errors are increasing and latency metrics are increasing, running both anomaly detection and other diagnostic tools is justified.
+2025-06-05 14:31:08,926 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-05 14:31:08,963 - mcp_server - INFO - Detected 8 anomalies
+2025-06-05 14:31:16,652 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-05 14:31:16,653 - mcp_server - INFO - Prioritized 8 anomalies
+2025-06-05 14:31:16,654 - mcp_server - INFO - Processing 8 prioritized anomalies
+2025-06-05 14:31:16,654 - mcp_server - INFO - Action for priority 1: Investigate rate limiting configuration and potential abuse.
+2025-06-05 14:31:16,655 - mcp_server - INFO - Action for priority 1: Investigate rate limiting configuration and potential abuse.
+2025-06-05 14:31:16,656 - mcp_server - INFO - Action for priority 1: Check database connectivity and query performance.
+2025-06-05 14:31:16,656 - mcp_server - INFO - Action for priority 2: Investigate rate limiting configuration and potential abuse.
+2025-06-05 14:31:16,657 - mcp_server - INFO - Action for priority 2: Investigate rate limiting configuration and potential abuse.
+2025-06-05 14:31:16,657 - mcp_server - INFO - Action for priority 3: Investigate for memory leaks.
+2025-06-05 14:31:16,658 - mcp_server - INFO - Action for priority 3: Investigate if the application is in a steady state or if there is a memory leak.
+2025-06-05 14:31:16,659 - mcp_server - INFO - Action for priority 3: Investigate if the application is in a steady state or if there is a memory leak.
+2025-06-05 14:31:16,660 - mcp_server - INFO - Completed monitoring cycle in 98.90 seconds
+2025-06-05 14:31:16,670 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 14:36:16,671 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 14:36:16,671 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 14:36:16.671878
+2025-06-05 14:37:16,714 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-05 14:37:16,714 - mcp_server - INFO - Collected 11 metrics
+2025-06-05 14:37:20,880 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "Anomaly detection is triggered due to the increase in api_errors_total of type 'db_failure' and 'rate_limit', as well as an increase in http_requests_total with status code 500 and 429. The db_query_failures_total also show some increase. These suggest a potential issue with the application. Other tools should be run to investigate the root cause of the increased error rates and potentially identify performance bottlenecks."}
+2025-06-05 14:37:20,880 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "Anomaly detection is triggered due to the increase in api_errors_total of type 'db_failure' and 'rate_limit', as well as an increase in http_requests_total with status code 500 and 429. The db_query_failures_total also show some increase. These suggest a potential issue with the application. Other tools should be run to investigate the root cause of the increased error rates and potentially identify performance bottlenecks."}
+Reason: Anomaly detection is triggered due to the increase in api_errors_total of type 'db_failure' and 'rate_limit', as well as an increase in http_requests_total with status code 500 and 429. The db_query_failures_total also show some increase. These suggest a potential issue with the application. Other tools should be run to investigate the root cause of the increased error rates and potentially identify performance bottlenecks.
+2025-06-05 14:37:41,484 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-05 14:37:41,519 - mcp_server - INFO - Detected 28 anomalies
+2025-06-05 14:37:50,679 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-05 14:37:50,679 - mcp_server - INFO - Prioritized 7 anomalies
+2025-06-05 14:37:50,679 - mcp_server - INFO - Processing 7 prioritized anomalies
+2025-06-05 14:37:50,679 - mcp_server - INFO - Action for priority 1: Investigate database connectivity and query performance.
+2025-06-05 14:37:50,680 - mcp_server - INFO - Action for priority 2: Check application logs and backend service health. Investigate network issues.
+2025-06-05 14:37:50,680 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration and client behavior
+2025-06-05 14:37:50,680 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration and client behavior
+2025-06-05 14:37:50,680 - mcp_server - INFO - Action for priority 4: Investigate rate limiting configuration and client behavior
+2025-06-05 14:37:50,681 - mcp_server - INFO - Action for priority 4: Investigate rate limiting configuration and client behavior
+2025-06-05 14:37:50,681 - mcp_server - INFO - Action for priority 5: Monitor memory usage and garbage collection frequency.
+2025-06-05 14:37:50,681 - mcp_server - INFO - Completed monitoring cycle in 94.01 seconds
+2025-06-05 14:37:50,683 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 14:42:50,684 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 14:42:50,686 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 14:42:50.685897
+2025-06-05 14:43:46,050 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-05 14:43:46,050 - mcp_server - INFO - Collected 10 metrics
+2025-06-05 14:43:48,294 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': 'The `api_errors_total` metric shows an increase in both `db_failure` and `rate_limit` errors, indicating a potential issue. The `up` metric shows a brief downtime for localhost:8000. Given the increase in errors and possible downtime, anomaly detection and deeper diagnostics are warranted.'}
+2025-06-05 14:43:48,295 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': 'The `api_errors_total` metric shows an increase in both `db_failure` and `rate_limit` errors, indicating a potential issue. The `up` metric shows a brief downtime for localhost:8000. Given the increase in errors and possible downtime, anomaly detection and deeper diagnostics are warranted.'}
+Reason: The `api_errors_total` metric shows an increase in both `db_failure` and `rate_limit` errors, indicating a potential issue. The `up` metric shows a brief downtime for localhost:8000. Given the increase in errors and possible downtime, anomaly detection and deeper diagnostics are warranted.
+2025-06-05 14:43:52,054 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-05 14:43:52,090 - mcp_server - INFO - Detected 3 anomalies
+2025-06-05 14:43:55,720 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-05 14:43:55,721 - mcp_server - INFO - Prioritized 3 anomalies
+2025-06-05 14:43:55,722 - mcp_server - INFO - Processing 3 prioritized anomalies
+2025-06-05 14:43:55,723 - mcp_server - INFO - Action for priority 1: Investigate database connectivity and query performance.
+2025-06-05 14:43:55,723 - mcp_server - INFO - Action for priority 2: Investigate rate limiting configuration and backend performance.
+2025-06-05 14:43:55,724 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration and backend performance.
+2025-06-05 14:43:55,725 - mcp_server - INFO - Completed monitoring cycle in 65.04 seconds
+2025-06-05 14:43:55,731 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 14:48:55,732 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 14:48:55,733 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 14:48:55.733234
+2025-06-05 14:49:47,513 - mcp_api - INFO - Starting MCPServer and background runner thread...
+2025-06-05 14:49:47,716 - mcp_server - INFO - Connected to MongoDB Atlas
+2025-06-05 14:49:47,717 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 14:49:47,717 - mcp_api - INFO - Background monitoring thread started.
+2025-06-05 14:49:47,717 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 14:49:47.717350
+2025-06-05 14:50:08,462 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-05 14:50:08,463 - mcp_server - INFO - Collected 12 metrics
+2025-06-05 14:50:12,953 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' metric shows a jump from 54 to 55 for db_failure errors and from 172 to 174 for rate_limit errors within the last time window, suggesting a possible issue. Similarly, 'db_query_failures_total' increased from 54 to 55. Although the 'up' metric is 1.0 for all instances, which suggests that the application is running. However, the API and DB errors indicate that an issue exists, thus triggering anomaly detection. Since there are database failures and rate limits, it would be good to check logs with a log analyzer and run deep diagnostics to see if we can determine the cause of the increase in errors and queries."}
+2025-06-05 14:50:12,954 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' metric shows a jump from 54 to 55 for db_failure errors and from 172 to 174 for rate_limit errors within the last time window, suggesting a possible issue. Similarly, 'db_query_failures_total' increased from 54 to 55. Although the 'up' metric is 1.0 for all instances, which suggests that the application is running. However, the API and DB errors indicate that an issue exists, thus triggering anomaly detection. Since there are database failures and rate limits, it would be good to check logs with a log analyzer and run deep diagnostics to see if we can determine the cause of the increase in errors and queries."}
+Reason: The 'api_errors_total' metric shows a jump from 54 to 55 for db_failure errors and from 172 to 174 for rate_limit errors within the last time window, suggesting a possible issue. Similarly, 'db_query_failures_total' increased from 54 to 55. Although the 'up' metric is 1.0 for all instances, which suggests that the application is running. However, the API and DB errors indicate that an issue exists, thus triggering anomaly detection. Since there are database failures and rate limits, it would be good to check logs with a log analyzer and run deep diagnostics to see if we can determine the cause of the increase in errors and queries.
+2025-06-05 14:50:18,765 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-05 14:50:18,978 - mcp_server - INFO - Detected 6 anomalies
+2025-06-05 14:50:24,445 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-05 14:50:24,445 - mcp_server - INFO - Prioritized 6 anomalies
+2025-06-05 14:50:24,445 - mcp_server - INFO - Processing 6 prioritized anomalies
+2025-06-05 14:50:24,446 - mcp_server - INFO - Action for priority 1: Investigate rate limiting configuration and potential abuse.
+2025-06-05 14:50:24,446 - mcp_server - INFO - Action for priority 1: Investigate rate limiting configuration and potential abuse.
+2025-06-05 14:50:24,446 - mcp_server - INFO - Action for priority 1: Check database connectivity and performance.
+2025-06-05 14:50:24,446 - mcp_server - INFO - Action for priority 2: Review and adjust rate limiting policies.
+2025-06-05 14:50:24,447 - mcp_server - INFO - Action for priority 2: Review and adjust rate limiting policies.
+2025-06-05 14:50:24,447 - mcp_server - INFO - Action for priority 3: Investigate memory usage and potential memory leaks.
+2025-06-05 14:50:24,447 - mcp_server - INFO - Completed monitoring cycle in 36.73 seconds
+2025-06-05 14:50:24,449 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 14:55:24,450 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 14:55:24,451 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 14:55:24.451069
+2025-06-05 14:56:20,037 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-05 14:56:20,037 - mcp_server - INFO - Collected 11 metrics
+2025-06-05 14:56:23,462 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' metric shows a sudden increase in 'db_failure' errors, and the 'rate_limit' errors. The 'up' metric for localhost:8000 briefly dropped to 0. This indicates a potential issue requiring further investigation. Therefore, anomaly detection should be triggered, and additional tools like log analyzers should be used to identify the root cause."}
+2025-06-05 14:56:23,462 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' metric shows a sudden increase in 'db_failure' errors, and the 'rate_limit' errors. The 'up' metric for localhost:8000 briefly dropped to 0. This indicates a potential issue requiring further investigation. Therefore, anomaly detection should be triggered, and additional tools like log analyzers should be used to identify the root cause."}
+Reason: The 'api_errors_total' metric shows a sudden increase in 'db_failure' errors, and the 'rate_limit' errors. The 'up' metric for localhost:8000 briefly dropped to 0. This indicates a potential issue requiring further investigation. Therefore, anomaly detection should be triggered, and additional tools like log analyzers should be used to identify the root cause.
+2025-06-05 14:56:28,161 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-05 14:56:28,198 - mcp_server - INFO - Detected 5 anomalies
+2025-06-05 14:56:32,696 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-05 14:56:32,697 - mcp_server - INFO - Prioritized 5 anomalies
+2025-06-05 14:56:32,697 - mcp_server - INFO - Processing 5 prioritized anomalies
+2025-06-05 14:56:32,697 - mcp_server - INFO - Action for priority 1: Check backend service health and error logs for the service at localhost:8000
+2025-06-05 14:56:32,698 - mcp_server - INFO - Action for priority 2: Investigate rate limiting configuration or potential abuse
+2025-06-05 14:56:32,698 - mcp_server - INFO - Action for priority 2: Investigate database connection issues or query performance
+2025-06-05 14:56:32,698 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration or potential abuse
+2025-06-05 14:56:32,698 - mcp_server - INFO - Action for priority 4: Investigate memory usage and garbage collection frequency.
+2025-06-05 14:56:32,699 - mcp_server - INFO - Completed monitoring cycle in 68.25 seconds
+2025-06-05 14:56:32,700 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 15:01:32,701 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 15:01:32,702 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 15:01:32.702253
+2025-06-05 15:02:44,252 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-05 15:02:44,253 - mcp_server - INFO - Collected 17 metrics
+2025-06-05 15:02:52,021 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': 'The rate_limited_requests_total metric shows an increase from 175 to 179 within the given time frame. Similarly, the http_requests_total with a 429 status code also increases. Additionally, api_errors_total for rate_limit is present and slightly increasing. These indicate a possible rate limiting issue, which warrants further investigation. Therefore, anomaly detection and running other tools like log analyzers are necessary to understand the cause of the rate limiting and other errors. The api_errors_total also includes db_failure, which remains constant, potentially masking a different issue. Therefore additional tools are warranted.'}
+2025-06-05 15:02:52,021 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': 'The rate_limited_requests_total metric shows an increase from 175 to 179 within the given time frame. Similarly, the http_requests_total with a 429 status code also increases. Additionally, api_errors_total for rate_limit is present and slightly increasing. These indicate a possible rate limiting issue, which warrants further investigation. Therefore, anomaly detection and running other tools like log analyzers are necessary to understand the cause of the rate limiting and other errors. The api_errors_total also includes db_failure, which remains constant, potentially masking a different issue. Therefore additional tools are warranted.'}
+Reason: The rate_limited_requests_total metric shows an increase from 175 to 179 within the given time frame. Similarly, the http_requests_total with a 429 status code also increases. Additionally, api_errors_total for rate_limit is present and slightly increasing. These indicate a possible rate limiting issue, which warrants further investigation. Therefore, anomaly detection and running other tools like log analyzers are necessary to understand the cause of the rate limiting and other errors. The api_errors_total also includes db_failure, which remains constant, potentially masking a different issue. Therefore additional tools are warranted.
+2025-06-05 15:03:00,907 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-05 15:03:00,943 - mcp_server - INFO - Detected 8 anomalies
+2025-06-05 15:03:07,613 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-05 15:03:07,614 - mcp_server - INFO - Prioritized 8 anomalies
+2025-06-05 15:03:07,614 - mcp_server - INFO - Processing 8 prioritized anomalies
+2025-06-05 15:03:07,614 - mcp_server - INFO - Action for priority 1: Check application logs and dependencies for errors.
+2025-06-05 15:03:07,614 - mcp_server - INFO - Action for priority 2: Investigate database performance and potential outages.
+2025-06-05 15:03:07,614 - mcp_server - INFO - Action for priority 3: Check request routing and backend service connectivity.
+2025-06-05 15:03:07,615 - mcp_server - INFO - Action for priority 4: Investigate error logs for the specific endpoint/method combination.
+2025-06-05 15:03:07,615 - mcp_server - INFO - Action for priority 5: Investigate rate limiting configuration and adjust as needed.
+2025-06-05 15:03:07,615 - mcp_server - INFO - Action for priority 6: Review rate limiting policies and their impact on request handling.
+2025-06-05 15:03:07,615 - mcp_server - INFO - Action for priority 7: Check database connectivity and query performance.
+2025-06-05 15:03:07,616 - mcp_server - INFO - Action for priority 8: Monitor memory usage and optimize garbage collection settings.
+2025-06-05 15:03:07,616 - mcp_server - INFO - Completed monitoring cycle in 94.91 seconds
+2025-06-05 15:03:07,619 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 15:08:07,620 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 15:08:07,621 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 15:08:07.621023
+2025-06-05 15:09:12,245 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-05 15:09:12,245 - mcp_server - INFO - Collected 10 metrics
+2025-06-05 15:09:14,958 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "Anomaly detection is triggered because the 'api_errors_total' metric shows increasing values for both 'db_failure' and 'rate_limit' error types, indicating a potential issue. Additionally, one instance 'localhost:8000' went down, indicated by up metric, triggering anomaly detection. 'api_errors_created', 'db_query_failures_created' and 'rate_limited_requests_created' show constant values, which could indicate that these metrics are not properly updating or that there is a problem with how they are being collected. Therefore, running other tools such as log analyzers and deep diagnostics would be beneficial to investigate the root cause of increased errors and the staleness of the _created metrics."}
+2025-06-05 15:09:14,958 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "Anomaly detection is triggered because the 'api_errors_total' metric shows increasing values for both 'db_failure' and 'rate_limit' error types, indicating a potential issue. Additionally, one instance 'localhost:8000' went down, indicated by up metric, triggering anomaly detection. 'api_errors_created', 'db_query_failures_created' and 'rate_limited_requests_created' show constant values, which could indicate that these metrics are not properly updating or that there is a problem with how they are being collected. Therefore, running other tools such as log analyzers and deep diagnostics would be beneficial to investigate the root cause of increased errors and the staleness of the _created metrics."}
+Reason: Anomaly detection is triggered because the 'api_errors_total' metric shows increasing values for both 'db_failure' and 'rate_limit' error types, indicating a potential issue. Additionally, one instance 'localhost:8000' went down, indicated by up metric, triggering anomaly detection. 'api_errors_created', 'db_query_failures_created' and 'rate_limited_requests_created' show constant values, which could indicate that these metrics are not properly updating or that there is a problem with how they are being collected. Therefore, running other tools such as log analyzers and deep diagnostics would be beneficial to investigate the root cause of increased errors and the staleness of the _created metrics.
+2025-06-05 15:09:18,342 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-05 15:09:18,381 - mcp_server - INFO - Detected 3 anomalies
+2025-06-05 15:09:21,875 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-05 15:09:21,876 - mcp_server - INFO - Prioritized 3 anomalies
+2025-06-05 15:09:21,876 - mcp_server - INFO - Processing 3 prioritized anomalies
+2025-06-05 15:09:21,876 - mcp_server - INFO - Action for priority 1: Investigate rate limiting configuration and potential abuse.
+2025-06-05 15:09:21,876 - mcp_server - INFO - Action for priority 2: Check database connection and query performance.
+2025-06-05 15:09:21,876 - mcp_server - INFO - Action for priority 3: Review rate limiting configuration and client behavior.
+2025-06-05 15:09:21,877 - mcp_server - INFO - Completed monitoring cycle in 74.26 seconds
+2025-06-05 15:09:21,878 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 15:14:21,879 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 15:14:21,880 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 15:14:21.880043
+2025-06-05 15:15:27,785 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics.json
+2025-06-05 15:15:27,786 - mcp_server - INFO - Collected 14 metrics
+2025-06-05 15:15:33,604 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' metric for 'error_type=rate_limit' is increasing, indicating a potential rate limiting issue which warrants anomaly detection. Additionally, 'api_errors_created' also shows constant values for rate limit and db_failure, indicating a possible stagnation. Therefore, running deep diagnostics and log analyzers is recommended to investigate further."}
+2025-06-05 15:15:33,605 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' metric for 'error_type=rate_limit' is increasing, indicating a potential rate limiting issue which warrants anomaly detection. Additionally, 'api_errors_created' also shows constant values for rate limit and db_failure, indicating a possible stagnation. Therefore, running deep diagnostics and log analyzers is recommended to investigate further."}
+Reason: The 'api_errors_total' metric for 'error_type=rate_limit' is increasing, indicating a potential rate limiting issue which warrants anomaly detection. Additionally, 'api_errors_created' also shows constant values for rate limit and db_failure, indicating a possible stagnation. Therefore, running deep diagnostics and log analyzers is recommended to investigate further.
+2025-06-05 15:15:39,201 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies.json
+2025-06-05 15:15:39,236 - mcp_server - INFO - Detected 6 anomalies
+2025-06-05 15:15:45,159 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies.json
+2025-06-05 15:15:45,159 - mcp_server - INFO - Prioritized 6 anomalies
+2025-06-05 15:15:45,159 - mcp_server - INFO - Processing 6 prioritized anomalies
+2025-06-05 15:15:45,160 - mcp_server - INFO - Action for priority 1: Investigate rate limiting configuration and resource allocation
+2025-06-05 15:15:45,160 - mcp_server - INFO - Action for priority 1: Investigate rate limiting configuration and resource allocation
+2025-06-05 15:15:45,160 - mcp_server - INFO - Action for priority 2: Check database connection and query performance
+2025-06-05 15:15:45,160 - mcp_server - INFO - Action for priority 2: Check database connection and query performance
+2025-06-05 15:15:45,160 - mcp_server - INFO - Action for priority 3: Review rate limiting rules and identify potential bottlenecks
+2025-06-05 15:15:45,160 - mcp_server - INFO - Action for priority 3: Review rate limiting rules and identify potential bottlenecks
+2025-06-05 15:15:45,160 - mcp_server - INFO - Completed monitoring cycle in 83.28 seconds
+2025-06-05 15:15:45,163 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 15:20:45,163 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 15:20:45,164 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 15:20:45.164120
+2025-06-05 15:23:27,689 - mcp_api - INFO - Starting MCPServer and background runner thread...
+2025-06-05 15:23:27,904 - mcp_server - INFO - Connected to MongoDB Atlas
+2025-06-05 15:23:27,905 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 15:23:27,905 - mcp_api - INFO - Background monitoring thread started.
+2025-06-05 15:23:27,905 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 15:23:27.905443
+2025-06-05 15:23:46,185 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics_20250605_152346.json
+2025-06-05 15:23:46,186 - mcp_server - INFO - Collected 11 metrics
+2025-06-05 15:23:50,048 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' metric shows a few increases, specifically 'db_failure' and 'rate_limit' error types, suggesting a potential issue. Additionally, the 'up' metric for 'localhost:8000' briefly dropped to 0.0, indicating a possible temporary outage. The increase in 'api_request_latency_seconds_sum' and 'http_request_duration_seconds_sum' may be related to these errors and the 'up' metric. Therefore, anomaly detection and log analysis/deep diagnostics should be triggered to investigate the root cause."}
+2025-06-05 15:23:50,049 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' metric shows a few increases, specifically 'db_failure' and 'rate_limit' error types, suggesting a potential issue. Additionally, the 'up' metric for 'localhost:8000' briefly dropped to 0.0, indicating a possible temporary outage. The increase in 'api_request_latency_seconds_sum' and 'http_request_duration_seconds_sum' may be related to these errors and the 'up' metric. Therefore, anomaly detection and log analysis/deep diagnostics should be triggered to investigate the root cause."}
+Reason: The 'api_errors_total' metric shows a few increases, specifically 'db_failure' and 'rate_limit' error types, suggesting a potential issue. Additionally, the 'up' metric for 'localhost:8000' briefly dropped to 0.0, indicating a possible temporary outage. The increase in 'api_request_latency_seconds_sum' and 'http_request_duration_seconds_sum' may be related to these errors and the 'up' metric. Therefore, anomaly detection and log analysis/deep diagnostics should be triggered to investigate the root cause.
+2025-06-05 15:23:56,621 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies_20250605_152356.json
+2025-06-05 15:23:56,844 - mcp_server - INFO - Detected 7 anomalies
+2025-06-05 15:24:02,969 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies_20250605_152402.json
+2025-06-05 15:24:02,970 - mcp_server - INFO - Prioritized 7 anomalies
+2025-06-05 15:24:02,971 - mcp_server - INFO - Processing 7 prioritized anomalies
+2025-06-05 15:24:02,971 - mcp_server - INFO - Action for priority 1: Check database server status and query logs for errors. Investigate slow queries.
+2025-06-05 15:24:02,972 - mcp_server - INFO - Action for priority 2: Investigate rate limiting configuration and increase limits if necessary.
+2025-06-05 15:24:02,973 - mcp_server - INFO - Action for priority 2: Investigate rate limiting configuration and service behavior.
+2025-06-05 15:24:02,973 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration and increase limits if necessary.
+2025-06-05 15:24:02,974 - mcp_server - INFO - Action for priority 3: Check database connectivity and query performance.
+2025-06-05 15:24:02,975 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration and service behavior.
+2025-06-05 15:24:02,975 - mcp_server - INFO - Action for priority 4: Monitor memory usage and tune garbage collection settings if necessary.
+2025-06-05 15:24:02,976 - mcp_server - INFO - Completed monitoring cycle in 35.07 seconds
+2025-06-05 15:24:02,983 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 15:29:02,984 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 15:29:02,985 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 15:29:02.985623
+2025-06-05 15:30:24,792 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics_20250605_153024.json
+2025-06-05 15:30:24,792 - mcp_server - INFO - Collected 18 metrics
+2025-06-05 15:30:30,089 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The rate_limited_requests_total metric shows a steady increase, indicating potential rate limiting issues. api_errors_total is also increasing, with the error_type 'db_failure' and 'rate_limit'. These error increases warrant anomaly detection to identify the root cause. Since the errors are related to database failures and rate limits, running log analyzers and deep diagnostics are valuable to identify the root cause and the source of the rate limiting."}
+2025-06-05 15:30:30,090 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The rate_limited_requests_total metric shows a steady increase, indicating potential rate limiting issues. api_errors_total is also increasing, with the error_type 'db_failure' and 'rate_limit'. These error increases warrant anomaly detection to identify the root cause. Since the errors are related to database failures and rate limits, running log analyzers and deep diagnostics are valuable to identify the root cause and the source of the rate limiting."}
+Reason: The rate_limited_requests_total metric shows a steady increase, indicating potential rate limiting issues. api_errors_total is also increasing, with the error_type 'db_failure' and 'rate_limit'. These error increases warrant anomaly detection to identify the root cause. Since the errors are related to database failures and rate limits, running log analyzers and deep diagnostics are valuable to identify the root cause and the source of the rate limiting.
+2025-06-05 15:30:37,833 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies_20250605_153037.json
+2025-06-05 15:30:37,870 - mcp_server - INFO - Detected 8 anomalies
+2025-06-05 15:30:44,874 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies_20250605_153044.json
+2025-06-05 15:30:44,874 - mcp_server - INFO - Prioritized 8 anomalies
+2025-06-05 15:30:44,875 - mcp_server - INFO - Processing 8 prioritized anomalies
+2025-06-05 15:30:44,876 - mcp_server - INFO - Action for priority 1: Check database connection and query performance.  Investigate possible database outages.
+2025-06-05 15:30:44,876 - mcp_server - INFO - Action for priority 1: Check database connection and query performance.  Investigate possible database outages.
+2025-06-05 15:30:44,877 - mcp_server - INFO - Action for priority 2: Investigate rate limiting configuration and backend performance.
+2025-06-05 15:30:44,878 - mcp_server - INFO - Action for priority 2: Investigate rate limiting configuration and backend performance.
+2025-06-05 15:30:44,878 - mcp_server - INFO - Action for priority 3: Check backend service health and error logs.  Investigate the root cause of the 500 errors.
+2025-06-05 15:30:44,879 - mcp_server - INFO - Action for priority 3: Check backend service health and error logs.  Investigate the root cause of the 500 errors.
+2025-06-05 15:30:44,880 - mcp_server - INFO - Action for priority 4: Investigate API endpoint /metrics. Check network connectivity.
+2025-06-05 15:30:44,880 - mcp_server - INFO - Action for priority 5: Monitor memory usage and GC settings.
+2025-06-05 15:30:44,881 - mcp_server - INFO - Completed monitoring cycle in 101.90 seconds
+2025-06-05 15:30:44,889 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 15:35:44,889 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 15:35:44,889 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 15:35:44.889810
+2025-06-05 15:37:02,862 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics_20250605_153702.json
+2025-06-05 15:37:02,863 - mcp_server - INFO - Collected 18 metrics
+2025-06-05 15:37:08,033 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' metric shows increasing rate_limit errors, and 'db_query_failures_total' indicates persistent database failures, suggesting potential issues. The increasing values in 'api_request_latency_seconds_bucket' also suggest performance degradation. Hence, anomaly detection and deeper diagnostics are needed."}
+2025-06-05 15:37:08,033 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' metric shows increasing rate_limit errors, and 'db_query_failures_total' indicates persistent database failures, suggesting potential issues. The increasing values in 'api_request_latency_seconds_bucket' also suggest performance degradation. Hence, anomaly detection and deeper diagnostics are needed."}
+Reason: The 'api_errors_total' metric shows increasing rate_limit errors, and 'db_query_failures_total' indicates persistent database failures, suggesting potential issues. The increasing values in 'api_request_latency_seconds_bucket' also suggest performance degradation. Hence, anomaly detection and deeper diagnostics are needed.
+2025-06-05 15:37:13,774 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies_20250605_153713.json
+2025-06-05 15:37:13,813 - mcp_server - INFO - Detected 7 anomalies
+2025-06-05 15:37:19,209 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies_20250605_153719.json
+2025-06-05 15:37:19,210 - mcp_server - INFO - Prioritized 6 anomalies
+2025-06-05 15:37:19,211 - mcp_server - INFO - Processing 6 prioritized anomalies
+2025-06-05 15:37:19,211 - mcp_server - INFO - Action for priority 1: Investigate backend service for errors
+2025-06-05 15:37:19,212 - mcp_server - INFO - Action for priority 1: Investigate rate limiting configuration and client behavior
+2025-06-05 15:37:19,213 - mcp_server - INFO - Action for priority 1: Investigate rate limiting configuration and client behavior
+2025-06-05 15:37:19,214 - mcp_server - INFO - Action for priority 1: Check database connectivity and query performance
+2025-06-05 15:37:19,214 - mcp_server - INFO - Action for priority 1: Investigate rate limiting configuration and client behavior
+2025-06-05 15:37:19,215 - mcp_server - INFO - Action for priority 2: Check service for stalled state
+2025-06-05 15:37:19,216 - mcp_server - INFO - Completed monitoring cycle in 94.33 seconds
+2025-06-05 15:37:19,228 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 15:42:19,229 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 15:42:19,230 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 15:42:19.230173
+2025-06-05 15:43:19,786 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics_20250605_154319.json
+2025-06-05 15:43:19,786 - mcp_server - INFO - Collected 11 metrics
+2025-06-05 15:43:24,145 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'up' metric for instance 'localhost:8000' briefly dropped to 0 at timestamp 1749118369, indicating a potential service interruption, so anomaly detection should be triggered to flag this event. Additionally, rate_limit and db_failure errors are present. Run other tools like log analyzers to examine logs around that timestamp to identify the cause."}
+2025-06-05 15:43:24,145 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'up' metric for instance 'localhost:8000' briefly dropped to 0 at timestamp 1749118369, indicating a potential service interruption, so anomaly detection should be triggered to flag this event. Additionally, rate_limit and db_failure errors are present. Run other tools like log analyzers to examine logs around that timestamp to identify the cause."}
+Reason: The 'up' metric for instance 'localhost:8000' briefly dropped to 0 at timestamp 1749118369, indicating a potential service interruption, so anomaly detection should be triggered to flag this event. Additionally, rate_limit and db_failure errors are present. Run other tools like log analyzers to examine logs around that timestamp to identify the cause.
+2025-06-05 15:43:43,390 - mcp_server - ERROR - Error during anomaly detection: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 15
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 20
+}
+]
+2025-06-05 15:43:43,391 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies_20250605_154343.json
+2025-06-05 15:43:43,424 - mcp_server - INFO - Detected 0 anomalies
+2025-06-05 15:43:43,424 - mcp_server - INFO - No anomalies to prioritize
+2025-06-05 15:43:43,425 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies_20250605_154343.json
+2025-06-05 15:43:43,425 - mcp_server - INFO - Prioritized 0 anomalies
+2025-06-05 15:43:43,426 - mcp_server - INFO - No actions to take
+2025-06-05 15:43:43,426 - mcp_server - INFO - Completed monitoring cycle in 84.20 seconds
+2025-06-05 15:43:43,428 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 15:47:11,956 - mcp_api - INFO - Starting MCPServer and background runner thread...
+2025-06-05 15:47:12,115 - mcp_server - INFO - Connected to MongoDB Atlas
+2025-06-05 15:47:12,116 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 15:47:12,116 - mcp_api - INFO - Background monitoring thread started.
+2025-06-05 15:47:12,116 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 15:47:12.116576
+2025-06-05 15:47:32,012 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics_20250605_154732.json
+2025-06-05 15:47:32,012 - mcp_server - INFO - Collected 12 metrics
+2025-06-05 15:47:36,256 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' metric shows an increase in both 'db_failure' and 'rate_limit' errors. The 'http_request_duration_seconds_sum' metric is also steadily increasing, suggesting a potential performance issue. Anomaly detection should be run to identify deviations from the norm. Further, other tools like log analyzers are needed to determine the root cause of the increased error rate and latency."}
+2025-06-05 15:47:36,256 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' metric shows an increase in both 'db_failure' and 'rate_limit' errors. The 'http_request_duration_seconds_sum' metric is also steadily increasing, suggesting a potential performance issue. Anomaly detection should be run to identify deviations from the norm. Further, other tools like log analyzers are needed to determine the root cause of the increased error rate and latency."}
+Reason: The 'api_errors_total' metric shows an increase in both 'db_failure' and 'rate_limit' errors. The 'http_request_duration_seconds_sum' metric is also steadily increasing, suggesting a potential performance issue. Anomaly detection should be run to identify deviations from the norm. Further, other tools like log analyzers are needed to determine the root cause of the increased error rate and latency.
+2025-06-05 15:48:24,234 - mcp_server - ERROR - Error during anomaly detection: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 15
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 39
+}
+]
+2025-06-05 15:48:24,235 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies_20250605_154824.json
+2025-06-05 15:48:24,578 - mcp_server - INFO - Detected 0 anomalies
+2025-06-05 15:48:24,579 - mcp_server - INFO - No anomalies to prioritize
+2025-06-05 15:48:24,583 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies_20250605_154824.json
+2025-06-05 15:48:24,584 - mcp_server - INFO - Prioritized 0 anomalies
+2025-06-05 15:48:24,584 - mcp_server - INFO - No actions to take
+2025-06-05 15:48:24,585 - mcp_server - INFO - Completed monitoring cycle in 72.47 seconds
+2025-06-05 15:48:24,593 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 15:49:32,744 - mcp_api - INFO - Starting MCPServer and background runner thread...
+2025-06-05 15:49:33,020 - mcp_server - INFO - Connected to MongoDB Atlas
+2025-06-05 15:49:33,021 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 15:49:33,021 - mcp_api - INFO - Background monitoring thread started.
+2025-06-05 15:49:33,021 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 15:49:33.021788
+2025-06-05 15:50:03,300 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics_20250605_155003.json
+2025-06-05 15:50:03,300 - mcp_server - INFO - Collected 18 metrics
+2025-06-05 15:50:08,440 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' and 'rate_limited_requests_total' metrics show increments during the observed window, and the error rates are non-zero, indicating an ongoing issue. Both anomaly detection and other tools should run. Anomaly detection can help determine if the rates are statistically anomalous and other tools can help pinpoint the root cause of the elevated errors and rate limiting."}
+2025-06-05 15:50:08,441 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' and 'rate_limited_requests_total' metrics show increments during the observed window, and the error rates are non-zero, indicating an ongoing issue. Both anomaly detection and other tools should run. Anomaly detection can help determine if the rates are statistically anomalous and other tools can help pinpoint the root cause of the elevated errors and rate limiting."}
+Reason: The 'api_errors_total' and 'rate_limited_requests_total' metrics show increments during the observed window, and the error rates are non-zero, indicating an ongoing issue. Both anomaly detection and other tools should run. Anomaly detection can help determine if the rates are statistically anomalous and other tools can help pinpoint the root cause of the elevated errors and rate limiting.
+2025-06-05 15:50:14,336 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies_20250605_155014.json
+2025-06-05 15:50:14,525 - mcp_server - INFO - Detected 8 anomalies
+2025-06-05 15:50:20,679 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies_20250605_155020.json
+2025-06-05 15:50:20,679 - mcp_server - INFO - Prioritized 4 anomalies
+2025-06-05 15:50:20,679 - mcp_server - INFO - Processing 4 prioritized anomalies
+2025-06-05 15:50:20,680 - mcp_server - INFO - Action for priority 1: Investigate application logs and error handling.
+2025-06-05 15:50:20,680 - mcp_server - INFO - Action for priority 1: Investigate why no new requests are being created
+2025-06-05 15:50:20,680 - mcp_server - INFO - Action for priority 2: Check database connectivity and query performance. Investigate database logs for errors.
+2025-06-05 15:50:20,680 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration and potential abuse
+2025-06-05 15:50:20,680 - mcp_server - INFO - Completed monitoring cycle in 47.66 seconds
+2025-06-05 15:50:20,685 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 15:55:20,686 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 15:55:20,687 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 15:55:20.687655
+2025-06-05 15:56:18,542 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics_20250605_155618.json
+2025-06-05 15:56:18,543 - mcp_server - INFO - Collected 13 metrics
+2025-06-05 15:56:22,664 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' and 'db_query_failures_total' metrics show increasing values for 'db_failure' errors, indicating a potential database issue that warrants anomaly detection. Additionally, 'http_requests_total' for status code '429' (rate limit) is also increasing, suggesting a need to analyze logs and potentially adjust rate limiting configurations. The 'up' metric for instance localhost:8000 went down to 0 at timestamp 1749119088, and then went back up. It is worth checking logs."}
+2025-06-05 15:56:22,664 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' and 'db_query_failures_total' metrics show increasing values for 'db_failure' errors, indicating a potential database issue that warrants anomaly detection. Additionally, 'http_requests_total' for status code '429' (rate limit) is also increasing, suggesting a need to analyze logs and potentially adjust rate limiting configurations. The 'up' metric for instance localhost:8000 went down to 0 at timestamp 1749119088, and then went back up. It is worth checking logs."}
+Reason: The 'api_errors_total' and 'db_query_failures_total' metrics show increasing values for 'db_failure' errors, indicating a potential database issue that warrants anomaly detection. Additionally, 'http_requests_total' for status code '429' (rate limit) is also increasing, suggesting a need to analyze logs and potentially adjust rate limiting configurations. The 'up' metric for instance localhost:8000 went down to 0 at timestamp 1749119088, and then went back up. It is worth checking logs.
+2025-06-05 15:56:55,351 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies_20250605_155655.json
+2025-06-05 15:56:55,390 - mcp_server - INFO - Detected 6 anomalies
+2025-06-05 15:57:00,772 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies_20250605_155700.json
+2025-06-05 15:57:00,773 - mcp_server - INFO - Prioritized 6 anomalies
+2025-06-05 15:57:00,774 - mcp_server - INFO - Processing 6 prioritized anomalies
+2025-06-05 15:57:00,774 - mcp_server - INFO - Action for priority 1: Check application logs for errors
+2025-06-05 15:57:00,775 - mcp_server - INFO - Action for priority 1: Investigate rate limiting configuration and potential abuse
+2025-06-05 15:57:00,775 - mcp_server - INFO - Action for priority 1: Investigate rate limiting configuration and potential abuse
+2025-06-05 15:57:00,776 - mcp_server - INFO - Action for priority 1: Check database connection and query performance
+2025-06-05 15:57:00,777 - mcp_server - INFO - Action for priority 2: Check application logs for errors and investigate potential backend issues.
+2025-06-05 15:57:00,778 - mcp_server - INFO - Action for priority 3: Investigate potential memory leaks or inefficient code that triggers frequent garbage collection.  Consider increasing memory limits if necessary.
+2025-06-05 15:57:00,778 - mcp_server - INFO - Completed monitoring cycle in 100.09 seconds
+2025-06-05 15:57:00,784 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 16:02:00,785 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 16:02:00,785 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 16:02:00.785819
+2025-06-05 16:03:30,554 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics_20250605_160330.json
+2025-06-05 16:03:30,554 - mcp_server - INFO - Collected 11 metrics
+2025-06-05 16:03:34,104 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "Anomaly detection is triggered because 'up' metric for instance localhost:8000 shows a value of 0 at timestamp 1749119580, indicating a potential service disruption. Further investigation using other tools such as log analyzers is recommended to determine the root cause of the downtime and potentially high rate_limit errors."}
+2025-06-05 16:03:34,104 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "Anomaly detection is triggered because 'up' metric for instance localhost:8000 shows a value of 0 at timestamp 1749119580, indicating a potential service disruption. Further investigation using other tools such as log analyzers is recommended to determine the root cause of the downtime and potentially high rate_limit errors."}
+Reason: Anomaly detection is triggered because 'up' metric for instance localhost:8000 shows a value of 0 at timestamp 1749119580, indicating a potential service disruption. Further investigation using other tools such as log analyzers is recommended to determine the root cause of the downtime and potentially high rate_limit errors.
+2025-06-05 16:10:39,891 - mcp_api - INFO - Starting MCPServer and background runner thread...
+2025-06-05 16:10:40,094 - mcp_server - INFO - Connected to MongoDB Atlas
+2025-06-05 16:10:40,094 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 16:10:40,094 - mcp_api - INFO - Background monitoring thread started.
+2025-06-05 16:10:40,095 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 16:10:40.095103
+2025-06-05 16:11:44,585 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics_20250605_161144.json
+2025-06-05 16:11:44,585 - mcp_server - INFO - Collected 11 metrics
+2025-06-05 16:11:47,527 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "Anomaly detection is triggered because the 'api_errors_total' metric shows a small increase in both 'db_failure' and 'rate_limit' error types. Additionally, the 'up' metric for 'localhost:8000' briefly dips to 0, suggesting a potential service disruption. Other tools should be run to investigate the root cause of the increased errors and service disruption, as these could be related or independent issues needing further diagnosis."}
+2025-06-05 16:11:47,528 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "Anomaly detection is triggered because the 'api_errors_total' metric shows a small increase in both 'db_failure' and 'rate_limit' error types. Additionally, the 'up' metric for 'localhost:8000' briefly dips to 0, suggesting a potential service disruption. Other tools should be run to investigate the root cause of the increased errors and service disruption, as these could be related or independent issues needing further diagnosis."}
+Reason: Anomaly detection is triggered because the 'api_errors_total' metric shows a small increase in both 'db_failure' and 'rate_limit' error types. Additionally, the 'up' metric for 'localhost:8000' briefly dips to 0, suggesting a potential service disruption. Other tools should be run to investigate the root cause of the increased errors and service disruption, as these could be related or independent issues needing further diagnosis.
+2025-06-05 16:13:59,047 - mcp_api - INFO - Starting MCPServer and background runner thread...
+2025-06-05 16:13:59,303 - mcp_server - INFO - Connected to MongoDB Atlas
+2025-06-05 16:13:59,304 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 16:13:59,304 - mcp_api - INFO - Background monitoring thread started.
+2025-06-05 16:13:59,304 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 16:13:59.304273
+2025-06-05 16:14:16,852 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics_20250605_161416.json
+2025-06-05 16:14:16,852 - mcp_server - INFO - Collected 10 metrics
+2025-06-05 16:14:19,330 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The metrics show a consistent level of 'db_failure' and 'rate_limit' api errors along with 'db_query_failures', indicating a potential ongoing issue. Rate limited requests total also incremented. Additionally, http_request_duration_seconds_sum is consistently increasing which might be caused by the increase in total errors. Anomaly detection should be run to determine if the error rates and latency are outside normal bounds. Other tools, such as log analysis, should be run to further investigate the root cause of the database failures and rate limiting."}
+2025-06-05 16:14:19,330 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The metrics show a consistent level of 'db_failure' and 'rate_limit' api errors along with 'db_query_failures', indicating a potential ongoing issue. Rate limited requests total also incremented. Additionally, http_request_duration_seconds_sum is consistently increasing which might be caused by the increase in total errors. Anomaly detection should be run to determine if the error rates and latency are outside normal bounds. Other tools, such as log analysis, should be run to further investigate the root cause of the database failures and rate limiting."}
+Reason: The metrics show a consistent level of 'db_failure' and 'rate_limit' api errors along with 'db_query_failures', indicating a potential ongoing issue. Rate limited requests total also incremented. Additionally, http_request_duration_seconds_sum is consistently increasing which might be caused by the increase in total errors. Anomaly detection should be run to determine if the error rates and latency are outside normal bounds. Other tools, such as log analysis, should be run to further investigate the root cause of the database failures and rate limiting.
+2025-06-05 16:17:42,221 - mcp_api - INFO - Starting MCPServer and background runner thread...
+2025-06-05 16:17:42,393 - mcp_server - INFO - Connected to MongoDB Atlas
+2025-06-05 16:17:42,394 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 16:17:42,394 - mcp_api - INFO - Background monitoring thread started.
+2025-06-05 16:17:42,394 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 16:17:42.394634
+2025-06-05 16:18:10,491 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics_20250605_161810.json
+2025-06-05 16:18:10,491 - mcp_server - INFO - Collected 18 metrics
+2025-06-05 16:18:15,947 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "There are several anomalies detected. Firstly, the 'up' metric for instance 'localhost:8000' transitions from 1 to 0 and back to 1, indicating a potential temporary outage. Secondly, 'api_errors_total' and 'db_query_failures_total' are increasing, suggesting a problem with the API and the database, respectively. Finally, there are also 'rate_limit' errors. Therefore, anomaly detection and additional tools like log analyzers should be triggered to investigate further."}
+2025-06-05 16:18:15,948 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "There are several anomalies detected. Firstly, the 'up' metric for instance 'localhost:8000' transitions from 1 to 0 and back to 1, indicating a potential temporary outage. Secondly, 'api_errors_total' and 'db_query_failures_total' are increasing, suggesting a problem with the API and the database, respectively. Finally, there are also 'rate_limit' errors. Therefore, anomaly detection and additional tools like log analyzers should be triggered to investigate further."}
+Reason: There are several anomalies detected. Firstly, the 'up' metric for instance 'localhost:8000' transitions from 1 to 0 and back to 1, indicating a potential temporary outage. Secondly, 'api_errors_total' and 'db_query_failures_total' are increasing, suggesting a problem with the API and the database, respectively. Finally, there are also 'rate_limit' errors. Therefore, anomaly detection and additional tools like log analyzers should be triggered to investigate further.
+2025-06-05 16:18:39,305 - mcp_server - ERROR - Error during anomaly detection: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 15
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 24
+}
+]
+2025-06-05 16:18:39,307 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies_20250605_161839.json
+2025-06-05 16:18:39,532 - mcp_server - INFO - Detected 0 anomalies
+2025-06-05 16:18:39,532 - mcp_server - INFO - No anomalies to prioritize
+2025-06-05 16:18:39,534 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies_20250605_161839.json
+2025-06-05 16:18:39,535 - mcp_server - INFO - Prioritized 0 anomalies
+2025-06-05 16:18:39,535 - mcp_server - INFO - No actions to take
+2025-06-05 16:18:39,535 - mcp_server - INFO - Completed monitoring cycle in 57.14 seconds
+2025-06-05 16:18:39,547 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 16:20:34,990 - mcp_api - INFO - Starting MCPServer and background runner thread...
+2025-06-05 16:20:35,164 - mcp_server - INFO - Connected to MongoDB Atlas
+2025-06-05 16:20:35,165 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 16:20:35,165 - mcp_api - INFO - Background monitoring thread started.
+2025-06-05 16:20:35,165 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 16:20:35.165441
+2025-06-05 16:21:04,010 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics_20250605_162103.json
+2025-06-05 16:21:04,011 - mcp_server - INFO - Collected 18 metrics
+2025-06-05 16:21:08,081 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': 'The `api_errors_total` metric shows increasing `db_failure` errors, with the total count going from 69 to 72, which might indicate an anomaly. The rate limited requests also increased which may point to an issue, hence running other tools is a good idea. Anomaly detection is triggered due to the error rate increase.'}
+2025-06-05 16:21:08,081 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': 'The `api_errors_total` metric shows increasing `db_failure` errors, with the total count going from 69 to 72, which might indicate an anomaly. The rate limited requests also increased which may point to an issue, hence running other tools is a good idea. Anomaly detection is triggered due to the error rate increase.'}
+Reason: The `api_errors_total` metric shows increasing `db_failure` errors, with the total count going from 69 to 72, which might indicate an anomaly. The rate limited requests also increased which may point to an issue, hence running other tools is a good idea. Anomaly detection is triggered due to the error rate increase.
+2025-06-05 16:29:07,972 - mcp_api - INFO - Starting MCPServer and background runner thread...
+2025-06-05 16:29:08,208 - mcp_server - INFO - Connected to MongoDB Atlas
+2025-06-05 16:29:08,209 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 16:29:08,209 - mcp_api - INFO - Background monitoring thread started.
+2025-06-05 16:29:08,209 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 16:29:08.209341
+2025-06-05 16:30:21,358 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics_20250605_163021.json
+2025-06-05 16:30:21,359 - mcp_server - INFO - Collected 17 metrics
+2025-06-05 16:30:27,182 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': 'The api_errors_total metric shows rate_limit errors and http_requests_total shows 429 errors are increasing, indicating potential rate limiting issues. Also, the api_errors_total metric shows db_failure errors and http_requests_total shows 500 errors are consistently present. These warrant anomaly detection and additional tools to investigate the root cause.'}
+2025-06-05 16:30:27,183 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': 'The api_errors_total metric shows rate_limit errors and http_requests_total shows 429 errors are increasing, indicating potential rate limiting issues. Also, the api_errors_total metric shows db_failure errors and http_requests_total shows 500 errors are consistently present. These warrant anomaly detection and additional tools to investigate the root cause.'}
+Reason: The api_errors_total metric shows rate_limit errors and http_requests_total shows 429 errors are increasing, indicating potential rate limiting issues. Also, the api_errors_total metric shows db_failure errors and http_requests_total shows 500 errors are consistently present. These warrant anomaly detection and additional tools to investigate the root cause.
+2025-06-05 16:42:51,063 - mcp_api - INFO - Starting MCPServer and background runner thread...
+2025-06-05 16:42:51,289 - mcp_server - INFO - Connected to MongoDB Atlas
+2025-06-05 16:42:51,290 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 16:42:51,290 - mcp_api - INFO - Background monitoring thread started.
+2025-06-05 16:42:51,290 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 16:42:51.290337
+2025-06-05 16:44:06,286 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics_20250605_164406.json
+2025-06-05 16:44:06,286 - mcp_server - INFO - Collected 18 metrics
+2025-06-05 16:44:09,623 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': 'Anomaly detection is triggered because the \'up\' metric for instance localhost:8000 transitions from 0 to 1, indicating a service recovery, and api_errors_total has remained constant for db_failure but has incremented for rate_limit. This state change warrants investigation. Additionally, the rate of rate-limit errors are increasing, triggering "run_other_tools" for log analysis.'}
+2025-06-05 16:44:09,624 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': 'Anomaly detection is triggered because the \'up\' metric for instance localhost:8000 transitions from 0 to 1, indicating a service recovery, and api_errors_total has remained constant for db_failure but has incremented for rate_limit. This state change warrants investigation. Additionally, the rate of rate-limit errors are increasing, triggering "run_other_tools" for log analysis.'}
+Reason: Anomaly detection is triggered because the 'up' metric for instance localhost:8000 transitions from 0 to 1, indicating a service recovery, and api_errors_total has remained constant for db_failure but has incremented for rate_limit. This state change warrants investigation. Additionally, the rate of rate-limit errors are increasing, triggering "run_other_tools" for log analysis.
+2025-06-05 16:44:16,223 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies_20250605_164416.json
+2025-06-05 16:44:16,479 - mcp_server - INFO - Detected 7 anomalies
+2025-06-05 16:44:21,986 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies_20250605_164421.json
+2025-06-05 16:44:21,987 - mcp_server - INFO - Prioritized 4 anomalies
+2025-06-05 16:44:21,987 - mcp_server - INFO - Processing 4 prioritized anomalies
+2025-06-05 16:44:21,988 - mcp_server - INFO - Action for priority 1: Investigate internal server errors and application logging.
+2025-06-05 16:44:21,989 - mcp_server - INFO - Action for priority 1: Investigate internal server errors and application logging.
+2025-06-05 16:44:21,990 - mcp_server - INFO - Action for priority 2: Check database connection and query performance.
+2025-06-05 16:44:21,991 - mcp_server - INFO - Action for priority 2: Check database connection and query performance.
+2025-06-05 16:44:21,991 - mcp_server - INFO - Completed monitoring cycle in 90.70 seconds
+2025-06-05 16:44:22,000 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 16:49:22,001 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 16:49:22,002 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 16:49:22.002633
+2025-06-05 16:50:25,835 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics_20250605_165025.json
+2025-06-05 16:50:25,836 - mcp_server - INFO - Collected 9 metrics
+2025-06-05 16:50:27,611 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "Anomaly detection should be run because 'api_errors_total' for 'rate_limit' and 'db_failure' both increase between timestamp 1749122125 and 1749122425, indicating a possible problem. There is also a brief outage (up=0) for localhost:8000 which justifies running other tools like log analyzers for further investigation into these issues."}
+2025-06-05 16:50:27,612 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "Anomaly detection should be run because 'api_errors_total' for 'rate_limit' and 'db_failure' both increase between timestamp 1749122125 and 1749122425, indicating a possible problem. There is also a brief outage (up=0) for localhost:8000 which justifies running other tools like log analyzers for further investigation into these issues."}
+Reason: Anomaly detection should be run because 'api_errors_total' for 'rate_limit' and 'db_failure' both increase between timestamp 1749122125 and 1749122425, indicating a possible problem. There is also a brief outage (up=0) for localhost:8000 which justifies running other tools like log analyzers for further investigation into these issues.
+2025-06-05 16:50:33,217 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies_20250605_165033.json
+2025-06-05 16:50:33,253 - mcp_server - INFO - Detected 6 anomalies
+2025-06-05 16:50:38,930 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies_20250605_165038.json
+2025-06-05 16:50:38,930 - mcp_server - INFO - Prioritized 6 anomalies
+2025-06-05 16:50:38,931 - mcp_server - INFO - Processing 6 prioritized anomalies
+2025-06-05 16:50:38,931 - mcp_server - INFO - Action for priority 1: Investigate rate limiting configuration and application behavior.
+2025-06-05 16:50:38,931 - mcp_server - INFO - Action for priority 1: Investigate rate limiting configuration and application behavior.
+2025-06-05 16:50:38,931 - mcp_server - INFO - Action for priority 2: Investigate database connectivity and query performance.
+2025-06-05 16:50:38,932 - mcp_server - INFO - Action for priority 2: Investigate database connectivity and query performance.
+2025-06-05 16:50:38,932 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration and application behavior.
+2025-06-05 16:50:38,932 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration and application behavior.
+2025-06-05 16:50:38,932 - mcp_server - INFO - Completed monitoring cycle in 76.93 seconds
+2025-06-05 16:50:38,936 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 16:55:38,936 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 16:55:38,937 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 16:55:38.937727
+2025-06-05 16:56:46,403 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics_20250605_165646.json
+2025-06-05 16:56:46,403 - mcp_server - INFO - Collected 15 metrics
+2025-06-05 16:56:48,962 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' and 'http_requests_total' metrics show increasing counts for rate_limit errors (429 status code) and a constant count for db_failure errors (500 status code), while 'http_request_duration_seconds_bucket' also shows increasing values, suggesting a potential issue with rate limiting and potentially DB. Further investigation with other tools like log analyzers and deep diagnostics is warranted to understand the cause of the increasing 429 errors and consistent 500 errors."}
+2025-06-05 16:56:48,962 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The 'api_errors_total' and 'http_requests_total' metrics show increasing counts for rate_limit errors (429 status code) and a constant count for db_failure errors (500 status code), while 'http_request_duration_seconds_bucket' also shows increasing values, suggesting a potential issue with rate limiting and potentially DB. Further investigation with other tools like log analyzers and deep diagnostics is warranted to understand the cause of the increasing 429 errors and consistent 500 errors."}
+Reason: The 'api_errors_total' and 'http_requests_total' metrics show increasing counts for rate_limit errors (429 status code) and a constant count for db_failure errors (500 status code), while 'http_request_duration_seconds_bucket' also shows increasing values, suggesting a potential issue with rate limiting and potentially DB. Further investigation with other tools like log analyzers and deep diagnostics is warranted to understand the cause of the increasing 429 errors and consistent 500 errors.
+2025-06-05 16:56:56,542 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies_20250605_165656.json
+2025-06-05 16:56:56,567 - mcp_server - INFO - Detected 9 anomalies
+2025-06-05 16:57:04,043 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies_20250605_165704.json
+2025-06-05 16:57:04,043 - mcp_server - INFO - Prioritized 9 anomalies
+2025-06-05 16:57:04,043 - mcp_server - INFO - Processing 9 prioritized anomalies
+2025-06-05 16:57:04,044 - mcp_server - INFO - Action for priority 1: Check backend service health.
+2025-06-05 16:57:04,044 - mcp_server - INFO - Action for priority 1: Check backend service health.
+2025-06-05 16:57:04,044 - mcp_server - INFO - Action for priority 2: Investigate rate limiting configuration or potential abuse.
+2025-06-05 16:57:04,044 - mcp_server - INFO - Action for priority 2: Check database connectivity and performance.
+2025-06-05 16:57:04,044 - mcp_server - INFO - Action for priority 2: Check database connectivity and performance.
+2025-06-05 16:57:04,044 - mcp_server - INFO - Action for priority 3: Investigate rate limiting configuration or potential abuse.
+2025-06-05 16:57:04,045 - mcp_server - INFO - Action for priority 4: Check prometheus target configuration.
+2025-06-05 16:57:04,045 - mcp_server - INFO - Action for priority 4: Check prometheus target configuration.
+2025-06-05 16:57:04,045 - mcp_server - INFO - Action for priority 4: Check prometheus target configuration.
+2025-06-05 16:57:04,045 - mcp_server - INFO - Completed monitoring cycle in 85.11 seconds
+2025-06-05 16:57:04,049 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.
+2025-06-05 17:02:04,050 - mcp_api - INFO - Starting MCP monitoring cycle...
+2025-06-05 17:02:04,051 - mcp_server - INFO - Starting monitoring cycle at 2025-06-05 17:02:04.051182
+2025-06-05 17:03:23,738 - mcp_server - INFO - Saved metrics data to mcp_logs\metrics_20250605_170323.json
+2025-06-05 17:03:23,738 - mcp_server - INFO - Collected 17 metrics
+2025-06-05 17:03:26,096 - gemini_analyzer - INFO - Gemini decision: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The number of 'api_errors_total' with 'error_type' as 'db_failure', 'http_requests_total' with 'status_code' as '500' and 'db_query_failures_total' increased from 76 to 77 at timestamp 1749123143. Additionally, the 'api_errors_total' for 'rate_limit' errors, and 'rate_limited_requests_total' are increasing, indicating potential rate limiting issues. Therefore, anomaly detection should be run, and additional tools like log analyzers should be used to diagnose the root cause of these errors and rate limits."}
+2025-06-05 17:03:26,096 - mcp_server - INFO - Gemini analysis result: {'run_anomaly_detection': True, 'run_other_tools': True, 'explanation': "The number of 'api_errors_total' with 'error_type' as 'db_failure', 'http_requests_total' with 'status_code' as '500' and 'db_query_failures_total' increased from 76 to 77 at timestamp 1749123143. Additionally, the 'api_errors_total' for 'rate_limit' errors, and 'rate_limited_requests_total' are increasing, indicating potential rate limiting issues. Therefore, anomaly detection should be run, and additional tools like log analyzers should be used to diagnose the root cause of these errors and rate limits."}
+Reason: The number of 'api_errors_total' with 'error_type' as 'db_failure', 'http_requests_total' with 'status_code' as '500' and 'db_query_failures_total' increased from 76 to 77 at timestamp 1749123143. Additionally, the 'api_errors_total' for 'rate_limit' errors, and 'rate_limited_requests_total' are increasing, indicating potential rate limiting issues. Therefore, anomaly detection should be run, and additional tools like log analyzers should be used to diagnose the root cause of these errors and rate limits.
+2025-06-05 17:03:33,409 - mcp_server - INFO - Saved anomalies data to mcp_logs\anomalies_20250605_170333.json
+2025-06-05 17:03:33,446 - mcp_server - INFO - Detected 6 anomalies
+2025-06-05 17:03:39,102 - mcp_server - INFO - Saved prioritized_anomalies data to mcp_logs\prioritized_anomalies_20250605_170339.json
+2025-06-05 17:03:39,103 - mcp_server - INFO - Prioritized 4 anomalies
+2025-06-05 17:03:39,103 - mcp_server - INFO - Processing 4 prioritized anomalies
+2025-06-05 17:03:39,104 - mcp_server - INFO - Action for priority 1: Investigate 500 errors. Examine application logs for exceptions and failures.
+2025-06-05 17:03:39,105 - mcp_server - INFO - Action for priority 2: Investigate 500 errors, check application logs for exceptions
+2025-06-05 17:03:39,105 - mcp_server - INFO - Action for priority 3: Investigate endpoint /metrics, check if it's reachable and responsive
+2025-06-05 17:03:39,106 - mcp_server - INFO - Action for priority 4: Investigate rate limiting configuration and client behavior
+2025-06-05 17:03:39,107 - mcp_server - INFO - Completed monitoring cycle in 95.06 seconds
+2025-06-05 17:03:39,123 - mcp_api - INFO - Updated in-memory buffers with latest JSON data.

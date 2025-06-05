@@ -1,0 +1,241 @@
+/* Layout */
+.dashboard-layout {
+  display: flex;
+  height: 100vh;
+  background: #0a122a; /* dark navy background */
+  color: #e0e7ff;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 280px;
+  background: #131a44;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  box-shadow: 3px 0 8px rgba(0, 0, 30, 0.8);
+  border-right: 2px solid #1e40af;
+}
+
+.sidebar-header {
+  margin-bottom: 1.5rem;
+}
+
+.sidebar-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #60a5fa; /* bright blue */
+  text-align: center;
+  text-shadow: 0 0 8px #3b82f6;
+}
+
+.host-filter {
+  margin-bottom: 2rem;
+}
+
+.host-label {
+  display: block;
+  font-weight: 600;
+  color: #93c5fd;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.host-select {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  border: none;
+  background: #1e3a8a;
+  color: #dbeafe;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: inset 0 0 8px #2563eb;
+  transition: background-color 0.3s ease;
+}
+
+.host-select:hover,
+.host-select:focus {
+  background: #2563eb;
+  outline: none;
+}
+
+/* Tabs */
+.sidebar-tabs {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 2rem;
+}
+
+.tab-button {
+  background: #1e40af;
+  color: #c7d2fe;
+  font-weight: 600;
+  border-radius: 10px;
+  padding: 0.65rem 1rem;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(30, 64, 175, 0.6);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  text-align: left;
+  font-size: 1rem;
+}
+
+.tab-button.active {
+  background: #3b82f6;
+  color: #e0e7ff;
+  box-shadow: 0 0 12px #3b82f6;
+}
+
+.tab-button:hover:not(.active) {
+  background: #2563eb;
+  color: #f3f4f6;
+}
+
+/* Pie Chart */
+.sidebar-piechart {
+  margin-top: auto;
+  text-align: center;
+}
+
+.piechart-title {
+  font-weight: 700;
+  color: #93c5fd;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+/* Sidebar footer */
+.sidebar-footer {
+  margin-top: 2rem;
+  font-size: 0.8rem;
+  color: #64748b;
+  text-align: center;
+  user-select: none;
+}
+
+/* Main Content */
+.main-content {
+  flex-grow: 1;
+  padding: 2rem 2.5rem;
+  overflow-y: auto;
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  box-shadow: inset 0 0 80px rgba(0, 0, 0, 0.7);
+  border-left: 2px solid #1e40af;
+}
+
+/* Loading & error */
+.loading-text,
+.error-text,
+.no-data-text {
+  color: #93c5fd;
+  font-style: italic;
+  font-weight: 600;
+  margin-top: 2rem;
+  text-align: center;
+}
+
+/* Metrics grid */
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+}
+
+/* Chart cards */
+.chart-card {
+  background: #1e293b;
+  border-radius: 12px;
+  padding: 1rem 1.5rem;
+  box-shadow: 0 0 15px #2563ebaa;
+  transition: box-shadow 0.3s ease;
+}
+
+.chart-card:hover {
+  box-shadow: 0 0 25px #3b82f6ff;
+}
+
+.chart-title {
+  font-weight: 600;
+  color: #60a5fa;
+  font-size: 1.05rem;
+  margin-bottom: 0.5rem;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+/* Prioritized anomalies */
+.prioritized-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.prioritized-card {
+  background: #2c1633;
+  border-left: 5px solid #dc2626;
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  box-shadow: 0 0 12px #dc2626aa;
+  color: #fed7d7;
+  font-size: 0.95rem;
+}
+
+.sidebar-gemini-explanation {
+  flex-grow: 1;
+  background: #1e293b;
+  color: #cbd5e1;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  padding: 1rem 1.25rem;
+  border-radius: 12px;
+  box-shadow: 0 0 15px #2563ebaa;
+  overflow-y: auto;
+  user-select: text;
+  white-space: pre-wrap;
+
+  /* Scrollbar on left trick */
+  direction: ltr;          /* moves scrollbar to left */
+  scrollbar-gutter: stable both-edges; /* reserve gutter space on both edges */
+}
+
+/* Make content inside ltr again */
+.sidebar-gemini-explanation > * {
+  direction: ltr;
+}
+
+/* WebKit scrollbar styles */
+.sidebar-gemini-explanation::-webkit-scrollbar {
+  width: 8px;
+  background: transparent;
+}
+
+.sidebar-gemini-explanation::-webkit-scrollbar-track {
+  background: #0a122a; /* match dark background */
+  border-radius: 8px;
+}
+
+.sidebar-gemini-explanation::-webkit-scrollbar-thumb {
+  background-color: #3b82f6; /* bright blue */
+  border-radius: 8px;
+  border: 2px solid #0a122a; /* space around thumb */
+}
+
+/* Firefox scrollbar */
+.sidebar-gemini-explanation {
+  scrollbar-width: thin;
+  scrollbar-color: #3b82f6 #0a122a;
+}
+
+/* Title inside Gemini Explanation */
+.sidebar-gemini-explanation .explanation-title {
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: #60a5fa; /* bright blue consistent with sidebar-title */
+  text-shadow: 0 0 6px #3b82f6;
+  user-select: none;
+}

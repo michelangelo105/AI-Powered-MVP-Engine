@@ -139,18 +139,20 @@ class PrometheusCollector:
         prompt = f"""
     You are an expert DevOps and SRE specialist. Given a list of Prometheus metrics scraped from a target, identify all valuable metrics that should be monitored to ensure comprehensive system reliability, performance, availability, and resource usage monitoring.
 
-    Include:
-    - Error and failure counters
-    - Request rates and totals
-    - Latency metrics including histograms (buckets, counts, sums)
-    - Resource usage and garbage collection metrics
-    - Availability and health metrics
-    - Prometheus scrape performance metrics
-    - Any custom metrics that indicate system health or performance
+Include:
+- Error and failure counters
+- Request rates and totals
+- Latency metrics including histograms (buckets, counts, sums)
+- Resource usage and garbage collection metrics
+- Availability and health metrics
+- Prometheus scrape performance metrics
+- Metrics indicating system degradation or user impact, including signs of throttling, saturation, retries, backpressure, and unexpected limits
+- Any custom metrics that reflect system health, user experience, or operational bottlenecks
 
-    Return ONLY a list of metrics in this format:
-    ["metric1", "metric2", "metric3"]
-    Do NOT include any explanation.
+Return ONLY a list of metrics in this format:
+["metric1", "metric2", "metric3"]
+Do NOT include any explanation.
+
 
     Input:
     {json.dumps(all_metrics)}
@@ -190,3 +192,16 @@ class PrometheusCollector:
         except Exception as e:
             logger.error(f"Error getting valuable metrics from LLM: {e}")
             return all_metrics
+
+if __name__ == "__main__":
+    logging.basicConfig(level=logging.DEBUG)  # Enable debug logging to console
+
+    collector = PrometheusCollector(prometheus_url="http://localhost:9090")
+
+    print("\n--- Fetching All Metrics ---")
+    all_metrics = collector.get_all_metric_names()
+    print(json.dumps(all_metrics, indent=2))
+
+    print("\n--- Fetching Valuable Metrics ---")
+    valuable_metrics = collector.get_valuable_metrics()
+    print(json.dumps(valuable_metrics, indent=2))

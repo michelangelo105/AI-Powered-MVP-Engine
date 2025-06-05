@@ -1,7 +1,7 @@
 prometheus_url: "http://localhost:9090"
 grafana_url: "http://localhost:3000"
-grafana_api_key: "glsa_393zUVYw7wO8iEcPkcq13WkzJFJB2nSQ_2efda67b"
-gemini_api_key: "AIzaSyBdHxZb7QOTjCV1CVJ9AWFzWZihMJk3RHs"
+grafana_api_key: "glsa_9Rhalw48fRjFruzyGrYQRo7X50G6uikq_67ad9ddd"
+gemini_api_key: "AIzaSyA2YRaH6Ei3VU6r5Nq2zS7KL4zPZpewJwI"
 collection_interval: 300  # 5 minutes in seconds
 evaluation_interval: 60   # 1 minute in seconds
 max_workers: 5            # Concurrent worker threads

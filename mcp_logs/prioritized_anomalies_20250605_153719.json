@@ -1,0 +1,74 @@
+[
+  {
+    "priority_rank": 1,
+    "target": "localhost:8000",
+    "metric": "http_requests_total",
+    "reason": "flatline",
+    "timestamps": [
+      "2025-06-05 12:45:02"
+    ],
+    "category": "application",
+    "mitigation": "Investigate backend service for errors",
+    "justification": "Complete cessation of HTTP requests indicates a major outage or critical service unavailability. This likely impacts all users and revenue. The other errors on localhost:8000 seem to be symptoms of this issue."
+  },
+  {
+    "priority_rank": 1,
+    "target": "localhost:8000",
+    "metric": "http_requests_created",
+    "reason": "flatline",
+    "timestamps": [
+      "2025-06-05 12:45:02"
+    ],
+    "category": "application",
+    "mitigation": "Investigate rate limiting configuration and client behavior",
+    "justification": "Related to http_requests_total flatline.  Complete cessation of HTTP requests indicates a major outage or critical service unavailability. This likely impacts all users and revenue."
+  },
+  {
+    "priority_rank": 1,
+    "target": "localhost:8000",
+    "metric": "api_errors_created",
+    "reason": "flatline",
+    "timestamps": [
+      "2025-06-05 12:45:02"
+    ],
+    "category": "application",
+    "mitigation": "Investigate rate limiting configuration and client behavior",
+    "justification": "Related to http_requests_total flatline. While api_errors usually indicate problems, the flatline when all other activity has stopped indicates the errors are not being created either. Root cause is likely on the other related error."
+  },
+  {
+    "priority_rank": 1,
+    "target": "localhost:8000",
+    "metric": "db_query_failures_total",
+    "reason": "flatline",
+    "timestamps": [
+      "2025-06-05 12:45:02"
+    ],
+    "category": "application",
+    "mitigation": "Check database connectivity and query performance",
+    "justification": "Related to http_requests_total flatline. If no http requests, there are no db queries. Likely dependent."
+  },
+  {
+    "priority_rank": 1,
+    "target": "localhost:8000",
+    "metric": "rate_limited_requests_created",
+    "reason": "flatline",
+    "timestamps": [
+      "2025-06-05 12:45:02"
+    ],
+    "category": "application",
+    "mitigation": "Investigate rate limiting configuration and client behavior",
+    "justification": "Related to http_requests_total flatline.  If no http requests, there are no rate limited requests.  Likely dependent."
+  },
+  {
+    "priority_rank": 2,
+    "target": "localhost:8001",
+    "metric": "api_requests_created",
+    "reason": "flatline",
+    "timestamps": [
+      "2025-06-05 12:45:02"
+    ],
+    "category": "application",
+    "mitigation": "Check service for stalled state",
+    "justification": "Cessation of API requests suggests a potential service stall or unresponsiveness. While potentially impacting users, it's isolated to a single instance (8001), making it less critical than a full outage. Investigate immediately after root cause analysis of 8000."
+  }
+]

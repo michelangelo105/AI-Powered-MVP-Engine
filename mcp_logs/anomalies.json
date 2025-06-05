@@ -3,74 +3,74 @@
     {
       "category": "application",
       "metric": "api_errors_created",
-      "mitigation": "Investigate rate limiting configuration or potential abuse",
+      "mitigation": "Investigate rate limiting configuration and resource allocation",
       "reason": "flatline",
       "target": "localhost:8000",
-      "timestamp": "2025-06-05 09:19:30",
-      "value": 1749032133.3228958,
+      "timestamp": "2025-06-04 16:23:27",
+      "value": 1749098048.322722,
       "status_code": null,
       "error_type": null,
-      "explanation": "api_errors_created metric is flatlining, indicating no change in the rate_limit errors being created."
+      "explanation": "api_errors_created has flatlined for 5 consecutive samples, indicating a potential issue with error reporting or processing of rate limit errors."
+    },
+    {
+      "category": "application",
+      "metric": "api_errors_total",
+      "mitigation": "Investigate rate limiting configuration and resource allocation",
+      "reason": "flatline",
+      "target": "localhost:8000",
+      "timestamp": "2025-06-04 16:23:27",
+      "value": 190.0,
+      "status_code": null,
+      "error_type": null,
+      "explanation": "api_errors_total has flatlined for 4 consecutive samples, then increments by 1. Check rate limit functionality."
     },
     {
       "category": "application",
       "metric": "db_query_failures_created",
-      "mitigation": "Check database connectivity and query performance",
+      "mitigation": "Check database connection and query performance",
       "reason": "flatline",
       "target": "localhost:8000",
-      "timestamp": "2025-06-05 09:19:30",
-      "value": 1749031956.360347,
+      "timestamp": "2025-06-04 16:23:27",
+      "value": 1749097835.7951086,
       "status_code": null,
       "error_type": null,
-      "explanation": "db_query_failures_created metric is flatlining, indicating no new failures being created."
-    },
-    {
-      "category": "infrastructure",
-      "metric": "up",
-      "mitigation": "Investigate why the service is down",
-      "reason": "flatline",
-      "target": "localhost:8001",
-      "timestamp": "2025-06-05 09:19:30",
-      "value": 0.0,
-      "status_code": null,
-      "error_type": null,
-      "explanation": "The 'up' metric is consistently 0, indicating the service at localhost:8001 is down."
+      "explanation": "db_query_failures_created has flatlined for 5 consecutive samples, suggesting an issue with database query failure tracking or the database itself."
     },
     {
       "category": "application",
-      "metric": "http_requests_created",
-      "mitigation": "Check application logs for errors and investigate error handling",
+      "metric": "db_query_failures_total",
+      "mitigation": "Check database connection and query performance",
       "reason": "flatline",
       "target": "localhost:8000",
-      "timestamp": "2025-06-05 09:19:30",
-      "value": 1749032678.323243,
-      "status_code": 500,
-      "error_type": null,
-      "explanation": "http_requests_created metric is flatlining for status code 500, indicating no new errors requests are being created"
-    },
-    {
-      "category": "application",
-      "metric": "python_gc_collections_total",
-      "mitigation": "Monitor memory usage and check for memory leaks",
-      "reason": "flatline",
-      "target": "localhost:8000",
-      "timestamp": "2025-06-05 09:19:30",
-      "value": 0.0,
+      "timestamp": "2025-06-04 16:23:27",
+      "value": 59.0,
       "status_code": null,
       "error_type": null,
-      "explanation": "python_gc_collections_total metric is flatlining, indicating no garbage collections are happening"
+      "explanation": "db_query_failures_total has flatlined for 5 consecutive samples, indicating a potential issue with database connectivity or query execution."
     },
     {
       "category": "application",
-      "metric": "http_requests_total",
-      "mitigation": "Investigate the root cause of 500 errors and improve error handling.",
-      "reason": "threshold",
+      "metric": "rate_limited_requests_created",
+      "mitigation": "Review rate limiting rules and identify potential bottlenecks",
+      "reason": "flatline",
       "target": "localhost:8000",
-      "timestamp": "2025-06-05 09:19:30",
-      "value": 30.0,
-      "status_code": 500,
+      "timestamp": "2025-06-04 16:23:27",
+      "value": 1749097835.7951384,
+      "status_code": null,
       "error_type": null,
-      "explanation": "The 500 error rate is consistently higher then 1%"
+      "explanation": "rate_limited_requests_created has flatlined for 5 consecutive samples, which could indicate a problem with the rate limiting mechanism or a sudden lack of rate-limited requests."
+    },
+    {
+      "category": "application",
+      "metric": "rate_limited_requests_total",
+      "mitigation": "Review rate limiting rules and identify potential bottlenecks",
+      "reason": "flatline",
+      "target": "localhost:8000",
+      "timestamp": "2025-06-04 16:23:27",
+      "value": 190.0,
+      "status_code": null,
+      "error_type": null,
+      "explanation": "rate_limited_requests_total has flatlined for 4 consecutive samples, then increments by 1. Check rate limit functionality."
     }
   ]
 }

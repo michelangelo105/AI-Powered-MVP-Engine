@@ -1,0 +1,110 @@
+[
+  {
+    "priority_rank": 1,
+    "target": "localhost:8000",
+    "metric": "http_requests_total",
+    "reason": "flatline",
+    "timestamps": [
+      "2025-06-05 13:24:46"
+    ],
+    "category": "application",
+    "mitigation": "Check backend service health.",
+    "justification": "A flatline in total HTTP requests indicates a potential complete service outage or severe degradation, impacting all users. This needs immediate investigation."
+  },
+  {
+    "priority_rank": 1,
+    "target": "localhost:8000",
+    "metric": "http_requests_created",
+    "reason": "flatline",
+    "timestamps": [
+      "2025-06-05 13:24:46"
+    ],
+    "category": "application",
+    "mitigation": "Check backend service health.",
+    "justification": "A flatline in created HTTP requests indicates a potential complete service outage or severe degradation, impacting all users. This needs immediate investigation. It's likely linked to http_requests_total."
+  },
+  {
+    "priority_rank": 2,
+    "target": "localhost:8000",
+    "metric": "api_errors_created",
+    "reason": "flatline",
+    "timestamps": [
+      "2025-06-05 13:24:46"
+    ],
+    "category": "application",
+    "mitigation": "Investigate rate limiting configuration or potential abuse.",
+    "justification": "A flatline in API errors might indicate a problem with error reporting or a critical issue preventing errors from occurring (e.g., service down). High impact potential if masking a major issue."
+  },
+  {
+    "priority_rank": 2,
+    "target": "localhost:8000",
+    "metric": "db_query_failures_created",
+    "reason": "flatline",
+    "timestamps": [
+      "2025-06-05 13:24:46"
+    ],
+    "category": "application",
+    "mitigation": "Check database connectivity and performance.",
+    "justification": "A flatline in DB query failures might indicate a problem with error reporting or a critical issue preventing errors from occurring (e.g., database down). High impact potential if masking a major issue."
+  },
+  {
+    "priority_rank": 2,
+    "target": "localhost:8000",
+    "metric": "db_query_failures_total",
+    "reason": "flatline",
+    "timestamps": [
+      "2025-06-05 13:24:46"
+    ],
+    "category": "application",
+    "mitigation": "Check database connectivity and performance.",
+    "justification": "A flatline in total DB query failures could indicate a database outage or severe connectivity issues, leading to application unavailability or data inconsistencies. High impact and requires prompt attention. Potentially linked to db_query_failures_created."
+  },
+  {
+    "priority_rank": 3,
+    "target": "localhost:8000",
+    "metric": "rate_limited_requests_created",
+    "reason": "flatline",
+    "timestamps": [
+      "2025-06-05 13:24:46"
+    ],
+    "category": "application",
+    "mitigation": "Investigate rate limiting configuration or potential abuse.",
+    "justification": "A flatline in rate-limited requests could mean rate limiting isn't working, potentially leading to abuse or service degradation, or it could mean no requests are being made at all. This impacts service stability and availability."
+  },
+  {
+    "priority_rank": 4,
+    "target": "localhost:8001",
+    "metric": "scrape_samples_post_metric_relabeling",
+    "reason": "flatline",
+    "timestamps": [
+      "2025-06-05 13:24:46"
+    ],
+    "category": "application",
+    "mitigation": "Check prometheus target configuration.",
+    "justification": "Flatlining Prometheus scrape metrics suggests a problem with Prometheus configuration or the target service's ability to expose metrics. This hinders monitoring and alerting capabilities."
+  },
+  {
+    "priority_rank": 4,
+    "target": "localhost:8001",
+    "metric": "scrape_samples_scraped",
+    "reason": "flatline",
+    "timestamps": [
+      "2025-06-05 13:24:46"
+    ],
+    "category": "application",
+    "mitigation": "Check prometheus target configuration.",
+    "justification": "Flatlining Prometheus scrape metrics suggests a problem with Prometheus configuration or the target service's ability to expose metrics. This hinders monitoring and alerting capabilities. Potentially linked to scrape_samples_post_metric_relabeling and scrape_series_added."
+  },
+  {
+    "priority_rank": 4,
+    "target": "localhost:8001",
+    "metric": "scrape_series_added",
+    "reason": "flatline",
+    "timestamps": [
+      "2025-06-05 13:24:46"
+    ],
+    "category": "application",
+    "mitigation": "Check prometheus target configuration.",
+    "justification": "Flatlining Prometheus scrape metrics suggests a problem with Prometheus configuration or the target service's ability to expose metrics. This hinders monitoring and alerting capabilities. Potentially linked to scrape_samples_post_metric_relabeling and scrape_samples_scraped."
+  }
+]

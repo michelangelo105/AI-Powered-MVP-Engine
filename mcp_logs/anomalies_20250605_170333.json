@@ -1,0 +1,76 @@
+{
+  "error_logs": [
+    {
+      "category": "application",
+      "metric": "api_errors_created",
+      "mitigation": "Investigate rate limiting configuration and client behavior",
+      "reason": "flatline",
+      "target": "localhost:8000",
+      "timestamp": "2025-06-05 11:31:23",
+      "value": 1749098048.322722,
+      "status_code": null,
+      "error_type": null,
+      "explanation": "api_errors_created has flatlined. No new errors have been created for 5 consecutive samples, potentially indicating a problem with error reporting or a sudden decrease in requests hitting the rate limit."
+    },
+    {
+      "category": "application",
+      "metric": "api_requests_created",
+      "mitigation": "Investigate endpoint /metrics, check if it's reachable and responsive",
+      "reason": "flatline",
+      "target": "localhost:8001",
+      "timestamp": "2025-06-05 11:31:23",
+      "value": 1749098003.7834046,
+      "status_code": null,
+      "error_type": null,
+      "explanation": "api_requests_created has flatlined. No new requests to endpoint /metrics have been created for 5 consecutive samples, potentially indicating a problem with request routing or service availability."
+    },
+    {
+      "category": "application",
+      "metric": "db_query_failures_created",
+      "mitigation": "Check database connectivity and query performance",
+      "reason": "flatline",
+      "target": "localhost:8000",
+      "timestamp": "2025-06-05 11:31:23",
+      "value": 1749097835.7951086,
+      "status_code": null,
+      "error_type": null,
+      "explanation": "db_query_failures_created has flatlined. No new database query failures have been created for 5 consecutive samples, which may indicate a successful deployment or a problem with failure reporting."
+    },
+    {
+      "category": "application",
+      "metric": "http_requests_created",
+      "mitigation": "Investigate 500 errors, check application logs for exceptions",
+      "reason": "flatline",
+      "target": "localhost:8000",
+      "timestamp": "2025-06-05 11:31:23",
+      "value": 1749098378.3228304,
+      "status_code": 500,
+      "error_type": "500",
+      "explanation": "http_requests_created with status code 500 has flatlined. No new 500 errors have been created for 5 consecutive samples. This could indicate an issue with error reporting itself or a service outage."
+    },
+    {
+      "category": "application",
+      "metric": "rate_limited_requests_created",
+      "mitigation": "Review rate limiting rules and application behavior",
+      "reason": "flatline",
+      "target": "localhost:8000",
+      "timestamp": "2025-06-05 11:31:23",
+      "value": 1749097835.7951384,
+      "status_code": null,
+      "error_type": null,
+      "explanation": "rate_limited_requests_created has flatlined. No new rate limited requests have been created for 5 consecutive samples, which is suspicious. Check if rate limiting is still functioning correctly."
+    },
+    {
+      "category": "application",
+      "metric": "http_requests_total",
+      "mitigation": "Investigate 500 errors. Examine application logs for exceptions and failures.",
+      "reason": "error_rate",
+      "target": "localhost:8000",
+      "timestamp": "2025-06-05 11:31:23",
+      "value": 76.0,
+      "status_code": 500,
+      "error_type": "500",
+      "explanation": "HTTP 500 error rate is high. The error rate is greater than 1% of overall requests."
+    }
+  ]
+}

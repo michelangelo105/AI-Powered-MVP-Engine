@@ -1,0 +1,74 @@
+[
+  {
+    "priority_rank": 1,
+    "target": "localhost:8000",
+    "metric": "http_requests_created",
+    "reason": "flatline",
+    "timestamps": [
+      "2025-06-04 19:43:48"
+    ],
+    "category": "application",
+    "mitigation": "Check application logs for errors",
+    "justification": "A complete halt in HTTP requests indicates a severe outage or the application being completely inaccessible, impacting all users.  This could be due to network issues, application crash, or misconfiguration."
+  },
+  {
+    "priority_rank": 1,
+    "target": "localhost:8000",
+    "metric": "api_errors_created",
+    "reason": "flatline",
+    "timestamps": [
+      "2025-06-04 19:43:48"
+    ],
+    "category": "application",
+    "mitigation": "Investigate rate limiting configuration and potential abuse",
+    "justification": "Related to the halt in requests, the error rate has flatlined to zero which is likely a sign the service is down and generating no errors."
+  },
+  {
+    "priority_rank": 1,
+    "target": "localhost:8000",
+    "metric": "rate_limited_requests_created",
+    "reason": "flatline",
+    "timestamps": [
+      "2025-06-04 19:43:48"
+    ],
+    "category": "application",
+    "mitigation": "Investigate rate limiting configuration and potential abuse",
+    "justification": "Related to the halt in requests, the rate limit rate has flatlined to zero which is likely a sign the service is down and generating no errors."
+  },
+  {
+    "priority_rank": 1,
+    "target": "localhost:8000",
+    "metric": "db_query_failures_created",
+    "reason": "flatline",
+    "timestamps": [
+      "2025-06-04 19:43:48"
+    ],
+    "category": "database",
+    "mitigation": "Check database connection and query performance",
+    "justification": "Related to the halt in requests, the db query failure rate has flatlined to zero which is likely a sign the service is down and generating no errors."
+  },
+  {
+    "priority_rank": 2,
+    "target": "localhost:8000",
+    "metric": "http_requests_total",
+    "reason": "error_rate",
+    "timestamps": [
+      "2025-06-04 19:43:48"
+    ],
+    "category": "application",
+    "mitigation": "Check application logs for errors and investigate potential backend issues.",
+    "justification": "High error rate directly impacts user experience and can lead to revenue loss. Needs immediate attention, but flatlining of all other metrics suggests this may be a historical artifact. Requires investigation, though."
+  },
+  {
+    "priority_rank": 3,
+    "target": "localhost:8001",
+    "metric": "python_gc_collections_total",
+    "reason": "flatline",
+    "timestamps": [
+      "2025-06-04 19:43:48"
+    ],
+    "category": "resource",
+    "mitigation": "Investigate potential memory leaks or inefficient code that triggers frequent garbage collection.  Consider increasing memory limits if necessary.",
+    "justification": "Flatline of garbage collection indicates potential resource starvation or a hung process, which can eventually lead to performance degradation or service unavailability.  Lower priority than a total outage, but requires investigation."
+  }
+]

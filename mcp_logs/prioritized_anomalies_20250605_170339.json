@@ -1,0 +1,50 @@
+[
+  {
+    "priority_rank": 1,
+    "target": "localhost:8000",
+    "metric": "http_requests_total",
+    "reason": "error_rate",
+    "timestamps": [
+      "2025-06-05 11:31:23"
+    ],
+    "category": "application",
+    "mitigation": "Investigate 500 errors. Examine application logs for exceptions and failures.",
+    "justification": "High error rate on total HTTP requests directly impacts user experience and potentially indicates a widespread application failure."
+  },
+  {
+    "priority_rank": 2,
+    "target": "localhost:8000",
+    "metric": "http_requests_created",
+    "reason": "flatline",
+    "timestamps": [
+      "2025-06-05 11:31:23"
+    ],
+    "category": "application",
+    "mitigation": "Investigate 500 errors, check application logs for exceptions",
+    "justification": "Flatline of HTTP requests suggests a potential outage or severe performance degradation, impacting all users. It is related to high error rate, making it a high priority."
+  },
+  {
+    "priority_rank": 3,
+    "target": "localhost:8001",
+    "metric": "api_requests_created",
+    "reason": "flatline",
+    "timestamps": [
+      "2025-06-05 11:31:23"
+    ],
+    "category": "application",
+    "mitigation": "Investigate endpoint /metrics, check if it's reachable and responsive",
+    "justification": "Flatline of API requests on a different instance might suggest an issue with monitoring or the instance itself. While not as critical as an error rate, it's important to investigate to ensure complete monitoring coverage."
+  },
+  {
+    "priority_rank": 4,
+    "target": "localhost:8000",
+    "metric": "api_errors_created",
+    "reason": "flatline",
+    "timestamps": [
+      "2025-06-05 11:31:23"
+    ],
+    "category": "application",
+    "mitigation": "Investigate rate limiting configuration and client behavior",
+    "justification": "A flatline in API errors *could* indicate a problem (e.g., monitoring failure). Investigate but lower priority, as it's less directly impactful than a high error rate."
+  }
+]

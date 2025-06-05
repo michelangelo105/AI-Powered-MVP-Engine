@@ -1,0 +1,100 @@
+[
+  {
+    "priority_rank": 1,
+    "target": "localhost:8000",
+    "metric": "db_query_failures_created",
+    "reason": "flatline",
+    "timestamps": [
+      "1749117564",
+      "1749117624"
+    ],
+    "category": "application",
+    "mitigation": "Check database connection and query performance.  Investigate possible database outages.",
+    "justification": "Flatlining database query failures strongly suggests a critical database connectivity or performance issue. This directly impacts application functionality and user experience and could lead to data loss."
+  },
+  {
+    "priority_rank": 1,
+    "target": "localhost:8000",
+    "metric": "db_query_failures_total",
+    "reason": "flatline",
+    "timestamps": [
+      "1749117624"
+    ],
+    "category": "application",
+    "mitigation": "Check database connection and query performance.  Investigate possible database outages.",
+    "justification": "Corroborates the `db_query_failures_created` alert. Flatlining total failures implies a complete loss of database interaction which is a severe system failure."
+  },
+  {
+    "priority_rank": 2,
+    "target": "localhost:8000",
+    "metric": "api_errors_created",
+    "reason": "flatline",
+    "timestamps": [
+      "1749117564"
+    ],
+    "category": "application",
+    "mitigation": "Investigate rate limiting configuration and backend performance.",
+    "justification": "Flatlining API errors suggests a severe problem with the API processing. This could be due to a complete service outage or a configuration issue preventing error reporting.  This directly affects user experience and could indicate a larger underlying problem. Requires immediate attention as correlated with `rate_limited_requests_created`."
+  },
+  {
+    "priority_rank": 2,
+    "target": "localhost:8000",
+    "metric": "rate_limited_requests_created",
+    "reason": "flatline",
+    "timestamps": [
+      "1749117564"
+    ],
+    "category": "application",
+    "mitigation": "Investigate rate limiting configuration and backend performance.",
+    "justification": "Rate limiting errors that flatline suggests that rate limiting is either completely broken (limiting everything) or the service it protects is entirely unavailable.  Requires immediate attention as it impacts user experience and potentially revenue."
+  },
+  {
+    "priority_rank": 3,
+    "target": "localhost:8000",
+    "metric": "http_requests_created",
+    "reason": "flatline",
+    "timestamps": [
+      "1749117564",
+      "1749117624"
+    ],
+    "category": "application",
+    "mitigation": "Check backend service health and error logs.  Investigate the root cause of the 500 errors.",
+    "justification": "Flatlining HTTP requests, when combined with potentially high error rates, is a strong indicator of a service outage or severe degradation. Needs to be addressed quickly to restore service availability. Follows database/api errors in priority because it might be a symptom."
+  },
+  {
+    "priority_rank": 3,
+    "target": "localhost:8000",
+    "metric": "http_requests_total",
+    "reason": "flatline",
+    "timestamps": [
+      "1749117624"
+    ],
+    "category": "application",
+    "mitigation": "Check backend service health and error logs.  Investigate the root cause of the 500 errors.",
+    "justification": "Corroborates the `http_requests_created` alert. Flatlining total requests implies a complete loss of HTTP interaction which is a severe system failure."
+  },
+  {
+    "priority_rank": 4,
+    "target": "localhost:8001",
+    "metric": "api_requests_created",
+    "reason": "flatline",
+    "timestamps": [
+      "1749117564"
+    ],
+    "category": "application",
+    "mitigation": "Investigate API endpoint /metrics. Check network connectivity.",
+    "justification": "If API requests aren't being recorded, it's impossible to monitor health. This could indicate a failing collector, so we need to get the instance back online."
+  },
+  {
+    "priority_rank": 5,
+    "target": "localhost:8001",
+    "metric": "python_gc_collections_total",
+    "reason": "flatline",
+    "timestamps": [
+      "1749117564"
+    ],
+    "category": "application",
+    "mitigation": "Monitor memory usage and GC settings.",
+    "justification": "Flatlining garbage collection suggests a potential memory leak or an application stall, but this is less immediately critical than other issues. Requires monitoring to prevent future problems."
+  }
+]

@@ -1,0 +1,63 @@
+.repetitive-summary {
+  max-width: 100%;
+  margin: 1rem auto;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #e0e6f1; /* Light text for dark background */
+}
+
+.summary-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #4fd1c5; /* Teal accent */
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.no-data {
+  text-align: center;
+  font-style: italic;
+  color: #8892a8;
+  padding: 1rem 0;
+}
+
+.summary-card {
+  background-color: #1e1e2f; /* Dark card background */
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);
+  transition: box-shadow 0.3s ease;
+  border: 1px solid #2e3b4e;
+}
+
+.summary-card:hover {
+  box-shadow: 0 8px 20px rgba(79, 209, 197, 0.5); /* Teal glow on hover */
+}
+
+.summary-card p {
+  margin: 0.4rem 0;
+  font-size: 1rem;
+}
+
+.summary-card strong {
+  color: #4fd1c5;
+  font-weight: 600;
+}
+
+.metric {
+  color: #a0d8ef; /* Soft blue */
+}
+
+.count {
+  color: #f97316; /* Orange-ish for count */
+  font-weight: 700;
+}
+
+.reason {
+  color: #fbbf24; /* Yellow */
+  font-style: italic;
+}
+
+.mitigation {
+  color: #86efac; /* Light green */
+}

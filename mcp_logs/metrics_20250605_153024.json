@@ -1,0 +1,6900 @@
+{
+  "api_errors_created": {
+    "name": "api_errors_created",
+    "values": [
+      {
+        "timestamp": 1749117324,
+        "value": 1749098378.3228123,
+        "labels": {
+          "__name__": "api_errors_created",
+          "error_type": "db_failure",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 1749098378.3228123,
+        "labels": {
+          "__name__": "api_errors_created",
+          "error_type": "db_failure",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 1749098378.3228123,
+        "labels": {
+          "__name__": "api_errors_created",
+          "error_type": "db_failure",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 1749098378.3228123,
+        "labels": {
+          "__name__": "api_errors_created",
+          "error_type": "db_failure",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 1749098378.3228123,
+        "labels": {
+          "__name__": "api_errors_created",
+          "error_type": "db_failure",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 1749098378.3228123,
+        "labels": {
+          "__name__": "api_errors_created",
+          "error_type": "db_failure",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 1749098378.3228123,
+        "labels": {
+          "__name__": "api_errors_created",
+          "error_type": "db_failure",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 1749098378.3228123,
+        "labels": {
+          "__name__": "api_errors_created",
+          "error_type": "db_failure",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 1749098378.3228123,
+        "labels": {
+          "__name__": "api_errors_created",
+          "error_type": "db_failure",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 1749098378.3228123,
+        "labels": {
+          "__name__": "api_errors_created",
+          "error_type": "db_failure",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 1749098378.3228123,
+        "labels": {
+          "__name__": "api_errors_created",
+          "error_type": "db_failure",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 1749098048.322722,
+        "labels": {
+          "__name__": "api_errors_created",
+          "error_type": "rate_limit",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 1749098048.322722,
+        "labels": {
+          "__name__": "api_errors_created",
+          "error_type": "rate_limit",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 1749098048.322722,
+        "labels": {
+          "__name__": "api_errors_created",
+          "error_type": "rate_limit",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 1749098048.322722,
+        "labels": {
+          "__name__": "api_errors_created",
+          "error_type": "rate_limit",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 1749098048.322722,
+        "labels": {
+          "__name__": "api_errors_created",
+          "error_type": "rate_limit",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 1749098048.322722,
+        "labels": {
+          "__name__": "api_errors_created",
+          "error_type": "rate_limit",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 1749098048.322722,
+        "labels": {
+          "__name__": "api_errors_created",
+          "error_type": "rate_limit",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 1749098048.322722,
+        "labels": {
+          "__name__": "api_errors_created",
+          "error_type": "rate_limit",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 1749098048.322722,
+        "labels": {
+          "__name__": "api_errors_created",
+          "error_type": "rate_limit",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 1749098048.322722,
+        "labels": {
+          "__name__": "api_errors_created",
+          "error_type": "rate_limit",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 1749098048.322722,
+        "labels": {
+          "__name__": "api_errors_created",
+          "error_type": "rate_limit",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      }
+    ],
+    "labels": {
+      "__name__": "api_errors_created",
+      "instance": "localhost:8000",
+      "job": "fastapi_apps"
+    }
+  },
+  "api_errors_total": {
+    "name": "api_errors_total",
+    "values": [
+      {
+        "timestamp": 1749117324,
+        "value": 62.0,
+        "labels": {
+          "__name__": "api_errors_total",
+          "error_type": "db_failure",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 63.0,
+        "labels": {
+          "__name__": "api_errors_total",
+          "error_type": "db_failure",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 63.0,
+        "labels": {
+          "__name__": "api_errors_total",
+          "error_type": "db_failure",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 63.0,
+        "labels": {
+          "__name__": "api_errors_total",
+          "error_type": "db_failure",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 63.0,
+        "labels": {
+          "__name__": "api_errors_total",
+          "error_type": "db_failure",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 63.0,
+        "labels": {
+          "__name__": "api_errors_total",
+          "error_type": "db_failure",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 63.0,
+        "labels": {
+          "__name__": "api_errors_total",
+          "error_type": "db_failure",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 63.0,
+        "labels": {
+          "__name__": "api_errors_total",
+          "error_type": "db_failure",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 63.0,
+        "labels": {
+          "__name__": "api_errors_total",
+          "error_type": "db_failure",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 63.0,
+        "labels": {
+          "__name__": "api_errors_total",
+          "error_type": "db_failure",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 63.0,
+        "labels": {
+          "__name__": "api_errors_total",
+          "error_type": "db_failure",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 199.0,
+        "labels": {
+          "__name__": "api_errors_total",
+          "error_type": "rate_limit",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 199.0,
+        "labels": {
+          "__name__": "api_errors_total",
+          "error_type": "rate_limit",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 199.0,
+        "labels": {
+          "__name__": "api_errors_total",
+          "error_type": "rate_limit",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 200.0,
+        "labels": {
+          "__name__": "api_errors_total",
+          "error_type": "rate_limit",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 201.0,
+        "labels": {
+          "__name__": "api_errors_total",
+          "error_type": "rate_limit",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 201.0,
+        "labels": {
+          "__name__": "api_errors_total",
+          "error_type": "rate_limit",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 201.0,
+        "labels": {
+          "__name__": "api_errors_total",
+          "error_type": "rate_limit",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 201.0,
+        "labels": {
+          "__name__": "api_errors_total",
+          "error_type": "rate_limit",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 202.0,
+        "labels": {
+          "__name__": "api_errors_total",
+          "error_type": "rate_limit",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 202.0,
+        "labels": {
+          "__name__": "api_errors_total",
+          "error_type": "rate_limit",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 202.0,
+        "labels": {
+          "__name__": "api_errors_total",
+          "error_type": "rate_limit",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      }
+    ],
+    "labels": {
+      "__name__": "api_errors_total",
+      "instance": "localhost:8000",
+      "job": "fastapi_apps"
+    }
+  },
+  "api_request_latency_seconds_bucket": {
+    "name": "api_request_latency_seconds_bucket",
+    "values": [
+      {
+        "timestamp": 1749117324,
+        "value": 3638.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "+Inf"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 3644.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "+Inf"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 3650.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "+Inf"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 3656.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "+Inf"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 3662.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "+Inf"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 3668.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "+Inf"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 3674.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "+Inf"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 3680.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "+Inf"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 3686.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "+Inf"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 3692.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "+Inf"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 3698.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "+Inf"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 3626.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.005"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 3632.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.005"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 3638.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.005"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 3644.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.005"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 3650.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.005"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 3656.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.005"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 3662.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.005"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 3668.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.005"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 3674.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.005"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 3680.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.005"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 3686.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.005"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 3636.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.01"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 3642.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.01"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 3648.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.01"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 3654.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.01"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 3660.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.01"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 3666.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.01"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 3672.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.01"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 3678.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.01"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 3684.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.01"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 3690.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.01"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 3696.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.01"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 3638.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.025"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 3644.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.025"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 3650.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.025"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 3656.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.025"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 3662.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.025"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 3668.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.025"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 3674.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.025"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 3680.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.025"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 3686.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.025"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 3692.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.025"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 3698.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.025"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 3638.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.05"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 3644.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.05"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 3650.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.05"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 3656.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.05"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 3662.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.05"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 3668.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.05"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 3674.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.05"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 3680.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.05"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 3686.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.05"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 3692.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.05"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 3698.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.05"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 3638.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.075"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 3644.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.075"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 3650.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.075"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 3656.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.075"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 3662.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.075"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 3668.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.075"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 3674.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.075"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 3680.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.075"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 3686.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.075"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 3692.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.075"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 3698.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.075"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 3638.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.1"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 3644.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.1"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 3650.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.1"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 3656.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.1"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 3662.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.1"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 3668.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.1"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 3674.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.1"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 3680.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.1"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 3686.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.1"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 3692.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.1"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 3698.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.1"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 3638.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.25"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 3644.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.25"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 3650.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.25"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 3656.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.25"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 3662.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.25"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 3668.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.25"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 3674.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.25"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 3680.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.25"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 3686.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.25"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 3692.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.25"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 3698.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.25"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 3638.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.5"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 3644.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.5"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 3650.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.5"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 3656.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.5"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 3662.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.5"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 3668.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.5"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 3674.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.5"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 3680.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.5"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 3686.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.5"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 3692.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.5"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 3698.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.5"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 3638.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.75"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 3644.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.75"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 3650.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.75"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 3656.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.75"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 3662.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.75"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 3668.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.75"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 3674.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.75"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 3680.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.75"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 3686.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.75"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 3692.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.75"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 3698.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "0.75"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 3638.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "1.0"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 3644.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "1.0"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 3650.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "1.0"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 3656.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "1.0"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 3662.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "1.0"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 3668.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "1.0"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 3674.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "1.0"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 3680.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "1.0"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 3686.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "1.0"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 3692.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "1.0"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 3698.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "1.0"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 3638.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "10.0"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 3644.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "10.0"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 3650.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "10.0"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 3656.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "10.0"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 3662.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "10.0"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 3668.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "10.0"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 3674.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "10.0"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 3680.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "10.0"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 3686.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "10.0"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 3692.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "10.0"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 3698.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "10.0"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 3638.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "2.5"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 3644.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "2.5"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 3650.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "2.5"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 3656.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "2.5"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 3662.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "2.5"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 3668.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "2.5"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 3674.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "2.5"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 3680.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "2.5"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 3686.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "2.5"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 3692.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "2.5"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 3698.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "2.5"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 3638.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "5.0"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 3644.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "5.0"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 3650.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "5.0"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 3656.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "5.0"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 3662.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "5.0"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 3668.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "5.0"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 3674.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "5.0"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 3680.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "5.0"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 3686.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "5.0"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 3692.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "5.0"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 3698.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "5.0"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 3638.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "7.5"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 3644.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "7.5"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 3650.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "7.5"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 3656.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "7.5"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 3662.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "7.5"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 3668.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "7.5"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 3674.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "7.5"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 3680.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "7.5"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 3686.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "7.5"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 3692.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "7.5"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 3698.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_bucket",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps",
+          "le": "7.5"
+        }
+      }
+    ],
+    "labels": {
+      "__name__": "api_request_latency_seconds_bucket",
+      "endpoint": "/metrics",
+      "instance": "localhost:8001",
+      "job": "fastapi_apps"
+    }
+  },
+  "api_request_latency_seconds_count": {
+    "name": "api_request_latency_seconds_count",
+    "values": [
+      {
+        "timestamp": 1749117324,
+        "value": 3638.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_count",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 3644.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_count",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 3650.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_count",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 3656.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_count",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 3662.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_count",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 3668.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_count",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 3674.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_count",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 3680.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_count",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 3686.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_count",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 3692.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_count",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 3698.0,
+        "labels": {
+          "__name__": "api_request_latency_seconds_count",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      }
+    ],
+    "labels": {
+      "__name__": "api_request_latency_seconds_count",
+      "endpoint": "/metrics",
+      "instance": "localhost:8001",
+      "job": "fastapi_apps"
+    }
+  },
+  "api_request_latency_seconds_sum": {
+    "name": "api_request_latency_seconds_sum",
+    "values": [
+      {
+        "timestamp": 1749117324,
+        "value": 7.040237903594971,
+        "labels": {
+          "__name__": "api_request_latency_seconds_sum",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 7.055075168609619,
+        "labels": {
+          "__name__": "api_request_latency_seconds_sum",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 7.062628507614136,
+        "labels": {
+          "__name__": "api_request_latency_seconds_sum",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 7.074423789978027,
+        "labels": {
+          "__name__": "api_request_latency_seconds_sum",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 7.082406044006348,
+        "labels": {
+          "__name__": "api_request_latency_seconds_sum",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 7.096895694732666,
+        "labels": {
+          "__name__": "api_request_latency_seconds_sum",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 7.111055374145508,
+        "labels": {
+          "__name__": "api_request_latency_seconds_sum",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 7.122735500335693,
+        "labels": {
+          "__name__": "api_request_latency_seconds_sum",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 7.135164976119995,
+        "labels": {
+          "__name__": "api_request_latency_seconds_sum",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 7.141244173049927,
+        "labels": {
+          "__name__": "api_request_latency_seconds_sum",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 7.149019718170166,
+        "labels": {
+          "__name__": "api_request_latency_seconds_sum",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      }
+    ],
+    "labels": {
+      "__name__": "api_request_latency_seconds_sum",
+      "endpoint": "/metrics",
+      "instance": "localhost:8001",
+      "job": "fastapi_apps"
+    }
+  },
+  "api_requests_created": {
+    "name": "api_requests_created",
+    "values": [
+      {
+        "timestamp": 1749117324,
+        "value": 1749098003.7834046,
+        "labels": {
+          "__name__": "api_requests_created",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 1749098003.7834046,
+        "labels": {
+          "__name__": "api_requests_created",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 1749098003.7834046,
+        "labels": {
+          "__name__": "api_requests_created",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 1749098003.7834046,
+        "labels": {
+          "__name__": "api_requests_created",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 1749098003.7834046,
+        "labels": {
+          "__name__": "api_requests_created",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 1749098003.7834046,
+        "labels": {
+          "__name__": "api_requests_created",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 1749098003.7834046,
+        "labels": {
+          "__name__": "api_requests_created",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 1749098003.7834046,
+        "labels": {
+          "__name__": "api_requests_created",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 1749098003.7834046,
+        "labels": {
+          "__name__": "api_requests_created",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 1749098003.7834046,
+        "labels": {
+          "__name__": "api_requests_created",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 1749098003.7834046,
+        "labels": {
+          "__name__": "api_requests_created",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      }
+    ],
+    "labels": {
+      "__name__": "api_requests_created",
+      "endpoint": "/metrics",
+      "instance": "localhost:8001",
+      "job": "fastapi_apps"
+    }
+  },
+  "api_requests_total": {
+    "name": "api_requests_total",
+    "values": [
+      {
+        "timestamp": 1749117324,
+        "value": 3639.0,
+        "labels": {
+          "__name__": "api_requests_total",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 3645.0,
+        "labels": {
+          "__name__": "api_requests_total",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 3651.0,
+        "labels": {
+          "__name__": "api_requests_total",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 3657.0,
+        "labels": {
+          "__name__": "api_requests_total",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 3663.0,
+        "labels": {
+          "__name__": "api_requests_total",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 3669.0,
+        "labels": {
+          "__name__": "api_requests_total",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 3675.0,
+        "labels": {
+          "__name__": "api_requests_total",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 3681.0,
+        "labels": {
+          "__name__": "api_requests_total",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 3687.0,
+        "labels": {
+          "__name__": "api_requests_total",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 3693.0,
+        "labels": {
+          "__name__": "api_requests_total",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 3699.0,
+        "labels": {
+          "__name__": "api_requests_total",
+          "endpoint": "/metrics",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      }
+    ],
+    "labels": {
+      "__name__": "api_requests_total",
+      "endpoint": "/metrics",
+      "instance": "localhost:8001",
+      "job": "fastapi_apps"
+    }
+  },
+  "db_query_failures_created": {
+    "name": "db_query_failures_created",
+    "values": [
+      {
+        "timestamp": 1749117324,
+        "value": 1749097835.7951086,
+        "labels": {
+          "__name__": "db_query_failures_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 1749097835.7951086,
+        "labels": {
+          "__name__": "db_query_failures_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 1749097835.7951086,
+        "labels": {
+          "__name__": "db_query_failures_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 1749097835.7951086,
+        "labels": {
+          "__name__": "db_query_failures_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 1749097835.7951086,
+        "labels": {
+          "__name__": "db_query_failures_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 1749097835.7951086,
+        "labels": {
+          "__name__": "db_query_failures_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 1749097835.7951086,
+        "labels": {
+          "__name__": "db_query_failures_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 1749097835.7951086,
+        "labels": {
+          "__name__": "db_query_failures_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 1749097835.7951086,
+        "labels": {
+          "__name__": "db_query_failures_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 1749097835.7951086,
+        "labels": {
+          "__name__": "db_query_failures_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 1749097835.7951086,
+        "labels": {
+          "__name__": "db_query_failures_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      }
+    ],
+    "labels": {
+      "__name__": "db_query_failures_created",
+      "instance": "localhost:8000",
+      "job": "fastapi_apps"
+    }
+  },
+  "db_query_failures_total": {
+    "name": "db_query_failures_total",
+    "values": [
+      {
+        "timestamp": 1749117324,
+        "value": 62.0,
+        "labels": {
+          "__name__": "db_query_failures_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 63.0,
+        "labels": {
+          "__name__": "db_query_failures_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 63.0,
+        "labels": {
+          "__name__": "db_query_failures_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 63.0,
+        "labels": {
+          "__name__": "db_query_failures_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 63.0,
+        "labels": {
+          "__name__": "db_query_failures_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 63.0,
+        "labels": {
+          "__name__": "db_query_failures_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 63.0,
+        "labels": {
+          "__name__": "db_query_failures_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 63.0,
+        "labels": {
+          "__name__": "db_query_failures_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 63.0,
+        "labels": {
+          "__name__": "db_query_failures_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 63.0,
+        "labels": {
+          "__name__": "db_query_failures_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 63.0,
+        "labels": {
+          "__name__": "db_query_failures_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      }
+    ],
+    "labels": {
+      "__name__": "db_query_failures_total",
+      "instance": "localhost:8000",
+      "job": "fastapi_apps"
+    }
+  },
+  "http_request_duration_seconds_bucket": {
+    "name": "http_request_duration_seconds_bucket",
+    "values": [
+      {
+        "timestamp": 1749117324,
+        "value": 3439.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "+Inf",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 3445.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "+Inf",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 3451.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "+Inf",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 3456.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "+Inf",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 3461.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "+Inf",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 3467.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "+Inf",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 3473.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "+Inf",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 3479.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "+Inf",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 3484.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "+Inf",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 3490.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "+Inf",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 3496.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "+Inf",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 3431.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.005",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 3437.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.005",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 3443.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.005",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 3448.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.005",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 3453.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.005",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 3459.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.005",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 3465.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.005",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 3471.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.005",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 3476.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.005",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 3482.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.005",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 3488.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.005",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 3437.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.01",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 3443.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.01",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 3449.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.01",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 3454.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.01",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 3459.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.01",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 3465.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.01",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 3471.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.01",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 3477.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.01",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 3482.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.01",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 3488.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.01",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 3494.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.01",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 3437.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.025",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 3443.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.025",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 3449.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.025",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 3454.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.025",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 3459.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.025",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 3465.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.025",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 3471.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.025",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 3477.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.025",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 3482.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.025",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 3488.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.025",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 3494.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.025",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 3439.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.05",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 3445.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.05",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 3451.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.05",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 3456.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.05",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 3461.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.05",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 3467.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.05",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 3473.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.05",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 3479.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.05",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 3484.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.05",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 3490.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.05",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 3496.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.05",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 3439.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.075",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 3445.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.075",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 3451.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.075",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 3456.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.075",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 3461.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.075",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 3467.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.075",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 3473.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.075",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 3479.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.075",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 3484.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.075",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 3490.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.075",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 3496.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.075",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 3439.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.1",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 3445.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.1",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 3451.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.1",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 3456.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.1",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 3461.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.1",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 3467.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.1",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 3473.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.1",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 3479.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.1",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 3484.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.1",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 3490.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.1",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 3496.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.1",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 3439.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.25",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 3445.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.25",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 3451.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.25",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 3456.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.25",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 3461.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.25",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 3467.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.25",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 3473.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.25",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 3479.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.25",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 3484.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.25",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 3490.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.25",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 3496.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.25",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 3439.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.5",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 3445.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.5",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 3451.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.5",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 3456.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.5",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 3461.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.5",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 3467.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.5",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 3473.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.5",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 3479.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.5",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 3484.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.5",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 3490.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.5",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 3496.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.5",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 3439.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.75",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 3445.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.75",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 3451.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.75",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 3456.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.75",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 3461.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.75",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 3467.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.75",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 3473.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.75",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 3479.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.75",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 3484.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.75",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 3490.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.75",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 3496.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "0.75",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 3439.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "1.0",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 3445.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "1.0",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 3451.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "1.0",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 3456.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "1.0",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 3461.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "1.0",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 3467.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "1.0",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 3473.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "1.0",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 3479.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "1.0",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 3484.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "1.0",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 3490.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "1.0",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 3496.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "1.0",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 3439.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "10.0",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 3445.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "10.0",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 3451.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "10.0",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 3456.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "10.0",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 3461.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "10.0",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 3467.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "10.0",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 3473.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "10.0",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 3479.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "10.0",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 3484.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "10.0",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 3490.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "10.0",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 3496.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "10.0",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 3439.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "2.5",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 3445.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "2.5",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 3451.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "2.5",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 3456.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "2.5",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 3461.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "2.5",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 3467.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "2.5",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 3473.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "2.5",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 3479.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "2.5",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 3484.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "2.5",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 3490.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "2.5",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 3496.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "2.5",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 3439.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "5.0",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 3445.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "5.0",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 3451.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "5.0",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 3456.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "5.0",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 3461.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "5.0",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 3467.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "5.0",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 3473.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "5.0",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 3479.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "5.0",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 3484.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "5.0",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 3490.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "5.0",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 3496.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "5.0",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 3439.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "7.5",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 3445.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "7.5",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 3451.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "7.5",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 3456.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "7.5",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 3461.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "7.5",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 3467.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "7.5",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 3473.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "7.5",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 3479.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "7.5",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 3484.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "7.5",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 3490.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "7.5",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 3496.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_bucket",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "le": "7.5",
+          "method": "GET"
+        }
+      }
+    ],
+    "labels": {
+      "__name__": "http_request_duration_seconds_bucket",
+      "instance": "localhost:8000",
+      "job": "fastapi_apps",
+      "method": "GET"
+    }
+  },
+  "http_request_duration_seconds_count": {
+    "name": "http_request_duration_seconds_count",
+    "values": [
+      {
+        "timestamp": 1749117324,
+        "value": 3439.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_count",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 3445.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_count",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 3451.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_count",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 3456.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_count",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 3461.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_count",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 3467.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_count",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 3473.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_count",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 3479.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_count",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 3484.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_count",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 3490.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_count",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 3496.0,
+        "labels": {
+          "__name__": "http_request_duration_seconds_count",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET"
+        }
+      }
+    ],
+    "labels": {
+      "__name__": "http_request_duration_seconds_count",
+      "instance": "localhost:8000",
+      "job": "fastapi_apps",
+      "method": "GET"
+    }
+  },
+  "http_request_duration_seconds_sum": {
+    "name": "http_request_duration_seconds_sum",
+    "values": [
+      {
+        "timestamp": 1749117324,
+        "value": 5.810720443725586,
+        "labels": {
+          "__name__": "http_request_duration_seconds_sum",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 5.81794285774231,
+        "labels": {
+          "__name__": "http_request_duration_seconds_sum",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 5.825912237167358,
+        "labels": {
+          "__name__": "http_request_duration_seconds_sum",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 5.836721658706665,
+        "labels": {
+          "__name__": "http_request_duration_seconds_sum",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 5.842773914337158,
+        "labels": {
+          "__name__": "http_request_duration_seconds_sum",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 5.8555872440338135,
+        "labels": {
+          "__name__": "http_request_duration_seconds_sum",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 5.864919662475586,
+        "labels": {
+          "__name__": "http_request_duration_seconds_sum",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 5.878319978713989,
+        "labels": {
+          "__name__": "http_request_duration_seconds_sum",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 5.887552976608276,
+        "labels": {
+          "__name__": "http_request_duration_seconds_sum",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 5.894019842147827,
+        "labels": {
+          "__name__": "http_request_duration_seconds_sum",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 5.901604413986206,
+        "labels": {
+          "__name__": "http_request_duration_seconds_sum",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET"
+        }
+      }
+    ],
+    "labels": {
+      "__name__": "http_request_duration_seconds_sum",
+      "instance": "localhost:8000",
+      "job": "fastapi_apps",
+      "method": "GET"
+    }
+  },
+  "http_requests_created": {
+    "name": "http_requests_created",
+    "values": [
+      {
+        "timestamp": 1749117324,
+        "value": 1749098003.3415115,
+        "labels": {
+          "__name__": "http_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "200"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 1749098003.3415115,
+        "labels": {
+          "__name__": "http_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "200"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 1749098003.3415115,
+        "labels": {
+          "__name__": "http_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "200"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 1749098003.3415115,
+        "labels": {
+          "__name__": "http_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "200"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 1749098003.3415115,
+        "labels": {
+          "__name__": "http_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "200"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 1749098003.3415115,
+        "labels": {
+          "__name__": "http_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "200"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 1749098003.3415115,
+        "labels": {
+          "__name__": "http_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "200"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 1749098003.3415115,
+        "labels": {
+          "__name__": "http_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "200"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 1749098003.3415115,
+        "labels": {
+          "__name__": "http_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "200"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 1749098003.3415115,
+        "labels": {
+          "__name__": "http_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "200"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 1749098003.3415115,
+        "labels": {
+          "__name__": "http_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "200"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 1749098048.3227658,
+        "labels": {
+          "__name__": "http_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "429"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 1749098048.3227658,
+        "labels": {
+          "__name__": "http_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "429"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 1749098048.3227658,
+        "labels": {
+          "__name__": "http_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "429"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 1749098048.3227658,
+        "labels": {
+          "__name__": "http_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "429"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 1749098048.3227658,
+        "labels": {
+          "__name__": "http_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "429"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 1749098048.3227658,
+        "labels": {
+          "__name__": "http_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "429"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 1749098048.3227658,
+        "labels": {
+          "__name__": "http_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "429"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 1749098048.3227658,
+        "labels": {
+          "__name__": "http_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "429"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 1749098048.3227658,
+        "labels": {
+          "__name__": "http_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "429"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 1749098048.3227658,
+        "labels": {
+          "__name__": "http_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "429"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 1749098048.3227658,
+        "labels": {
+          "__name__": "http_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "429"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 1749098378.3228304,
+        "labels": {
+          "__name__": "http_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "500"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 1749098378.3228304,
+        "labels": {
+          "__name__": "http_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "500"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 1749098378.3228304,
+        "labels": {
+          "__name__": "http_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "500"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 1749098378.3228304,
+        "labels": {
+          "__name__": "http_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "500"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 1749098378.3228304,
+        "labels": {
+          "__name__": "http_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "500"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 1749098378.3228304,
+        "labels": {
+          "__name__": "http_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "500"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 1749098378.3228304,
+        "labels": {
+          "__name__": "http_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "500"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 1749098378.3228304,
+        "labels": {
+          "__name__": "http_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "500"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 1749098378.3228304,
+        "labels": {
+          "__name__": "http_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "500"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 1749098378.3228304,
+        "labels": {
+          "__name__": "http_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "500"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 1749098378.3228304,
+        "labels": {
+          "__name__": "http_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "500"
+        }
+      }
+    ],
+    "labels": {
+      "__name__": "http_requests_created",
+      "instance": "localhost:8000",
+      "job": "fastapi_apps",
+      "method": "GET"
+    }
+  },
+  "http_requests_total": {
+    "name": "http_requests_total",
+    "values": [
+      {
+        "timestamp": 1749117324,
+        "value": 3377.0,
+        "labels": {
+          "__name__": "http_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "200"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 3382.0,
+        "labels": {
+          "__name__": "http_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "200"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 3388.0,
+        "labels": {
+          "__name__": "http_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "200"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 3393.0,
+        "labels": {
+          "__name__": "http_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "200"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 3398.0,
+        "labels": {
+          "__name__": "http_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "200"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 3404.0,
+        "labels": {
+          "__name__": "http_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "200"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 3410.0,
+        "labels": {
+          "__name__": "http_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "200"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 3416.0,
+        "labels": {
+          "__name__": "http_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "200"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 3421.0,
+        "labels": {
+          "__name__": "http_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "200"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 3427.0,
+        "labels": {
+          "__name__": "http_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "200"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 3433.0,
+        "labels": {
+          "__name__": "http_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "200"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 199.0,
+        "labels": {
+          "__name__": "http_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "429"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 199.0,
+        "labels": {
+          "__name__": "http_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "429"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 199.0,
+        "labels": {
+          "__name__": "http_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "429"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 200.0,
+        "labels": {
+          "__name__": "http_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "429"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 201.0,
+        "labels": {
+          "__name__": "http_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "429"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 201.0,
+        "labels": {
+          "__name__": "http_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "429"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 201.0,
+        "labels": {
+          "__name__": "http_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "429"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 201.0,
+        "labels": {
+          "__name__": "http_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "429"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 202.0,
+        "labels": {
+          "__name__": "http_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "429"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 202.0,
+        "labels": {
+          "__name__": "http_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "429"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 202.0,
+        "labels": {
+          "__name__": "http_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "429"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 62.0,
+        "labels": {
+          "__name__": "http_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "500"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 63.0,
+        "labels": {
+          "__name__": "http_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "500"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 63.0,
+        "labels": {
+          "__name__": "http_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "500"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 63.0,
+        "labels": {
+          "__name__": "http_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "500"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 63.0,
+        "labels": {
+          "__name__": "http_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "500"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 63.0,
+        "labels": {
+          "__name__": "http_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "500"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 63.0,
+        "labels": {
+          "__name__": "http_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "500"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 63.0,
+        "labels": {
+          "__name__": "http_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "500"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 63.0,
+        "labels": {
+          "__name__": "http_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "500"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 63.0,
+        "labels": {
+          "__name__": "http_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "500"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 63.0,
+        "labels": {
+          "__name__": "http_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps",
+          "method": "GET",
+          "status_code": "500"
+        }
+      }
+    ],
+    "labels": {
+      "__name__": "http_requests_total",
+      "instance": "localhost:8000",
+      "job": "fastapi_apps",
+      "method": "GET"
+    }
+  },
+  "python_gc_collections_total": {
+    "name": "python_gc_collections_total",
+    "values": [
+      {
+        "timestamp": 1749117324,
+        "value": 66.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "0",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 66.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "0",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 66.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "0",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 66.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "0",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 66.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "0",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 66.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "0",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 66.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "0",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 66.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "0",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 66.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "0",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 66.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "0",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 66.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "0",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 66.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "0",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 67.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "0",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 67.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "0",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 67.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "0",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 67.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "0",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 67.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "0",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 67.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "0",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 67.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "0",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 67.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "0",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 67.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "0",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 67.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "0",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 6.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "1",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 6.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "1",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 6.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "1",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 6.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "1",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 6.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "1",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 6.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "1",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 6.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "1",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 6.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "1",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 6.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "1",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 6.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "1",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 6.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "1",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 6.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "1",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 6.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "1",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 6.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "1",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 6.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "1",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 6.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "1",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 6.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "1",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 6.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "1",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 6.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "1",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 6.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "1",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 6.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "1",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 6.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "1",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 0.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "2",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 0.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "2",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 0.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "2",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 0.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "2",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 0.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "2",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 0.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "2",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 0.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "2",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 0.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "2",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 0.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "2",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 0.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "2",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 0.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "2",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 0.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "2",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 0.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "2",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 0.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "2",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 0.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "2",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 0.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "2",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 0.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "2",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 0.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "2",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 0.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "2",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 0.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "2",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 0.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "2",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 0.0,
+        "labels": {
+          "__name__": "python_gc_collections_total",
+          "generation": "2",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      }
+    ],
+    "labels": {
+      "__name__": "python_gc_collections_total",
+      "job": "fastapi_apps"
+    }
+  },
+  "rate_limited_requests_created": {
+    "name": "rate_limited_requests_created",
+    "values": [
+      {
+        "timestamp": 1749117324,
+        "value": 1749097835.7951384,
+        "labels": {
+          "__name__": "rate_limited_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 1749097835.7951384,
+        "labels": {
+          "__name__": "rate_limited_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 1749097835.7951384,
+        "labels": {
+          "__name__": "rate_limited_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 1749097835.7951384,
+        "labels": {
+          "__name__": "rate_limited_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 1749097835.7951384,
+        "labels": {
+          "__name__": "rate_limited_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 1749097835.7951384,
+        "labels": {
+          "__name__": "rate_limited_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 1749097835.7951384,
+        "labels": {
+          "__name__": "rate_limited_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 1749097835.7951384,
+        "labels": {
+          "__name__": "rate_limited_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 1749097835.7951384,
+        "labels": {
+          "__name__": "rate_limited_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 1749097835.7951384,
+        "labels": {
+          "__name__": "rate_limited_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 1749097835.7951384,
+        "labels": {
+          "__name__": "rate_limited_requests_created",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      }
+    ],
+    "labels": {
+      "__name__": "rate_limited_requests_created",
+      "instance": "localhost:8000",
+      "job": "fastapi_apps"
+    }
+  },
+  "rate_limited_requests_total": {
+    "name": "rate_limited_requests_total",
+    "values": [
+      {
+        "timestamp": 1749117324,
+        "value": 199.0,
+        "labels": {
+          "__name__": "rate_limited_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 199.0,
+        "labels": {
+          "__name__": "rate_limited_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 199.0,
+        "labels": {
+          "__name__": "rate_limited_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 200.0,
+        "labels": {
+          "__name__": "rate_limited_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 201.0,
+        "labels": {
+          "__name__": "rate_limited_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 201.0,
+        "labels": {
+          "__name__": "rate_limited_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 201.0,
+        "labels": {
+          "__name__": "rate_limited_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 201.0,
+        "labels": {
+          "__name__": "rate_limited_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 202.0,
+        "labels": {
+          "__name__": "rate_limited_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 202.0,
+        "labels": {
+          "__name__": "rate_limited_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 202.0,
+        "labels": {
+          "__name__": "rate_limited_requests_total",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      }
+    ],
+    "labels": {
+      "__name__": "rate_limited_requests_total",
+      "instance": "localhost:8000",
+      "job": "fastapi_apps"
+    }
+  },
+  "scrape_duration_seconds": {
+    "name": "scrape_duration_seconds",
+    "values": [
+      {
+        "timestamp": 1749117324,
+        "value": 0.0015693,
+        "labels": {
+          "__name__": "scrape_duration_seconds",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 0.001399,
+        "labels": {
+          "__name__": "scrape_duration_seconds",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 0.0050803,
+        "labels": {
+          "__name__": "scrape_duration_seconds",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 0.0047655,
+        "labels": {
+          "__name__": "scrape_duration_seconds",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 0.0047673,
+        "labels": {
+          "__name__": "scrape_duration_seconds",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 0.0017432,
+        "labels": {
+          "__name__": "scrape_duration_seconds",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 0.0038228,
+        "labels": {
+          "__name__": "scrape_duration_seconds",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 0.0049184,
+        "labels": {
+          "__name__": "scrape_duration_seconds",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 0.0021746,
+        "labels": {
+          "__name__": "scrape_duration_seconds",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 0.0029904,
+        "labels": {
+          "__name__": "scrape_duration_seconds",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 0.0026837,
+        "labels": {
+          "__name__": "scrape_duration_seconds",
+          "instance": "localhost:8000",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117324,
+        "value": 0.0060804,
+        "labels": {
+          "__name__": "scrape_duration_seconds",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117354,
+        "value": 0.0013698,
+        "labels": {
+          "__name__": "scrape_duration_seconds",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117384,
+        "value": 0.0018706,
+        "labels": {
+          "__name__": "scrape_duration_seconds",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117414,
+        "value": 0.0053305,
+        "labels": {
+          "__name__": "scrape_duration_seconds",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117444,
+        "value": 0.0047872,
+        "labels": {
+          "__name__": "scrape_duration_seconds",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117474,
+        "value": 0.0048161,
+        "labels": {
+          "__name__": "scrape_duration_seconds",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117504,
+        "value": 0.001535,
+        "labels": {
+          "__name__": "scrape_duration_seconds",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117534,
+        "value": 0.0047826,
+        "labels": {
+          "__name__": "scrape_duration_seconds",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117564,
+        "value": 0.00189,
+        "labels": {
+          "__name__": "scrape_duration_seconds",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117594,
+        "value": 0.0026762,
+        "labels": {
+          "__name__": "scrape_duration_seconds",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      },
+      {
+        "timestamp": 1749117624,
+        "value": 0.0025024,
+        "labels": {
+          "__name__": "scrape_duration_seconds",
+          "instance": "localhost:8001",
+          "job": "fastapi_apps"
+        }
+      }
+    ],
+    "labels": {
+      "__name__": "scrape_duration_seconds",
+      "job": "fastapi_apps"
+    }
+  }
+}
