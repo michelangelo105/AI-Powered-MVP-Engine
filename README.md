@@ -36,4 +36,8 @@ How to Run the Application
 7. **Run the MCP Server**
    Launch the MCP server using:
    `uvicorn mcp_api:app --reload --port <your_desired_port>`
-
+   
+8. **Start the REACT app**
+   Start the Frontend in the command prompt using:
+   `npm start`
+   
