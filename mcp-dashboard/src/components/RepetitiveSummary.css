@@ -1,9 +1,12 @@
 .repetitive-summary {
-  max-width: 100%;
-  margin: 1rem auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 1rem 0;
+  color: #e0e7ff; /* Match dashboard text */
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-  color: #e0e6f1; /* Light text for dark background */
 }
+
 
 .summary-title {
   font-size: 1.5rem;

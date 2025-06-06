@@ -33,7 +33,7 @@ const RepetitiveSummary = ({ anomalies }) => {
 
   return (
     <div className="repetitive-summary">
-      <h2 className="summary-title">Top 5 Repetitive Anomalies</h2>
+      <h2 className="summary-title">Repetitive Anomalies</h2>
       {topRepeated.length === 0 && (
         <p className="no-data">No anomalies to display.</p>
       )}

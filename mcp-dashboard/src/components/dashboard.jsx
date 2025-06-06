@@ -46,6 +46,13 @@ const Dashboard = () => {
       )
     : data.anomalies;
 
+    const hostLabels = {
+  "localhost:8000": "API 1",
+  "localhost:8001": "API 2",
+};
+
+  
+
   return (
     <div className="dashboard-layout">
       {/* Left Sidebar */}
@@ -62,31 +69,43 @@ const Dashboard = () => {
             Select Host:
           </label>
           <select
-            id="host-select"
-            value={selectedHost}
-            onChange={(e) => setSelectedHost(e.target.value)}
-            className="host-select"
-          >
-            {hosts.map((host) => (
-              <option key={host} value={host}>
-                {host}
-              </option>
-            ))}
-          </select>
+  id="host-select"
+  value={selectedHost || ""}
+  onChange={(e) => setSelectedHost(e.target.value)}
+  className="host-select"
+>
+  <option value="" disabled>Select a Host</option>
+  {hosts.map((host) => (
+    <option key={host} value={host}>
+      {hostLabels[host] || host}
+    </option>
+  ))}
+</select>
+
         </div>
 
         {/* Tabs */}
-        <nav className="sidebar-tabs" aria-label="Dashboard tabs">
-          {["metrics", "anomalies", "repetitive", "prioritized"].map((tab) => (
-            <button
-              key={tab}
-              className={`tab-button ${activeTab === tab ? "active" : ""}`}
-              onClick={() => setActiveTab(tab)}
-            >
-              {tab.charAt(0).toUpperCase() + tab.slice(1)}
-            </button>
-          ))}
-        </nav>
+  <nav className="sidebar-tabs" aria-label="Dashboard tabs">
+    {["metrics", "anomalies", "repetitive", "prioritized"].map((tab) => {
+      const tabLabels = {
+        metrics: "Metrics Dashboard",
+        anomalies: "Detected Anomalies",
+        repetitive: "Repetitive Patterns",
+        prioritized: "Prioritized Alerts",
+      };
+
+      return (
+        <button
+          key={tab}
+          className={`tab-button ${activeTab === tab ? "active" : ""}`}
+          onClick={() => setActiveTab(tab)}
+        >
+          {tabLabels[tab]}
+        </button>
+      );
+    })}
+  </nav>
+
 
         {/* Replace Pie chart summary with Gemini explanation */}
         <div className="sidebar-gemini-explanation" style={{ padding: "1rem", color: "#ddd", fontSize: "0.9rem", lineHeight: 1.4, backgroundColor: "#121212", borderRadius: "6px", marginTop: "1rem", height: "160px", overflowY: "auto" }}>
