@@ -46,10 +46,10 @@ const RepetitiveSummary = ({ anomalies }) => {
             <strong>Occurrences:</strong> <span className="count">{item.count}</span>
           </p>
           <p>
-            <strong>Example Reason:</strong> <span className="reason">{item.sampleReason}</span>
+            <strong> Reason:</strong> <span className="reason">{item.sampleReason}</span>
           </p>
           <p>
-            <strong>Example Mitigation:</strong> <span className="mitigation">{item.sampleMitigation}</span>
+            <strong> Mitigation:</strong> <span className="mitigation">{item.sampleMitigation}</span>
           </p>
         </div>
       ))}

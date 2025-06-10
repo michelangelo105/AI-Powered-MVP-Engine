@@ -8,6 +8,9 @@ import os
 from mcp_server import load_config, MCPServer
 import logging
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi import FastAPI, HTTPException, Query
+from fastapi.responses import JSONResponse
+from typing import Optional
 
 app = FastAPI()
 
@@ -42,7 +45,7 @@ anomalies_collection = db.get_collection("anomalies")  # your collection name
 
 
 def load_latest_json(log_dir, prefix):
-    pattern = os.path.join(log_dir, f"{prefix}_*.json")
+    pattern = os.path.join(log_dir, f"{prefix}.json")
     files = [f for f in os.listdir(log_dir) if f.startswith(prefix) and f.endswith(".json")]
     if not files:
         return None
@@ -57,6 +60,8 @@ def load_latest_json(log_dir, prefix):
 
 def mcp_background_runner():
     global latest_summary, buffered_json_data
+    from alert_system import alert  # import here to avoid circular imports
+
     while True:
         try:
             logger.info("Starting MCP monitoring cycle...")
@@ -72,15 +77,21 @@ def mcp_background_runner():
                     latest_summary = summary
                     buffered_json_data["metrics"] = metrics
                     buffered_json_data["prioritized_anomalies"] = prioritized
-                    buffered_json_data["gemini_analysis"] = gemini_analysis  # <--- new
+                    buffered_json_data["gemini_analysis"] = gemini_analysis
 
                 logger.info("Updated in-memory buffers with latest JSON data.")
+
+                # ✅ Trigger Slack alert with top prioritized anomalies
+                
+
             else:
                 logger.warning("run_cycle returned no summary.")
+
         except Exception as e:
             logger.error(f"Exception in MCP background runner: {e}", exc_info=True)
 
         time.sleep(mcp_server.config.collection_interval)
+
 
 @app.on_event("startup")
 def startup_event():
@@ -153,3 +164,16 @@ def get_gemini_analysis():
     if not analysis:
         raise HTTPException(status_code=404, detail="No Gemini analysis available")
     return JSONResponse(content=analysis)
+
+@app.get("/query_metric")
+def query_metric(query: str = Query(...), time_range: str = Query("1h")):
+    try:
+        result = mcp_server.query_metric(query=query, time_range=time_range)
+    except Exception as e:
+        logger.error(f"Error in query_metric: {e}", exc_info=True)
+        raise HTTPException(status_code=500, detail=str(e))
+
+    if "error" in result:
+        raise HTTPException(status_code=500, detail=result["error"])
+
+    return JSONResponse(content=result)

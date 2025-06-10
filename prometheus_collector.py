@@ -7,6 +7,7 @@ from concurrent.futures import ThreadPoolExecutor
 import re
 import logging
 from llama3_request import query_llama3
+from datetime import datetime
 
 logger = logging.getLogger(__name__)
 
@@ -64,6 +65,16 @@ class PrometheusCollector:
         except requests.exceptions.RequestException as e:
             print(f"Error fetching metric {metric}: {e}")
             return None
+        
+
+    def convert_unix_to_local(unix_ts):
+        # If the timestamp is in milliseconds, convert to seconds
+        if unix_ts > 1e10:  # Rough check for ms
+            unix_ts /= 1000
+
+        local_time = datetime.fromtimestamp(unix_ts)
+        return local_time.strftime('%Y-%m-%d %H:%M:%S')
+
     
     def collect_metrics(self, metrics: List[str], time_range: int = 300, step: int = 30) -> Dict[str, PrometheusMetric]:
         """
@@ -110,6 +121,7 @@ class PrometheusCollector:
             metric = result.get("metric", {})
             values = result.get("values", [])
             for timestamp, value in values:
+                timestamp = self.convert_unix_to_local(timestamp) if timestamp > 1e10 else timestamp
                 processed.append({
                     "timestamp": timestamp,
                     "value": float(value) if value else None,
@@ -192,6 +204,114 @@ Do NOT include any explanation.
         except Exception as e:
             logger.error(f"Error getting valuable metrics from LLM: {e}")
             return all_metrics
+        
+    def query_metric(self, query: str, time_range: str = "1h") -> Dict[str, Any]:
+        """
+        Pull live metric data from Prometheus for a specific query and time range.
+        
+        Args:
+            query: The PromQL query to execute
+            time_range: Time range string (e.g., "1h", "30m", "2d")
+            
+        Returns:
+            Dictionary containing:
+            - metric_name: The name of the metric
+            - values: List of timestamp-value pairs
+            - labels: Dictionary of metric labels
+            - query: The original query
+            - time_range: The requested time range
+        """
+        try:
+            # Parse time range string into seconds
+            range_seconds = self._parse_time_range(time_range)
+            end = int(time.time())
+            start = end - range_seconds
+            
+            # Get step size based on time range (1 point per minute for ranges under 1h,
+            # 1 point per 5 minutes for longer ranges)
+            step = 60 if range_seconds <= 3600 else 300
+            
+            params = {
+                "query": query,
+                "start": start,
+                "end": end,
+                "step": step
+            }
+            
+            response = requests.get(
+                f"{self.prometheus_url}/api/v1/query_range",
+                params=params,
+                timeout=self.timeout
+            )
+            response.raise_for_status()
+            data = response.json()
+            
+            if data["status"] != "success" or not data["data"]["result"]:
+                return {
+                    "metric_name": query,
+                    "values": [],
+                    "labels": {},
+                    "query": query,
+                    "time_range": time_range,
+                    "error": "No data returned"
+                }
+                
+            # Process the first result (assuming single time series for simplicity)
+            result = data["data"]["result"][0]
+            metric_name = result["metric"].get("__name__", query)
+            labels = {k: v for k, v in result["metric"].items() if k != "__name__"}
+            values = [
+                {
+                    "timestamp": timestamp,
+                    "value": float(value) if value else None
+                }
+                for timestamp, value in result["values"]
+            ]
+            
+            return {
+                "metric_name": metric_name,
+                "values": values,
+                "labels": labels,
+                "query": query,
+                "time_range": time_range
+            }
+            
+        except requests.exceptions.RequestException as e:
+            logger.error(f"Error querying metric {query}: {e}")
+            return {
+                "metric_name": query,
+                "values": [],
+                "labels": {},
+                "query": query,
+                "time_range": time_range,
+                "error": str(e)
+            }
+
+    def _parse_time_range(self, time_range: str) -> int:
+        """
+        Parse time range string into seconds.
+        Supports formats like:
+        - "30m" (30 minutes)
+        - "2h" (2 hours)
+        - "1d" (1 day)
+        """
+        try:
+            unit = time_range[-1].lower()
+            value = int(time_range[:-1])
+            
+            if unit == 's':
+                return value
+            elif unit == 'm':
+                return value * 60
+            elif unit == 'h':
+                return value * 3600
+            elif unit == 'd':
+                return value * 86400
+            else:
+                raise ValueError(f"Unknown time unit: {unit}")
+        except (ValueError, IndexError):
+            raise ValueError(f"Invalid time range format: {time_range}. Use format like '30m', '2h', '1d'")
+
 
 if __name__ == "__main__":
     logging.basicConfig(level=logging.DEBUG)  # Enable debug logging to console
@@ -205,3 +325,5 @@ if __name__ == "__main__":
     print("\n--- Fetching Valuable Metrics ---")
     valuable_metrics = collector.get_valuable_metrics()
     print(json.dumps(valuable_metrics, indent=2))
+
+

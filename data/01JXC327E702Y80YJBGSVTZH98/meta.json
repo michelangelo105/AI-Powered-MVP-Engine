@@ -1,0 +1,17 @@
+{
+	"ulid": "01JXC327E702Y80YJBGSVTZH98",
+	"minTime": 1749470403321,
+	"maxTime": 1749477600000,
+	"stats": {
+		"numSamples": 5330,
+		"numSeries": 82,
+		"numChunks": 82
+	},
+	"compaction": {
+		"level": 1,
+		"sources": [
+			"01JXC327E702Y80YJBGSVTZH98"
+		]
+	},
+	"version": 1
+}

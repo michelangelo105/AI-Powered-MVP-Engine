@@ -85,8 +85,9 @@ You are a senior SRE triaging system anomalies. Prioritize these issues:
 ### Output Requirements:
 - JSON array sorted by priority (1 = highest)
 - Include technical justification
-- Group related anomalies under same priority
+- Strictly keep only one anomaly under one priority number
 - Format each entry as shown below
+- Detailed mitigation steps are required, if possible add upto 3 different mitigation plans and steps under each mitigation plan
 
 ### Output Format:
 [
@@ -97,7 +98,7 @@ You are a senior SRE triaging system anomalies. Prioritize these issues:
     "reason": "primary_issue",
     "timestamps": ["timestamp1", "timestamp2"],
     "category": "impact_type",
-    "mitigation": "action_to_take",
+    "mitigation": ["Mitigation 1: .....", "Mitigation 2: .....", "Mitigation 3: ....."],
     "justification": "technical_reason_for_priority"
   }}
 ]

@@ -1,0 +1,224 @@
+{
+  "metric_name": "api_errors_total",
+  "values": [
+    {
+      "timestamp": 1749464927,
+      "value": 10.0
+    },
+    {
+      "timestamp": 1749464987,
+      "value": 11.0
+    },
+    {
+      "timestamp": 1749465047,
+      "value": 11.0
+    },
+    {
+      "timestamp": 1749465107,
+      "value": 11.0
+    },
+    {
+      "timestamp": 1749465167,
+      "value": 11.0
+    },
+    {
+      "timestamp": 1749465227,
+      "value": 11.0
+    },
+    {
+      "timestamp": 1749465287,
+      "value": 11.0
+    },
+    {
+      "timestamp": 1749465347,
+      "value": 11.0
+    },
+    {
+      "timestamp": 1749465587,
+      "value": 1.0
+    },
+    {
+      "timestamp": 1749465647,
+      "value": 1.0
+    },
+    {
+      "timestamp": 1749465707,
+      "value": 1.0
+    },
+    {
+      "timestamp": 1749465767,
+      "value": 1.0
+    },
+    {
+      "timestamp": 1749465827,
+      "value": 1.0
+    },
+    {
+      "timestamp": 1749465887,
+      "value": 1.0
+    },
+    {
+      "timestamp": 1749465947,
+      "value": 1.0
+    },
+    {
+      "timestamp": 1749466067,
+      "value": 2.0
+    },
+    {
+      "timestamp": 1749466127,
+      "value": 2.0
+    },
+    {
+      "timestamp": 1749466187,
+      "value": 3.0
+    },
+    {
+      "timestamp": 1749466247,
+      "value": 3.0
+    },
+    {
+      "timestamp": 1749466307,
+      "value": 3.0
+    },
+    {
+      "timestamp": 1749466367,
+      "value": 3.0
+    },
+    {
+      "timestamp": 1749466427,
+      "value": 4.0
+    },
+    {
+      "timestamp": 1749466487,
+      "value": 5.0
+    },
+    {
+      "timestamp": 1749466547,
+      "value": 6.0
+    },
+    {
+      "timestamp": 1749466607,
+      "value": 7.0
+    },
+    {
+      "timestamp": 1749466667,
+      "value": 8.0
+    },
+    {
+      "timestamp": 1749466847,
+      "value": 9.0
+    },
+    {
+      "timestamp": 1749466907,
+      "value": 9.0
+    },
+    {
+      "timestamp": 1749466967,
+      "value": 9.0
+    },
+    {
+      "timestamp": 1749467027,
+      "value": 11.0
+    },
+    {
+      "timestamp": 1749467087,
+      "value": 11.0
+    },
+    {
+      "timestamp": 1749467147,
+      "value": 11.0
+    },
+    {
+      "timestamp": 1749467207,
+      "value": 11.0
+    },
+    {
+      "timestamp": 1749467267,
+      "value": 11.0
+    },
+    {
+      "timestamp": 1749467327,
+      "value": 11.0
+    },
+    {
+      "timestamp": 1749467387,
+      "value": 11.0
+    },
+    {
+      "timestamp": 1749467447,
+      "value": 11.0
+    },
+    {
+      "timestamp": 1749467627,
+      "value": 14.0
+    },
+    {
+      "timestamp": 1749467687,
+      "value": 14.0
+    },
+    {
+      "timestamp": 1749467747,
+      "value": 14.0
+    },
+    {
+      "timestamp": 1749467807,
+      "value": 14.0
+    },
+    {
+      "timestamp": 1749467867,
+      "value": 14.0
+    },
+    {
+      "timestamp": 1749467927,
+      "value": 14.0
+    },
+    {
+      "timestamp": 1749467987,
+      "value": 14.0
+    },
+    {
+      "timestamp": 1749468047,
+      "value": 14.0
+    },
+    {
+      "timestamp": 1749468107,
+      "value": 15.0
+    },
+    {
+      "timestamp": 1749468167,
+      "value": 15.0
+    },
+    {
+      "timestamp": 1749468227,
+      "value": 15.0
+    },
+    {
+      "timestamp": 1749468287,
+      "value": 15.0
+    },
+    {
+      "timestamp": 1749468347,
+      "value": 15.0
+    },
+    {
+      "timestamp": 1749468407,
+      "value": 15.0
+    },
+    {
+      "timestamp": 1749468467,
+      "value": 15.0
+    },
+    {
+      "timestamp": 1749468527,
+      "value": 15.0
+    }
+  ],
+  "labels": {
+    "error_type": "db_failure",
+    "instance": "localhost:8000",
+    "job": "fastapi_apps"
+  },
+  "query": "api_errors_total",
+  "time_range": "1h"
+}

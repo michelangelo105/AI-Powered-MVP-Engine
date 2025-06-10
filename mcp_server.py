@@ -15,6 +15,7 @@ import os
 from datetime import datetime
 from pymongo import MongoClient
 from pymongo.errors import PyMongoError
+from alert_system import alert
 
 # Logging setup
 logging.basicConfig(
@@ -37,7 +38,7 @@ class MCPServerConfig:
     evaluation_interval: int = 60
     max_workers: int = 5
     enable_prometheus: bool = True
-    enable_grafana: bool = True
+    enable_grafana: bool = False
 
 class MCPServer:
 
@@ -95,7 +96,7 @@ class MCPServer:
 
     def _save_to_json_file(self, data: Any, prefix: str) -> Optional[str]:
         timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-        filename = f"{prefix}_{timestamp}.json"
+        filename = f"{prefix}.json"
         filepath = os.path.join(self.log_dir, filename)
 
         try:
@@ -137,6 +138,9 @@ class MCPServer:
                 logger.info(f"Detected {anomaly_count} anomalies")
 
                 prioritized = self._prioritize_anomalies(anomalies)
+                print(f"Prioritized: {prioritized}")
+                if analysis_result.get("notify_slack", True):
+                    alert(prioritized)
                 prioritized_count = len(prioritized)
                 prioritized_path = self._save_to_json_file(prioritized, "prioritized_anomalies")
                 logger.info(f"Prioritized {prioritized_count} anomalies")
@@ -220,6 +224,39 @@ class MCPServer:
         except Exception as e:
             logger.error(f"Error during prioritization: {e}")
             return []
+        
+    def query_metric(self, query: str, time_range: str = "1h") -> Dict[str, Any]:
+        """
+        Query a specific Prometheus metric with custom time range.
+        
+        Args:
+            query: The PromQL query to execute
+            time_range: Time range string (e.g., "1h", "30m", "2d")
+            
+        Returns:
+            Dictionary containing metric data and metadata
+        """
+        if not self.config.enable_prometheus:
+            return {
+                "error": "Prometheus collection is disabled in config",
+                "query": query,
+                "time_range": time_range
+            }
+        
+        try:
+            result = self.prometheus.query_metric(query, time_range)
+            
+            # Save the query result to JSON file
+            self._save_to_json_file(result, "metric_query")
+            
+            return result
+        except Exception as e:
+            logger.error(f"Error querying metric {query}: {e}")
+            return {
+                "error": str(e),
+                "query": query,
+                "time_range": time_range
+            }
 
     def _take_actions(self, prioritized_anomalies: List[Any]) -> None:
         if not prioritized_anomalies:

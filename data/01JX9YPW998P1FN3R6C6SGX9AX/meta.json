@@ -1,0 +1,17 @@
+{
+	"ulid": "01JX9YPW998P1FN3R6C6SGX9AX",
+	"minTime": 1749448828320,
+	"maxTime": 1749456000000,
+	"stats": {
+		"numSamples": 51296,
+		"numSeries": 154,
+		"numChunks": 502
+	},
+	"compaction": {
+		"level": 1,
+		"sources": [
+			"01JX9YPW998P1FN3R6C6SGX9AX"
+		]
+	},
+	"version": 1
+}

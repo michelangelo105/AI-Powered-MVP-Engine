@@ -1,21 +1,6 @@
 import React, { useState, useMemo } from "react";
 import "./AnomalyTable.css";
 
-const SEVERITY_CLASSES = {
-  critical: "badge-critical",
-  warning: "badge-warning",
-  info: "badge-info",
-  default: "badge-default",
-};
-
-const getSeverityClass = (reason = "") => {
-  const key = reason.toLowerCase();
-  if (key.includes("critical")) return SEVERITY_CLASSES.critical;
-  if (key.includes("warn")) return SEVERITY_CLASSES.warning;
-  if (key.includes("info")) return SEVERITY_CLASSES.info;
-  return SEVERITY_CLASSES.default;
-};
-
 const downloadCSV = (rows) => {
   const headers = ["Timestamp", "Metric", "Reason", "Mitigation"];
   const csv = [
@@ -46,7 +31,6 @@ const AnomalyTable = ({ anomalies }) => {
   const [currentPage, setCurrentPage] = useState(1);
   const [sortConfig, setSortConfig] = useState({ key: "timestamp", direction: "desc" });
   const [filterMetric, setFilterMetric] = useState("All");
-  const [filterSeverity, setFilterSeverity] = useState("All");
   const [searchQuery, setSearchQuery] = useState("");
 
   const handleSort = (key) => {
@@ -60,11 +44,6 @@ const AnomalyTable = ({ anomalies }) => {
     return anomalies
       .filter((anom) => {
         if (filterMetric !== "All" && anom.metric !== filterMetric) return false;
-        if (
-          filterSeverity !== "All" &&
-          !anom.reason?.toLowerCase().includes(filterSeverity.toLowerCase())
-        )
-          return false;
         if (searchQuery) {
           const q = searchQuery.toLowerCase();
           return (
@@ -89,7 +68,7 @@ const AnomalyTable = ({ anomalies }) => {
         if (valA > valB) return sortConfig.direction === "asc" ? 1 : -1;
         return 0;
       });
-  }, [anomalies, filterMetric, filterSeverity, searchQuery, sortConfig]);
+  }, [anomalies, filterMetric, searchQuery, sortConfig]);
 
   const paginated = filteredAnomalies.slice(
     (currentPage - 1) * ITEMS_PER_PAGE,
@@ -109,13 +88,6 @@ const AnomalyTable = ({ anomalies }) => {
             {metrics.map((metric) => (
               <option key={metric}>{metric}</option>
             ))}
-          </select>
-
-          <select value={filterSeverity} onChange={(e) => setFilterSeverity(e.target.value)}>
-            <option>All</option>
-            <option>Critical</option>
-            <option>Warning</option>
-            <option>Info</option>
           </select>
 
           <input
@@ -151,9 +123,7 @@ const AnomalyTable = ({ anomalies }) => {
               <tr key={idx}>
                 <td>{new Date(anom.timestamp).toLocaleString()}</td>
                 <td>{anom.metric}</td>
-                <td>
-                  <span className={`badge ${getSeverityClass(anom.reason)}`}>{anom.reason}</span>
-                </td>
+                <td>{anom.reason}</td>
                 <td>{anom.mitigation}</td>
               </tr>
             ))}

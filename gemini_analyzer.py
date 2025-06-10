@@ -40,6 +40,7 @@ class GeminiAnalyzer:
         "You are a system monitoring assistant. Your job is to decide whether:\n"
         "1. Anomaly detection should be triggered.\n"
         "2. Any additional tools (like deep diagnostics, log analyzers) should be run.\n\n"
+        "3. Notify slack channel if any of the anomalies are critical and needs attention.\n\n"
 
         "You must base your decision only on the given Prometheus-style metrics below.\n"
         "Return your output strictly as JSON in the following format:\n\n"
@@ -47,6 +48,7 @@ class GeminiAnalyzer:
         "{\n"
         '  "run_anomaly_detection": true or false,\n'
         '  "run_other_tools": true or false,\n'
+        '  "notify_slack": true or false,\n'
         '  "explanation": "Provide a clear, concise technical justification for both decisions."\n'
         "}\n\n"
 
@@ -54,11 +56,13 @@ class GeminiAnalyzer:
         "- Do not include extra text, markdown, or commentary.\n"
         "- Explain why you chose true or false for both fields clearly.\n"
         "- Be strict: return **only** a JSON object as your output.\n\n"
+        "- Do not notify slack UNLESS the anomaly is like very costly and would cause a lot of trouble later.\n\n"
 
         "Example:\n"
         "{\n"
         '  "run_anomaly_detection": true,\n'
-        '  "run_other_tools": false,\n'
+        '  "run_prioritiser": false,\n'
+        '  "notify_slack": false,\n'
         '  "explanation": "Provide a clear, concise, and non-empty technical justification string for both decisions."\n'
         "}\n\n"
 
@@ -78,6 +82,7 @@ class GeminiAnalyzer:
             return {
                 "run_anomaly_detection": bool(decision.get("run_anomaly_detection", True)),
                 "run_other_tools": bool(decision.get("run_other_tools", False)),
+                "notify_slack": bool(decision.get("notify_slack", False)),
                "explanation": decision.get("explanation", "")  # Get explanation or empty string if missing
            }
         except Exception as e:
@@ -85,6 +90,6 @@ class GeminiAnalyzer:
             return {
             "run_anomaly_detection": True,
             "run_other_tools": False,
+            "notify_slack": False,
             "explanation": "Parsing failed, default decisions applied."
         }
-

@@ -77,7 +77,7 @@ You are an expert SRE analyzing Prometheus/Grafana metrics. Identify anomalies i
 ### Output Format Requirements:
 - Categorize each anomaly
 - Include metric name, value, and timestamp
-- Provide mitigation suggestions
+- Provide detailed mitigation suggestions with steps explained to mitigate the anomaly, if possible add upto 3 different mitigation plans and steps under each mitigation plan
 - Format as JSON with "error_logs" array
 
 ### Example Output:
@@ -86,7 +86,7 @@ You are an expert SRE analyzing Prometheus/Grafana metrics. Identify anomalies i
     {{
       "category": "application",
       "metric": "http_requests_total",
-      "mitigation": "Check backend service health",
+      "mitigation": ["Mitigation 1: .....", "Mitigation 2: .....", "Mitigation 3: ....."],
       "reason": "spike",
       "target": "service_a (pod-123)",
       "timestamp": "2025-06-05 12:34:56",
